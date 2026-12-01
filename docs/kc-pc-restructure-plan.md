@@ -50,7 +50,7 @@ The five clusters become one journey, read in order but usable on its own at eac
 | 5 | **PC** From Data to Decisions | *What do I recommend, to whom, and how will we know it worked?* |
 
 How the flow shows up on every page:
-- A "Where this fits" line near the top: stop number, previous stop, next stop.
+- The journey question for the stop, in italics, near the top.
 - Previous / Next links at the bottom (KC1 has no previous; PC links back to the KC checklist).
 - The practitioner guides (6 roles) say **which stop each role should start at**, then follow the same order.
 
@@ -62,7 +62,7 @@ How the flow shows up on every page:
 |---|-------|-----------|---------------|
 | 1 | **Hero** | existing `.hero` | Tag: `Knowledge Cluster 1`. Title unchanged. `hero-summary` = one sentence. "Last reviewed" date. |
 | 2 | **Summary** | `.practice` box, no label | 100-150 words. What this cluster is about and why it matters in Seychelles. No acronyms without explanation, no "do not" rules. Written for a minister, a fisher, a planner. |
-| 3 | **Where this fits** | one `p` | "Stop 1 of 5 in the practitioner journey. Next: KC2..." plus the journey question for this stop. |
+| 3 | **Journey question** | one `p` with `<em>` | Only the journey question for this stop (section 3), for example *What exactly am I asking, and where is "here"?* |
 | 4 | **What you will be able to do** | `h2` + `ol` | 3-4 outcomes, each starting with a verb. |
 | 5 | **Core concepts** | 3-4 `h2` sections | Plain-language explanations of the key ideas, with Seychelles examples. Technical rules move to the detail page. Glossary links kept. |
 | 6 | **Diagram** | inline SVG in `<figure>` + `<figcaption>` | See section 5. |
@@ -209,7 +209,7 @@ For each cluster, **only when its main page has passed the checklist (gate G3):*
 A cluster main page is done when:
 - [ ] Hero uses the KC/PC label; one-sentence summary; review date.
 - [ ] Plain-English summary box (no label), 100-150 words, no unexplained jargon.
-- [ ] "Where this fits" line with previous / next stop and the journey question.
+- [ ] Journey question shown on its own, in italics.
 - [ ] 3-4 learning outcomes.
 - [ ] 3-4 core-concept sections in plain language, glossary links in place.
 - [ ] One diagram with caption and alt text, readable on a phone.
