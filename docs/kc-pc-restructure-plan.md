@@ -176,6 +176,8 @@ Status: done. Gate G1 passed (KC1 approved, 1 December 2026). Template unchanged
 4. **Gate G1:** you review the pilot. Adjust the template if needed **before** starting the other clusters.
 
 ### Phase 3: KC2, KC3, KC4 (main pages)
+Status: done. Gate G2 passed (KC2-KC4 approved, 1 December 2026). Original technical text saved in docs/practitioner-drafts/.
+
 Repeat the phase 2 steps for each, using the adjusted template. They can be written in parallel because they touch different files; the style guide keeps them consistent.
 - **Gate G2:** each cluster passes the checklist.
 

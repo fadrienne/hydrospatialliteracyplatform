@@ -7,36 +7,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
 a{color:var(--ocean);text-decoration:none}
 a:hover{text-decoration:underline}
+/* NAV */
 .nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
 .nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
 .nav-home:hover{color:#fff;text-decoration:none}
 .nav-home svg{width:14px;height:14px;flex-shrink:0}
 .nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
 .hero{background:var(--c4);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
 .hero::after{content:'04';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
 .cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
 .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
 .hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
 .meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
 .content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
 .content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
 .content h2:first-child{margin-top:0}
 .content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
 .practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
 .practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
 .practice p{margin:0;color:var(--text)}
+/* REFERENCES */
 .references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
 .references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
 .references ul{list-style:none;padding:0}
 .references ul li{margin-bottom:0.4rem}
 .references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
 </style>
 <script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
 </head>
@@ -52,40 +71,161 @@ a:hover{text-decoration:underline}
 <div class="hero">
   <div class="cluster-tag">Knowledge Cluster 4</div>
   <h1>Marine Spatial Data Infrastructure</h1>
-  <p class="hero-summary">How to understand <a href="glossary.html#term-msdi">MSDI</a> as an institutional system, record minimum <a href="glossary.html#term-metadata">metadata</a>, agree interoperable exchange between agencies, and establish stewardship arrangements for Seychelles marine data.</p>
-  <p class="meta">Last reviewed November 2026</p>
+  <p class="hero-summary">How marine data is found, shared, licensed and looked after, and who is responsible for keeping it trustworthy over time.</p>
+  <p class="meta">Last reviewed December 2026</p>
 </div>
 
 <main class="content">
 
-  <h2>Treat infrastructure as an institutional system</h2>
-  <p>MSDI includes governance, standards, people, data and services. A portal can improve discovery while leaving authority, update responsibilities and funding unresolved. Start with the Seychelles institutions that collect, maintain, approve and use the evidence. Distinguish technical hosting from legal control and stewardship.</p>
-  <p><a href="glossary.html#term-data-sovereignty">Data sovereignty</a> requires explicit authority over access and use under applicable law and institutional arrangements. An overseas server or an imported dataset does not by itself establish the degree of national control. Examine contracts, licences, decision rights, access dependencies and exit options.</p>
+  <div class="practice">
+    <p>Good data is only useful if people can find it, are allowed to use it, and can trust that it is up to date. In Seychelles, marine data is held by many organisations: fisheries records, nautical surveys, protected-area monitoring, research projects and international databases. A marine spatial data infrastructure (MSDI) is the set of agreements, standards, people and systems that lets this data be shared safely. It is much more than a website or a map portal. This cluster explains who holds data, what a good data record should contain, how agencies can exchange data without confusion, and how to agree who looks after a dataset so it stays reliable long after a project ends.</p>
+  </div>
 
-  <h2>Record minimum metadata</h2>
-  <p>Metadata should identify a dataset, custodian, version, spatial and temporal extent, reference systems, methods, quality, licence, sensitivity, access route and update schedule. Include a usable contact and distinguish a catalogue page from a download endpoint.</p>
-  <p>Use a persistent identifier when available. Record lineage from original observations through clipping, <a href="glossary.html#term-reprojection">reprojection</a> and classification. A metadata record for a controlled dataset can remain publicly discoverable without exposing the data itself. Do not publish sensitive vessel coordinates merely to demonstrate openness.</p>
+  <p><em>Who holds it, can I use it, and who keeps it current?</em></p>
 
-  <h2>Agree interoperable exchange</h2>
-  <p><a href="glossary.html#term-interoperability">Interoperability</a> covers shared meanings as well as compatible file formats. Agree units, controlled vocabularies, date conventions, geometry types and identifiers before merging inter-agency layers. Validate geometry and CRS at exchange boundaries.</p>
-  <p><a href="glossary.html#term-wms">WMS</a> provides rendered maps, while <a href="glossary.html#term-wfs">WFS</a> provides access to <a href="glossary.html#term-vector">vector</a> features subject to service configuration and permissions. A working map image does not prove that downloadable features or redistribution rights exist. Keep licences attached to exported data and document API limits, authentication and maintenance responsibility.</p>
+  <h2>What you will be able to do</h2>
+  <ol>
+    <li>Describe an MSDI as people, rules and systems, not only a portal.</li>
+    <li>Identify who holds, approves and maintains a dataset.</li>
+    <li>Check that a dataset has the metadata and licence needed to use it.</li>
+    <li>Explain what agencies must agree before sharing data.</li>
+  </ol>
 
-  <h2>Establish a stewardship agreement</h2>
-  <p>For a Seychelles marine data partnership, name the custodian, access approver, technical maintainer and escalation contact. Set an update cycle, archival procedure, backup location and recurring budget. Define how partners correct errors and how the national institution retrieves its records if a project or hosting agreement ends.</p>
-  <p>Classify access deliberately: public, registered, controlled or withheld with justification. Use proportionate controls and document the authority for each restriction. Open access and national governance can reinforce one another when responsibilities and reuse conditions remain explicit.</p>
+  <h2>More than a portal</h2>
+  <p>A <a href="glossary.html#term-msdi">marine spatial data infrastructure</a> has five parts: governance (who decides), standards (how data is described and exchanged), people (skills and roles), data, and services (the ways people find and access it). A new map portal can make data easier to find, but on its own it does not settle who has authority over the data, who updates it, or who pays to keep it running.</p>
+  <p>This matters for <a href="glossary.html#term-data-sovereignty">data sovereignty</a>: a country's control over data about its own waters. Data stored on an overseas server, or collected by a foreign project, may not be under national control. Contracts, licences and exit arrangements decide that, not where the files happen to sit.</p>
+
+  <h2>Who holds what</h2>
+  <p>Every dataset needs named people behind it. The <a href="glossary.html#term-data-custodian">data custodian</a> is the organisation responsible for it. Someone approves who may access it, and someone maintains it technically. These can be different people, and all three should be written down.</p>
+  <p>In Seychelles, marine data is spread across government agencies, statutory bodies, research groups, non-governmental organisations and international programmes. Fisheries data, nautical survey data and protected-area monitoring often sit with different organisations. Global databases, such as <a href="data-directory.html#ds-obis">OBIS</a> for species records and <a href="data-directory.html#ds-wdpa">WDPA</a> for protected areas, hold copies of some national data. Always ask whether a global copy is the latest, authoritative version.</p>
+
+  <h2>Metadata: the label on the box</h2>
+  <p><a href="glossary.html#term-metadata">Metadata</a> is the information that describes a dataset: what it is, who made it, when, where, how, how good it is, and what you may do with it. A dataset without metadata is like an unlabelled box: you cannot tell whether it is safe to use. Its history of processing is called <a href="glossary.html#term-data-lineage">lineage</a>, and its terms of use are set by its <a href="glossary.html#term-data-licence">licence</a>.</p>
+  <p>Two sets of principles guide good practice. The <a href="glossary.html#term-fair-principles">FAIR principles</a> say data should be Findable, Accessible, Interoperable and Reusable. The CARE principles add that data about communities should bring Collective benefit, respect their Authority to control it, and be handled with Responsibility and Ethics. Both apply to local and traditional knowledge in Seychelles.</p>
+
+  <h2>Sharing between agencies</h2>
+  <p><a href="glossary.html#term-interoperability">Interoperability</a> means data from different organisations can work together. That needs shared meanings, not just compatible files: the same units, the same names for habitats, the same date format and the same coordinate system. Agree these before merging layers.</p>
+  <p>Online services follow open <a href="glossary.html#term-ogc-standards">OGC standards</a>. A <a href="glossary.html#term-wms">WMS</a> sends a picture of a map; a <a href="glossary.html#term-wfs">WFS</a> sends the actual features you can analyse. Seeing a map image does not mean you may download or reuse the data. For nautical data, the IHO S-100 framework sets how the next generation of digital charts and seabed products are shared. Regional networks, such as OBIS and the IOC Ocean Data and Information System, help connect Seychelles data with the wider Western Indian Ocean. Where internet access is slow, agree how small extracts or offline copies will be shared.</p>
+
+  <figure>
+    <svg viewBox="0 0 480 320" role="img" aria-label="A building with a roof labelled Marine Spatial Data Infrastructure resting on five pillars: governance, standards, people, data and services. The foundation is funding and stewardship. Below are three named roles: custodian, access approver and technical maintainer.">
+      <polygon points="30,90 240,20 450,90" fill="#0a1e3a"/>
+      <g fill="#1e6aaa">
+        <rect x="40" y="98" width="76" height="110"/>
+        <rect x="121" y="98" width="76" height="110"/>
+        <rect x="202" y="98" width="76" height="110"/>
+        <rect x="283" y="98" width="76" height="110"/>
+        <rect x="364" y="98" width="76" height="110"/>
+      </g>
+      <rect x="30" y="214" width="420" height="32" fill="#0a1e3a"/>
+      <g fill="#f0f5fa" stroke="#1e6aaa" stroke-width="1.5">
+        <rect x="30" y="276" width="130" height="34" rx="4"/>
+        <rect x="175" y="276" width="130" height="34" rx="4"/>
+        <rect x="320" y="276" width="130" height="34" rx="4"/>
+      </g>
+      <g font-family="DM Sans, sans-serif" font-size="14" text-anchor="middle">
+        <text x="240" y="76" fill="#ffffff" font-weight="500">Marine Spatial Data Infrastructure</text>
+        <g fill="#ffffff" font-size="13">
+          <text x="78" y="158">Governance</text>
+          <text x="159" y="158">Standards</text>
+          <text x="240" y="158">People</text>
+          <text x="321" y="158">Data</text>
+          <text x="402" y="158">Services</text>
+        </g>
+        <text x="240" y="235" fill="#ffffff">Funding and stewardship</text>
+        <text x="240" y="266" fill="#4a5a6a" font-size="12">Named roles for every dataset</text>
+        <g fill="#0a1e3a" font-size="13">
+          <text x="95" y="298">Custodian</text>
+          <text x="240" y="298">Access approver</text>
+          <text x="385" y="298">Technical maintainer</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption>An MSDI rests on five pillars and a foundation of funding and stewardship. Each dataset also needs named people responsible for it.</figcaption>
+  </figure>
+
+  <div class="practice">
+    <div class="practice-label">Common mistakes</div>
+    <ul>
+      <li>Treating a new data portal as if it solves who owns, updates and pays for the data.</li>
+      <li>Assuming you may reuse data because you can see it on an online map.</li>
+      <li>Using a global copy of national data without checking it is the latest version.</li>
+      <li>Merging layers from two agencies before agreeing units, names and coordinate systems.</li>
+      <li>Publishing sensitive data, such as vessel positions, just to show openness.</li>
+    </ul>
+  </div>
+
+  <h2>Check your understanding</h2>
+  <details>
+    <summary>A donor-funded project built a marine data portal that will close when the project ends. What should have been agreed at the start?</summary>
+    <p>Who the national custodian is, where the data will be kept afterwards, who pays for upkeep, and how the national institution gets all its data back. These exit arrangements protect the data when funding stops.</p>
+  </details>
+  <details>
+    <summary>You can view a habitat layer through a WMS service. Does that mean you can download it and use it in your report?</summary>
+    <p>No. A WMS only sends a picture of the map. Check the licence and ask the custodian for access to the features, for example through a WFS or a file, before using the data.</p>
+  </details>
+  <details>
+    <summary>Two agencies want to merge their reef maps, but one uses "coral reef" and the other "hard coral". What should they do first?</summary>
+    <p>Agree shared definitions before merging. They need a common list of habitat names, along with the same units, date format and coordinate system, or the combined map will mislead.</p>
+  </details>
+  <details>
+    <summary>A dataset arrives with no information about who made it, when or how. Should you use it?</summary>
+    <p>Only with great care, and not for an important decision. Without metadata you cannot judge its quality or licence. Try to trace its source and custodian first.</p>
+  </details>
 
   <div class="practice">
     <div class="practice-label">Practice</div>
-    <p>Prepare a one-page agreement for sharing a Seychelles habitat layer between a survey team and a planning authority. Specify the authoritative version, permitted uses, acknowledgement, update route and treatment of sensitive fields.</p>
+    <p>List the layers you use for one task. For each, record the custodian, the licence, whether you may share it, how sensitive it is and how often it is updated. Then draft who should look after one key layer in future.</p>
+    <p>Use <a href="exercises.html#exercise-02">Workbook exercise 02: Source and rights register</a> and <a href="exercises.html#exercise-06">Workbook exercise 06: National stewardship agreement</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="data-directory.html#ds-maritime-boundaries">Marine Regions Maritime Boundaries and EEZs v12</a></li>
+      <li><a href="data-directory.html#ds-iho-sea-areas">Marine Regions IHO Sea Areas v3</a></li>
+      <li><a href="data-directory.html#ds-obis">OBIS integrated marine species occurrences</a></li>
+      <li><a href="data-directory.html#ds-gbif">GBIF integrated biodiversity occurrence records</a></li>
+      <li><a href="data-directory.html#ds-wdpa">World Database on Protected Areas (WDPA)</a></li>
+      <li><a href="data-directory.html#ds-osm-seychelles">OpenStreetMap geographic features, Seychelles extract</a></li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h2>Key terms</h2>
+    <ul>
+      <li><a href="glossary.html#term-msdi">MSDI</a></li>
+      <li><a href="glossary.html#term-data-sovereignty">Data sovereignty</a></li>
+      <li><a href="glossary.html#term-data-governance">Data governance</a></li>
+      <li><a href="glossary.html#term-data-custodian">Data custodian</a></li>
+      <li><a href="glossary.html#term-data-stewardship">Data stewardship</a></li>
+      <li><a href="glossary.html#term-metadata">Metadata</a></li>
+      <li><a href="glossary.html#term-data-lineage">Data lineage</a></li>
+      <li><a href="glossary.html#term-data-licence">Data licence</a></li>
+      <li><a href="glossary.html#term-fair-principles">FAIR principles</a></li>
+      <li><a href="glossary.html#term-interoperability">Interoperability</a></li>
+      <li><a href="glossary.html#term-ogc-standards">OGC standards</a></li>
+      <li><a href="glossary.html#term-wms">WMS</a></li>
+      <li><a href="glossary.html#term-wfs">WFS</a></li>
+    </ul>
   </div>
 
   <div class="references">
     <h2>References</h2>
     <ul>
-      <li><a href="https://iho.int/en/msdiwg" target="_blank" rel="noopener">IHO Marine Spatial Data Infrastructure</a></li>
+      <li><a href="https://iho.int/en/msdiwg" target="_blank" rel="noopener">IHO Marine Spatial Data Infrastructures Working Group</a></li>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications, including S-100</a></li>
       <li><a href="https://www.ogc.org/standards/" target="_blank" rel="noopener">OGC standards</a></li>
+      <li><a href="https://www.go-fair.org/fair-principles/" target="_blank" rel="noopener">GO FAIR: FAIR principles</a></li>
+      <li><a href="https://www.gida-global.org/care" target="_blank" rel="noopener">Global Indigenous Data Alliance: CARE principles</a></li>
+      <li><a href="https://obis.org/" target="_blank" rel="noopener">Ocean Biodiversity Information System (OBIS)</a></li>
     </ul>
   </div>
+
+  <nav class="journey-nav" aria-label="Practitioner journey">
+    <a href="cluster-3-data-quality.html">← Knowledge Cluster 3: Data Types and Quality</a>
+    <a href="cluster-5-decisions.html">Practical Cluster: From Data to Decisions →</a>
+  </nav>
 
 </main>
 
