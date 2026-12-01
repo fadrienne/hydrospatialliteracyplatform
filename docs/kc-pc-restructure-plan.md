@@ -157,6 +157,8 @@ Work on a branch (for example `content/kc-pc-restructure`). One pull request per
 4. File names stay as they are (D8); only visible labels and content change.
 
 ### Phase 1: KC / PC naming and flow across the site (labels only)
+Status: done (1 December 2026), except the homepage tile descriptions, which stay until the cluster content is rewritten (they describe content the new pages will add). Data-directory and glossary filters now read KC1-KC4 and PC; their internal `data-cluster` values are unchanged.
+
 Files that mention clusters: `index.html`, `about.html`, `card-deck.html`, `glossary.html`, `data-directory.html`, `practitioner-guides.html`, and the five cluster pages.
 1. Cluster heroes: `Cluster 1` → `Knowledge Cluster 1 · KC1` ... `Cluster 5` → `Practical Cluster · PC`.
 2. Homepage: already done (1 December 2026). The intro reads "Four knowledge clusters and one practical cluster."; PC sits under its own "Practical cluster" label with a sky-blue tile. Still to do: rewrite tile descriptions so they match the page content (KC1 currently promises "what hydrospatial science is", which the page does not yet cover).
