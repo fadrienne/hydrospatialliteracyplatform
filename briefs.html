@@ -47,7 +47,7 @@ a:hover{text-decoration:underline}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:680px){.main{padding:1.5rem 1rem 3rem}.persona-guides{grid-template-columns:1fr}.pg-head,.pg-body{padding:1rem 1.25rem}}
 </style>
-<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){if(!window.location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 
@@ -75,7 +75,7 @@ a:hover{text-decoration:underline}
 
   <div class="persona-guides">
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-navigation">
       <div class="pg-head">
         <div class="pg-title">Survey evidence for safe navigation</div>
       </div>
@@ -104,7 +104,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-coastal">
       <div class="pg-head">
         <div class="pg-title">Shoreline change and coastal protection</div>
       </div>
@@ -134,7 +134,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-fisheries">
       <div class="pg-head">
         <div class="pg-title">Spatial evidence for fisheries measures</div>
       </div>
@@ -164,7 +164,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-emergency">
       <div class="pg-head">
         <div class="pg-title">Marine data for emergency response</div>
       </div>
@@ -194,7 +194,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-blue-carbon">
       <div class="pg-head">
         <div class="pg-title">Mapping blue carbon habitats</div>
       </div>
@@ -223,7 +223,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-data-control">
       <div class="pg-head">
         <div class="pg-title">Keeping national marine data under national control</div>
       </div>

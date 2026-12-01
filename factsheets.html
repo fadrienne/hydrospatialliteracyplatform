@@ -47,7 +47,7 @@ a:hover{text-decoration:underline}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:680px){.main{padding:1.5rem 1rem 3rem}.persona-guides{grid-template-columns:1fr}.pg-head,.pg-body{padding:1rem 1.25rem}}
 </style>
-<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){if(!window.location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 
@@ -75,7 +75,7 @@ a:hover{text-decoration:underline}
 
   <div class="persona-guides">
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-reference-surfaces">
       <div class="pg-head">
         <div class="pg-title">Depth and reference surfaces</div>
       </div>
@@ -103,7 +103,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-coordinate-systems">
       <div class="pg-head">
         <div class="pg-title">Coordinate reference systems in Seychelles</div>
       </div>
@@ -132,7 +132,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-gebco">
       <div class="pg-head">
         <div class="pg-title">Reading the GEBCO grid</div>
       </div>
@@ -161,7 +161,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-s44">
       <div class="pg-head">
         <div class="pg-title">IHO S-44 survey orders</div>
       </div>
@@ -189,7 +189,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-fitness">
       <div class="pg-head">
         <div class="pg-title">Fitness for purpose</div>
       </div>
@@ -218,7 +218,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="fs-metadata">
       <div class="pg-head">
         <div class="pg-title">Metadata and licences</div>
       </div>
