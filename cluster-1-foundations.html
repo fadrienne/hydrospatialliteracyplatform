@@ -93,14 +93,14 @@ a:hover{text-decoration:underline}
 
   <h2>What hydrospatial means</h2>
   <p>Hydrography has long been about measuring the seabed and the water above it to make safe nautical charts. <a href="glossary.html#term-hydrospatial">Hydrospatial</a> widens that view. It treats the seabed, water column, sea surface and coast as one connected space, and links those observations to the people and institutions who use them for planning, conservation, fisheries and climate adaptation.</p>
-  <p>For Seychelles this is not abstract. The country has about 455 km² of land and an <a href="glossary.html#term-eez">exclusive economic zone (EEZ)</a> of roughly 1.3 million km². Almost every national decision about fishing, tourism, protected areas or coastal works rests on marine spatial data. Hydrospatial literacy is the ability to ask whether that data can support the decision in front of you.</p>
+  <p>For Seychelles this is not abstract. The country has about 455 km² of land and an <a href="glossary.html#term-eez">exclusive economic zone (EEZ)</a> of about 1.35 million km². Almost every national decision about fishing, tourism, protected areas or coastal works rests on marine spatial data. Hydrospatial literacy is the ability to ask whether that data can support the decision in front of you.</p>
 
   <h2>Start with the question, not the dataset</h2>
   <p>The same dataset can support one decision and fail another. A free global depth grid describes the Seychelles Bank well enough for a national overview, but it is far too coarse to plan the approach to a harbour in Victoria.</p>
   <p>Before you choose any data, write down four things: the decision being made, the area it covers (including the outer islands if it is a national question), the smallest feature that matters, such as a reef channel or a mooring, and how much uncertainty is acceptable. Remember that a gap in a global dataset is not proof that nothing is there. Local knowledge and national survey records are evidence too.</p>
 
   <h2>Position: where on the map</h2>
-  <p>Every coordinate is measured against a model of the Earth called a <a href="glossary.html#term-datum">datum</a>, and most maps then flatten the curved Earth using a projection. Together these make up the <a href="glossary.html#term-coordinate-reference-system">coordinate reference system (CRS)</a>. In Seychelles you will often meet WGS 84 latitude and longitude (used by GPS), UTM zone 40 South (which gives coordinates in metres) and older maps on the Mahé 1971 datum. The same reef has different coordinates in each.</p>
+  <p>Every coordinate is measured against a model of the Earth called a <a href="glossary.html#term-datum">datum</a>, and most maps then flatten the curved Earth using a projection. Together these make up the <a href="glossary.html#term-coordinate-reference-system">coordinate reference system (CRS)</a>. In Seychelles you will often meet WGS 84 latitude and longitude (used by GPS), UTM zones 38 to 40 South (which give coordinates in metres; the Inner Islands fall in zone 40, the outer islands further west in zones 38 and 39) and older maps on the Mahé 1971 datum. The same reef has different coordinates in each.</p>
   <p>Each CRS has an <a href="glossary.html#term-epsg-code">EPSG code</a>, such as EPSG:4326 for WGS 84, which helps software read it correctly. One point matters more than any other: telling software that a layer is in a certain CRS does not move the data. If the label is wrong, the layer stays in the wrong place. Moving data between systems properly is called <a href="glossary.html#term-reprojection">reprojection</a>.</p>
 
   <h2>Height and depth: measured from what?</h2>
@@ -219,6 +219,7 @@ a:hover{text-decoration:underline}
   <div class="references">
     <h2>References</h2>
     <ul>
+      <li><a href="https://seymsp.com/" target="_blank" rel="noopener">Seychelles Marine Spatial Plan Initiative</a></li>
       <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications</a></li>
       <li><a href="https://epsg.org/" target="_blank" rel="noopener">EPSG Geodetic Parameter Dataset</a></li>
       <li><a href="https://psmsl.org/" target="_blank" rel="noopener">Permanent Service for Mean Sea Level (PSMSL)</a></li>
