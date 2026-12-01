@@ -61,7 +61,7 @@ a:hover{text-decoration:underline}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.controls{padding:0.75rem 1rem}.directory{padding:1.25rem 1rem 3rem;grid-template-columns:1fr}}
 </style>
-<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){if(!window.location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 <nav class="nav">
@@ -98,7 +98,7 @@ a:hover{text-decoration:underline}
 <div class="directory" id="directory">
   <div class="empty" id="empty">No datasets match your search.</div>
 
-  <div class="card" data-cluster="2">
+  <div class="card" id="ds-gebco-2026" data-cluster="2">
     <div class="card-head"><div class="card-title">GEBCO_2026 global bathymetric grid</div><div class="card-provider">GEBCO / IHO / IOC-UNESCO / Seabed 2030</div></div>
     <div class="card-body">
       <div class="card-use">Global 15-arc-second coverage includes Seychelles. HTTP 200 product metadata verified. Provider documents global files, OPeNDAP and regional extraction; no data file tested.</div>
@@ -111,7 +111,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="2">
+  <div class="card" id="ds-etopo-2022" data-cluster="2">
     <div class="card-head"><div class="card-title">ETOPO 2022 global relief model</div><div class="card-provider">NOAA NCEI</div></div>
     <div class="card-body">
       <div class="card-use">Global topography and bathymetry covers WIO. Product page verified; direct download not verified.</div>
@@ -410,7 +410,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-gshhg" data-cluster="1">
     <div class="card-head"><div class="card-title">GSHHG global shoreline database v2.3.7</div><div class="card-provider">GSHHG authors / Generic Mapping Tools</div></div>
     <div class="card-body">
       <div class="card-use">Global shoreline includes WIO islands. Anonymous partial download verified. LGPL-3.0; retain notices and attribution.</div>
@@ -423,7 +423,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-natural-earth-coastline" data-cluster="1">
     <div class="card-head"><div class="card-title">Natural Earth 1:10m coastline</div><div class="card-provider">Natural Earth</div></div>
     <div class="card-body">
       <div class="card-use">Global small-scale coastline covers WIO but may omit small Seychelles features. Anonymous partial download verified. Unsuitable for navigation or engineering.</div>
@@ -436,7 +436,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-osm-seychelles" data-cluster="1">
     <div class="card-head"><div class="card-title">OpenStreetMap geographic features, Seychelles extract</div><div class="card-provider">OpenStreetMap contributors / Geofabrik</div></div>
     <div class="card-body">
       <div class="card-use">Covers mapped Seychelles coast and infrastructure with variable volunteer completeness. HTTP 206 range sample verified. ODbL 1.0.</div>
@@ -449,7 +449,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-psmsl-point-la-rue" data-cluster="1">
     <div class="card-head"><div class="card-title">PSMSL monthly mean sea level, Point La Rue</div><div class="card-provider">Permanent Service for Mean Sea Level / NOC</div></div>
     <div class="card-body">
       <div class="card-use">Point La Rue, Seychelles (-4.667, 55.533), station 1846. Anonymous 512-byte data sample verified. Reference datum and QC flags matter.</div>
@@ -462,7 +462,7 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-copernicus-dem" data-cluster="1">
     <div class="card-head"><div class="card-title">Copernicus DEM GLO-30 digital surface model</div><div class="card-provider">ESA / DLR / Airbus; AWS distribution by Sinergise</div></div>
     <div class="card-body">
       <div class="card-use">Public AWS route needs no account. Seychelles-area objects exist in bucket. DSM supports terrestrial coastal context, not seabed depth.</div>

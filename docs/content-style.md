@@ -17,7 +17,7 @@ It goes with `docs/kc-pc-restructure-plan.md` and the templates in `docs/templat
 | Knowledge Cluster (KC) | knowledge module, unit |
 | Practical Cluster (PC) | practitioner cluster |
 
-- Hero tags: `Knowledge Cluster 1 · KC1` ... `Knowledge Cluster 4 · KC4`, `Practical Cluster · PC`.
+- Hero tags: `Knowledge Cluster 1` ... `Knowledge Cluster 4`, `Practical Cluster`.
 - Detail page hero tags: `KC1 · Practitioner details` ... `PC · Practitioner details`.
 - In running text, write the full name the first time on a page, then the short form: "Knowledge Cluster 2 (KC2)", then "KC2".
 - File names never change (for example `cluster-5-decisions.html` stays).

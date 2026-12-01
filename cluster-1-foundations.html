@@ -45,6 +45,17 @@ a:hover{text-decoration:underline}
 /* FOOTER */
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
 </style>
 <script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
 </head>
@@ -58,39 +69,151 @@ a:hover{text-decoration:underline}
 </nav>
 
 <div class="hero">
-  <div class="cluster-tag">Knowledge Cluster 1 · KC1</div>
+  <div class="cluster-tag">Knowledge Cluster 1</div>
   <h1><a href="glossary.html#term-hydrospatial">Hydrospatial</a> Foundations</h1>
-  <p class="hero-summary">How to define a spatial question, handle coordinate reference systems and datums, and apply a reproducible workflow before choosing or combining marine data products.</p>
-  <p class="meta">Last reviewed November 2026</p>
+  <p class="hero-summary">How to frame a marine spatial question and keep track of where your data sit, both across the map and up and down.</p>
+  <p class="meta">Last reviewed December 2026</p>
 </div>
 
 <main class="content">
 
-  <h2>Define the spatial question</h2>
-  <p>A Seychelles marine dataset can support one decision and fail another. A regional grid may describe the Seychelles Bank while missing the detail needed for a harbour approach. Define the decision, spatial extent, minimum feature size and acceptable uncertainty before choosing a product. Include the outer islands when a national analysis requires them.</p>
-  <p>Hydrospatial work joins observations to the institutions that maintain and use them. Treat local knowledge and national survey holdings as evidence alongside global products. Record where imported products leave gaps rather than interpreting gaps as absent habitats or activity.</p>
+  <div class="practice">
+    <p>Every map, chart and depth grid answers two questions: where is this, and how high or deep is it? Those answers only make sense if you know what they are measured from. Two datasets of Mahé can look perfectly aligned on screen yet sit metres apart, or give depths from different zero lines. This cluster explains what hydrospatial means, why it matters for a country whose territory is more than 99% ocean, and how to set up a question so the data you choose can actually answer it. You will see the difference between position and height, why there is more than one "sea level", and a simple routine for checking data before you combine it. Everything later in the platform builds on this.</p>
+  </div>
 
-  <h2>Separate position from height</h2>
-  <p>A <a href="glossary.html#term-coordinate-reference-system">coordinate reference system</a> describes how coordinates relate to Earth. Record the <a href="glossary.html#term-datum">datum</a>, coordinate order, units and projection. Geographic coordinates usually require longitude and latitude; a projected layer uses linear units. Confirm the actual CRS from <a href="glossary.html#term-metadata">metadata</a> before transforming a layer. Assigning a CRS label does not transform coordinates.</p>
-  <p><a href="glossary.html#term-gnss">GNSS</a> commonly reports ellipsoidal height. An <a href="glossary.html#term-orthometric-height">orthometric height</a> uses a gravity-related reference, often a <a href="glossary.html#term-geoid">geoid</a> model. The familiar relationship between ellipsoidal height, orthometric height and geoid undulation depends on compatible conventions. Do not use a global geoid correction as a substitute for a documented local vertical transformation.</p>
+  <p><strong>Where this fits:</strong> Stop 1 of 5 in the practitioner journey. Next: <a href="cluster-2-seabed.html">Seabed and Water Column</a>. The question at this stop: <em>What exactly am I asking, and where is "here"?</em></p>
 
-  <h2>Keep depth references explicit</h2>
-  <p>A <a href="glossary.html#term-chart-datum">chart datum</a> provides a reference for charted depths. <a href="glossary.html#term-mean-sea-level">Mean sea level</a>, a <a href="glossary.html#term-tidal-datum">tidal datum</a> and the satellite reference <a href="glossary.html#term-ellipsoid">ellipsoid</a> are not interchangeable. A bathymetric grid may combine sources with different vertical references or incompletely known origins. Check product documentation and retain unresolved differences in the uncertainty statement.</p>
-  <p>For a Mahé coastal assessment, list each elevation source, reference surface, tidal observation period and transformation. State whether depths increase downward and elevations increase upward. Never subtract two rasters solely because they appear aligned on screen.</p>
-
-  <h2>Apply a reproducible workflow</h2>
+  <h2>What you will be able to do</h2>
   <ol>
-    <li>State the intended use and decision scale.</li>
-    <li>Record source version, horizontal CRS and vertical reference.</li>
-    <li>Check units, axis order, land masks and <a href="glossary.html#term-nodata">nodata</a> conventions.</li>
-    <li>Transform using a documented operation and retain the originals.</li>
-    <li>Inspect known positions and quantify remaining misalignment.</li>
-    <li>Report what the evidence can support and what requires a local survey.</li>
+    <li>Explain what hydrospatial means and why it matters for Seychelles.</li>
+    <li>Define a spatial question by its decision, area, detail and acceptable uncertainty.</li>
+    <li>Distinguish horizontal position from height and depth references.</li>
+    <li>Check a dataset's reference systems before combining it with others.</li>
   </ol>
+
+  <h2>What hydrospatial means</h2>
+  <p>Hydrography has long been about measuring the seabed and the water above it to make safe nautical charts. <a href="glossary.html#term-hydrospatial">Hydrospatial</a> widens that view. It treats the seabed, water column, sea surface and coast as one connected space, and links those observations to the people and institutions who use them for planning, conservation, fisheries and climate adaptation.</p>
+  <p>For Seychelles this is not abstract. The country has about 455 km² of land and an <a href="glossary.html#term-eez">exclusive economic zone (EEZ)</a> of roughly 1.3 million km². Almost every national decision about fishing, tourism, protected areas or coastal works rests on marine spatial data. Hydrospatial literacy is the ability to ask whether that data can support the decision in front of you.</p>
+
+  <h2>Start with the question, not the dataset</h2>
+  <p>The same dataset can support one decision and fail another. A free global depth grid describes the Seychelles Bank well enough for a national overview, but it is far too coarse to plan the approach to a harbour in Victoria.</p>
+  <p>Before you choose any data, write down four things: the decision being made, the area it covers (including the outer islands if it is a national question), the smallest feature that matters, such as a reef channel or a mooring, and how much uncertainty is acceptable. Remember that a gap in a global dataset is not proof that nothing is there. Local knowledge and national survey records are evidence too.</p>
+
+  <h2>Position: where on the map</h2>
+  <p>Every coordinate is measured against a model of the Earth called a <a href="glossary.html#term-datum">datum</a>, and most maps then flatten the curved Earth using a projection. Together these make up the <a href="glossary.html#term-coordinate-reference-system">coordinate reference system (CRS)</a>. In Seychelles you will often meet WGS 84 latitude and longitude (used by GPS), UTM zone 40 South (which gives coordinates in metres) and older maps on the Mahé 1971 datum. The same reef has different coordinates in each.</p>
+  <p>Each CRS has an <a href="glossary.html#term-epsg-code">EPSG code</a>, such as EPSG:4326 for WGS 84, which helps software read it correctly. One point matters more than any other: telling software that a layer is in a certain CRS does not move the data. If the label is wrong, the layer stays in the wrong place. Moving data between systems properly is called <a href="glossary.html#term-reprojection">reprojection</a>.</p>
+
+  <h2>Height and depth: measured from what?</h2>
+  <p>Heights and depths need a zero line, and there are several to choose from. A satellite positioning (<a href="glossary.html#term-gnss">GNSS</a>) receiver gives height above the <a href="glossary.html#term-ellipsoid">ellipsoid</a>, a smooth mathematical shape. Land maps usually give height above the <a href="glossary.html#term-geoid">geoid</a>, a surface based on gravity that sits close to <a href="glossary.html#term-mean-sea-level">mean sea level</a>. Nautical charts give depth below <a href="glossary.html#term-chart-datum">chart datum</a>, a low-tide level chosen so that the real water depth is rarely less than the charted figure.</p>
+  <p>These surfaces can differ by metres or more, so a depth or height means little until you know its reference. On Mahé, long-term sea-level records from the tide gauge at Pointe La Rue help relate these surfaces to each other locally.</p>
+
+  <figure>
+    <svg viewBox="0 0 480 360" role="img" aria-label="Cross-section of an island and the sea showing the ellipsoid, geoid, mean sea level, sea level now, chart datum and seabed, with the heights and depths measured from each">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#0a1e3a"/></marker>
+        <marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#e8921e"/></marker>
+        <marker id="ah-ocean" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1e82c0"/></marker>
+      </defs>
+      <rect x="150" y="140" width="330" height="220" fill="#87ceeb" fill-opacity="0.35"/>
+      <line x1="150" y1="140" x2="480" y2="140" stroke="#1e82c0" stroke-width="2"/>
+      <path d="M0,360 L0,190 C40,170 70,70 105,62 C140,70 160,130 175,165 C220,230 280,290 340,300 C400,306 440,296 480,300 L480,360 Z" fill="#d4dde6"/>
+      <path d="M163,140 C168,150 171,158 175,165 C220,230 280,290 340,300 C400,306 440,296 480,300" fill="none" stroke="#0a2a52" stroke-width="2"/>
+      <line x1="160" y1="162" x2="480" y2="162" stroke="#0a1e3a" stroke-width="1.5" stroke-dasharray="2 4"/>
+      <path d="M0,182 C80,172 160,190 240,178 C320,168 400,188 480,176" fill="none" stroke="#1e82c0" stroke-width="2.5"/>
+      <line x1="0" y1="110" x2="480" y2="110" stroke="#e8921e" stroke-width="2.5"/>
+      <line x1="165" y1="232" x2="480" y2="232" stroke="#0a1e3a" stroke-width="1.5" stroke-dasharray="7 5"/>
+      <circle cx="105" cy="62" r="5" fill="#0a2a52"/>
+      <line x1="95" y1="110" x2="95" y2="70" stroke="#e8921e" stroke-width="2" marker-end="url(#ah-amber)"/>
+      <line x1="120" y1="181" x2="120" y2="70" stroke="#1e82c0" stroke-width="2" marker-end="url(#ah-ocean)"/>
+      <line x1="40" y1="113" x2="40" y2="174" stroke="#0a1e3a" stroke-width="1.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <line x1="380" y1="234" x2="380" y2="299" stroke="#0a1e3a" stroke-width="2" marker-end="url(#ah)"/>
+      <line x1="300" y1="230" x2="300" y2="144" stroke="#0a1e3a" stroke-width="2" marker-end="url(#ah)"/>
+      <g font-family="DM Sans, sans-serif" font-size="14" fill="#0a1e3a">
+        <text x="105" y="46" text-anchor="middle">Survey mark</text>
+        <text x="474" y="103" text-anchor="end">Ellipsoid</text>
+        <text x="474" y="134" text-anchor="end">Sea level now</text>
+        <text x="474" y="157" text-anchor="end">Mean sea level</text>
+        <text x="474" y="198" text-anchor="end">Geoid</text>
+        <text x="474" y="226" text-anchor="end">Chart datum</text>
+        <text x="474" y="330" text-anchor="end">Seabed</text>
+        <text x="374" y="276" text-anchor="end">Depth</text>
+        <text x="306" y="214">Tide</text>
+        <text x="12" y="262" font-size="13">h: height above ellipsoid</text>
+        <text x="12" y="284" font-size="13">H: height above geoid</text>
+        <text x="12" y="306" font-size="13">N: geoid separation</text>
+        <text x="12" y="340" font-size="12" fill="#4a5a6a">Not to scale</text>
+        <text x="80" y="95" font-size="15" font-weight="500">h</text>
+        <text x="127" y="140" font-size="15" font-weight="500">H</text>
+        <text x="24" y="148" font-size="15" font-weight="500">N</text>
+      </g>
+    </svg>
+    <figcaption>The same place can have several heights and depths, depending on which reference surface you measure from: the ellipsoid, the geoid or chart datum.</figcaption>
+  </figure>
+
+  <div class="practice">
+    <div class="practice-label">Common mistakes</div>
+    <ul>
+      <li>Changing a layer's CRS label to make it line up. The coordinates do not move, so the error is hidden.</li>
+      <li>Trusting two layers because they look aligned on screen. They can still be metres apart.</li>
+      <li>Subtracting a land elevation grid from a depth grid without checking that both use the same zero line.</li>
+      <li>Reading an empty area in a global dataset as proof that no reef, habitat or fishing is there.</li>
+      <li>Using a national-scale grid for a site-scale decision such as a harbour approach.</li>
+    </ul>
+  </div>
+
+  <h2>Check your understanding</h2>
+  <details>
+    <summary>A colleague sends you a depth grid of the Seychelles Bank with no note about its vertical reference. What do you ask before using it?</summary>
+    <p>Ask what the depths are measured from (chart datum, mean sea level or the ellipsoid) and whether depths are positive downward. Without this you cannot safely combine the grid with tide data or other grids, because their zero lines may differ by metres.</p>
+  </details>
+  <details>
+    <summary>Two coastline layers for Praslin do not overlap. Someone fixes this by changing one layer's CRS in the software until they match. What went wrong?</summary>
+    <p>Changing the CRS label does not transform the coordinates. The mismatch is probably a datum or CRS difference, or an error in one source. Find each layer's real CRS in its metadata, reproject properly and check the result against known points.</p>
+  </details>
+  <details>
+    <summary>Your GPS height for a survey mark on Mahé differs from the height on the map by several metres. Which one is wrong?</summary>
+    <p>Probably neither. The GPS gives height above the ellipsoid, while the map gives height above the geoid. The difference between the two surfaces is the geoid separation (N in the diagram).</p>
+  </details>
+  <details>
+    <summary>You are asked whether a free global depth grid is good enough to plan a mooring in a bay off La Digue. What do you check first?</summary>
+    <p>Start from the question: the smallest feature that matters (the mooring footprint, nearby coral) and the acceptable uncertainty. Then compare that with the grid's cell size and sources. A global grid is usually too coarse and partly predicted, so a local survey is likely needed.</p>
+  </details>
 
   <div class="practice">
     <div class="practice-label">Practice</div>
-    <p>Compare a GEBCO extract with a terrestrial elevation product around Mahé. Write a short note identifying which cells represent seabed information, which represent land elevations and why the combined surface cannot establish safe navigable depth.</p>
+    <p>Pick two layers you use around Mahé, for example a depth grid and a land elevation model. For each, record the horizontal CRS, the vertical reference, the units and whether depths are positive downward. Then note which questions the combined layers can answer and which would need a local survey.</p>
+    <p>Use <a href="exercises.html#exercise-03">Workbook exercise 03: Coordinate and datum worksheet</a>. To frame the question first, start with <a href="exercises.html#exercise-01">Workbook exercise 01: Decision brief</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="data-directory.html#ds-psmsl-point-la-rue">PSMSL monthly mean sea level, Point La Rue</a></li>
+      <li><a href="data-directory.html#ds-copernicus-dem">Copernicus DEM GLO-30 digital surface model</a></li>
+      <li><a href="data-directory.html#ds-gebco-2026">GEBCO_2026 global bathymetric grid</a></li>
+      <li><a href="data-directory.html#ds-gshhg">GSHHG global shoreline database</a></li>
+      <li><a href="data-directory.html#ds-natural-earth-coastline">Natural Earth 1:10m coastline</a></li>
+      <li><a href="data-directory.html#ds-osm-seychelles">OpenStreetMap geographic features, Seychelles extract</a></li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h2>Key terms</h2>
+    <ul>
+      <li><a href="glossary.html#term-hydrospatial">Hydrospatial</a></li>
+      <li><a href="glossary.html#term-eez">Exclusive economic zone (EEZ)</a></li>
+      <li><a href="glossary.html#term-coordinate-reference-system">Coordinate reference system</a></li>
+      <li><a href="glossary.html#term-datum">Datum</a></li>
+      <li><a href="glossary.html#term-epsg-code">EPSG code</a></li>
+      <li><a href="glossary.html#term-reprojection">Reprojection</a></li>
+      <li><a href="glossary.html#term-gnss">GNSS</a></li>
+      <li><a href="glossary.html#term-ellipsoid">Ellipsoid</a></li>
+      <li><a href="glossary.html#term-geoid">Geoid</a></li>
+      <li><a href="glossary.html#term-orthometric-height">Orthometric height</a></li>
+      <li><a href="glossary.html#term-mean-sea-level">Mean sea level</a></li>
+      <li><a href="glossary.html#term-chart-datum">Chart datum</a></li>
+      <li><a href="glossary.html#term-vertical-datum">Vertical datum</a></li>
+    </ul>
   </div>
 
   <div class="references">
@@ -98,8 +221,17 @@ a:hover{text-decoration:underline}
     <ul>
       <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications</a></li>
       <li><a href="https://epsg.org/" target="_blank" rel="noopener">EPSG Geodetic Parameter Dataset</a></li>
+      <li><a href="https://psmsl.org/" target="_blank" rel="noopener">Permanent Service for Mean Sea Level (PSMSL)</a></li>
+      <li><a href="https://tidesandcurrents.noaa.gov/datum_options.html" target="_blank" rel="noopener">NOAA: tidal datums explained</a></li>
+      <li><a href="https://www.gebco.net/" target="_blank" rel="noopener">GEBCO data products</a></li>
+      <li><a href="https://proj.org/" target="_blank" rel="noopener">PROJ coordinate transformation software</a></li>
     </ul>
   </div>
+
+  <nav class="journey-nav" aria-label="Practitioner journey">
+    <span></span>
+    <a href="cluster-2-seabed.html">Knowledge Cluster 2: Seabed and Water Column →</a>
+  </nav>
 
 </main>
 

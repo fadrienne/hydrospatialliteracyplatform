@@ -60,7 +60,7 @@ How the flow shows up on every page:
 
 | # | Block | Built with | Content rules |
 |---|-------|-----------|---------------|
-| 1 | **Hero** | existing `.hero` | Tag: `Knowledge Cluster 1 · KC1`. Title unchanged. `hero-summary` = one sentence. "Last reviewed" date. |
+| 1 | **Hero** | existing `.hero` | Tag: `Knowledge Cluster 1`. Title unchanged. `hero-summary` = one sentence. "Last reviewed" date. |
 | 2 | **Summary** | `.practice` box, no label | 100-150 words. What this cluster is about and why it matters in Seychelles. No acronyms without explanation, no "do not" rules. Written for a minister, a fisher, a planner. |
 | 3 | **Where this fits** | one `p` | "Stop 1 of 5 in the practitioner journey. Next: KC2..." plus the journey question for this stop. |
 | 4 | **What you will be able to do** | `h2` + `ol` | 3-4 outcomes, each starting with a verb. |
@@ -77,7 +77,7 @@ How the flow shows up on every page:
 
 ### 4b. PC page (differences from the KC template)
 
-- Hero tag: `Practical Cluster · PC`.
+- Hero tag: `Practical Cluster`.
 - Block 3 becomes **"Before you start"**: a 4-line checklist linking back to KC1-KC4 ("Have you fixed your references? (KC1)", etc.).
 - Add a **worked example** of the five-field decision brief (action, authority, evidence, uncertainty, review date), filled in for a hypothetical Seychelles decision.
   - The example sits in a `.practice` box whose label reads **"Hypothetical example"**, so it is never mistaken for a real decision.
@@ -160,7 +160,7 @@ Work on a branch (for example `content/kc-pc-restructure`). One pull request per
 Status: done (1 December 2026), except the homepage tile descriptions, which stay until the cluster content is rewritten (they describe content the new pages will add). Data-directory and glossary filters now read KC1-KC4 and PC; their internal `data-cluster` values are unchanged.
 
 Files that mention clusters: `index.html`, `about.html`, `card-deck.html`, `glossary.html`, `data-directory.html`, `practitioner-guides.html`, and the five cluster pages.
-1. Cluster heroes: `Cluster 1` → `Knowledge Cluster 1 · KC1` ... `Cluster 5` → `Practical Cluster · PC`.
+1. Cluster heroes: `Cluster 1` → `Knowledge Cluster 1` ... `Cluster 5` → `Practical Cluster`.
 2. Homepage: already done (1 December 2026). The intro reads "Four knowledge clusters and one practical cluster."; PC sits under its own "Practical cluster" label with a sky-blue tile. Still to do: rewrite tile descriptions so they match the page content (KC1 currently promises "what hydrospatial science is", which the page does not yet cover).
 3. Practitioner guides: chips `C1 Foundations` → `KC1 Foundations` ... `C5 Decisions` → `PC Decisions`. Add one line per role: "Start at: KCx".
 4. Card deck, about page, glossary and data directory: update any "Cluster N" / "CN" wording.
@@ -168,6 +168,8 @@ Files that mention clusters: `index.html`, `about.html`, `card-deck.html`, `glos
 6. Optional, needs your call: the large "05" watermark in the PC hero is set in CSS (`content:'05'`). Changing it to "PC" changes text, not style. Leave it if in doubt.
 
 ### Phase 2: Pilot KC1 (main page)
+Status: done. Gate G1 passed (KC1 approved, 1 December 2026). Template unchanged.
+
 1. Build KC1 with all blocks 1-11, 13, 14 from the template (block 12 comes later).
 2. Draw the KC1 diagram.
 3. Review against the **cluster checklist** (section 8).
