@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seabed and Water Column: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c2:#1a3a6e;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c2);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'02';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c2)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c2);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c2);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Knowledge Cluster 2 · Practitioner details</div>
+  <h1>Seabed and Water Column: practitioner details</h1>
+  <p class="hero-summary">Checking gridded bathymetry, specifying surveys, correcting the measurement chain and handling water-column observations.</p>
+  <p class="meta">Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>Hydrographic surveyors, GIS officers, oceanographers and analysts who use or commission seabed and water-column data in Seychelles.</p>
+    <p>New to this topic? Start with the <a href="cluster-2-seabed.html">Knowledge Cluster 2 overview</a>.</p>
+  </div>
+
+  <h2>Interrogate gridded bathymetry</h2>
+  <p>GEBCO_2026 is a global grid at 15 arc-seconds, about 450 m at the equator. Cell spacing describes the output grid, not how densely the seabed was measured. Download the matching Type Identifier (TID) grid, which records the source of each cell. Codes 10 to 17 are direct measurements (single-beam, multibeam, seismic, isolated soundings, chart soundings, lidar, optical and combinations). Code 40 is depth predicted from satellite-derived gravity and code 41 is interpolated. See GEBCO's documentation for the full code list.</p>
+  <p>Classify the TID grid over your area before using the depths. Across much of the deep EEZ, most cells are predicted. To see where real multibeam lines exist, check the IHO Data Centre for Digital Bathymetry viewer hosted by NOAA NCEI. Where no survey exists, the Seychelles Marine Spatial Plan used published, modelled seafloor geomorphology for deep-water features; state clearly when you do the same.</p>
+
+  <h2>Choose the survey method</h2>
+  <ol>
+    <li>Single-beam echo sounder: one depth below the vessel; adequate for line surveys and checks, leaves gaps between lines.</li>
+    <li>Multibeam echo sounder: full swath coverage; needs calibrated positioning, motion, timing and sound speed. Records backscatter for seabed classification.</li>
+    <li>Side-scan sonar: seabed imagery for objects and texture; not a bathymetric surface on its own.</li>
+    <li>Airborne lidar and satellite-derived bathymetry: shallow, clear water only. The Copernicus Marine global coastal satellite-derived bathymetry product (100 m, released November 2025) gives depths only where conditions allow, records the method used for each pixel and is not for navigation.</li>
+    <li>Crowdsourced bathymetry: depths logged by fishing boats and yachts. Useful for filling gaps when metadata on sensor, position and vertical reference is collected; follow IHO guidance on crowdsourced bathymetry.</li>
+  </ol>
+
+  <h2>Correct the measurement chain</h2>
+  <p>Acoustic range depends on two-way travel time and sound speed. Record transducer and antenna offsets, vessel draft and squat, positioning corrections, heave, pitch, roll and heading, and timing latency. Run a calibration (patch test) for the multibeam before the survey. Measure surface sound speed at the transducer and take sound speed profiles whenever conditions change, not at a fixed convenient interval; errors show up first at the outer beams of the swath.</p>
+  <p>Reduce depths to chart datum with observed or predicted tides, or with a GNSS-based vertical reduction where a documented ellipsoid-to-chart-datum separation exists. Run cross-lines to check consistency, keep rejected soundings and processing logs, and propagate uncertainty for each sounding (total propagated uncertainty).</p>
+
+  <h2>Survey standards: IHO S-44</h2>
+  <p>IHO S-44 sets minimum standards by survey order. Total vertical uncertainty (TVU) allowed at 95% confidence is calculated as the square root of a² + (b &times; d)², where d is depth. Typical values from S-44 Edition 6:</p>
+  <ol>
+    <li>Exclusive Order: a = 0.15 m, b = 0.0075 (critical areas such as berths and shallow channels).</li>
+    <li>Special Order: a = 0.25 m, b = 0.0075 (areas where underkeel clearance is critical).</li>
+    <li>Order 1a: a = 0.5 m, b = 0.013 (shallower areas where features may be a concern).</li>
+    <li>Order 2: a = 1.0 m, b = 0.023 (deeper areas where a general description is enough).</li>
+  </ol>
+  <p>Horizontal limits and feature detection requirements also differ by order. Check the current edition before writing a specification.</p>
+
+  <h2>Water-column observations</h2>
+  <p>A CTD measures conductivity, temperature and pressure; salinity and depth are derived with specified algorithms (TEOS-10 is the current standard). Keep raw files, calibration certificates and quality flags. Argo floats profile temperature and salinity in the upper 2,000 m, at roughly one float per 3° square. For publication, use profiles in delayed or adjusted mode (DATA_MODE "D" or "A") and the _ADJUSTED variables; Deep Argo and biogeochemical floats are sparse in the Western Indian Ocean.</p>
+  <p>Before combining sources, set the sampling window, depth range and QC rules. Separate climatologies (such as World Ocean Atlas) from event observations, and remember that reanalyses (such as the Copernicus 1/12° global physics products) are model estimates constrained by observations. Account for monsoon seasons: the northwest monsoon and southeast trades change mixing, currents and surface temperature around the islands.</p>
+
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>A survey at 20 m depth. Special Order allows TVU of √(0.25² + (0.0075 &times; 20)²) = √(0.0625 + 0.0225) ≈ 0.29 m. Order 1a allows √(0.5² + (0.013 &times; 20)²) = √(0.25 + 0.0676) ≈ 0.56 m. A channel needing Special Order cannot be signed off on a survey that only meets Order 1a, even if the depths look plausible.</p>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>Purpose, area and required S-44 order stated.</li>
+      <li>Horizontal and vertical references, and the tide reduction method, stated.</li>
+      <li>Offsets, calibration, sound speed plan and cross-lines specified.</li>
+      <li>Grid source checked against the TID grid before use.</li>
+      <li>Water-column sampling window, depth range and QC rules recorded.</li>
+      <li>Deliverables, metadata and archive location agreed.</li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-08">Workbook exercise 08: Seychelles Bank exercise</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications, including S-44 and crowdsourced bathymetry guidance</a></li>
+      <li><a href="https://www.gebco.net/" target="_blank" rel="noopener">GEBCO grid and TID grid</a></li>
+      <li><a href="https://www.ncei.noaa.gov/products/international-hydrographic-organization-data-centre" target="_blank" rel="noopener">IHO Data Centre for Digital Bathymetry (NOAA NCEI)</a></li>
+      <li><a href="https://data.marine.copernicus.eu/product/BATHYMETRY_GLO_PHY_COASTAL_L4_MY_016_001/description" target="_blank" rel="noopener">Copernicus Marine global coastal satellite-derived bathymetry</a></li>
+      <li><a href="https://argo.ucsd.edu/data/" target="_blank" rel="noopener">Argo data guidance</a></li>
+      <li><a href="https://www.teos-10.org/" target="_blank" rel="noopener">TEOS-10</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="cluster-2-seabed.html">← Back to Knowledge Cluster 2</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

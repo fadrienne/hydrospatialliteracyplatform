@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Types and Quality: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c3:#1a5a90;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c3);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'03';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c3)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c3);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c3);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Knowledge Cluster 3 · Practitioner details</div>
+  <h1>Data Types and Quality: practitioner details</h1>
+  <p class="hero-summary">Processing levels, satellite products, quality flags, vessel data and provenance records for judging fitness for purpose.</p>
+  <p class="meta">Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>Analysts, GIS officers and scientists who select, filter and combine marine datasets and write quality statements for briefings.</p>
+    <p>New to this topic? Start with the <a href="cluster-3-data-quality.html">Knowledge Cluster 3 overview</a>.</p>
+  </div>
+
+  <h2>Know the processing level</h2>
+  <p>Satellite products are issued at processing levels. Level 2 gives geophysical values (such as chlorophyll or sea surface temperature) for each pixel of a single overpass. Level 3 grids and averages Level 2 data over time. Level 4 fills gaps using models or analysis, so some values are estimates rather than observations. Record the product name, version, algorithm and level, and check whether the algorithm changed between years before reading a difference as real environmental change.</p>
+
+  <h2>Satellite products near the coast</h2>
+  <p>Ocean colour retrievals need atmospheric correction and are affected by cloud, sun glint, river sediment and bright shallow seabed, all common around Mahé and Praslin. Apply the provider's Level 2 flags and compare with water samples where possible. Sea surface temperature products measure different layers: skin, subskin or foundation temperature. NOAA OISST is a daily 0.25° analysis; GHRSST MUR is a gap-filled foundation SST on a 0.01° grid, so cloudy days are interpolated. Use the analysis error fields where they are supplied.</p>
+  <p>Satellite-derived bathymetry needs independent calibration and validation within suitable water clarity, seabed type and depth. Keep training and validation points separate, report error by depth band and state where the model should not be applied. The Copernicus Marine coastal product records which method produced each pixel; carry that information forward.</p>
+
+  <h2>Resolution, support and time</h2>
+  <p>Resolution covers spatial, temporal and spectral detail. Pixel size does not establish positional accuracy or the smallest reliably detected feature. Resampling adds cells, not information. Preserve each product's original support (the area and time a value represents) and observation interval. Do not combine a monthly regional mean with a one-day field visit as if they sampled the same event. Document how cloud, missing data and seasonal sampling affect any comparison.</p>
+
+  <h2>Quality flags and provenance</h2>
+  <p>A quality flag encodes checks specific to a dataset and variable, and the same number can mean different things in different products. For Argo, the common QC flags are 1 (good), 2 (probably good), 3 (probably bad), 4 (bad), 8 (estimated) and 9 (missing); combine them with the profile's data mode. Apply filters explicitly, count excluded observations and keep the selection rules with the result.</p>
+  <p>A minimum quality note includes source and version, acquisition period, spatial support, horizontal and vertical references, processing steps, uncertainty, validation and missing-data treatment.</p>
+
+  <h2>Vessel data</h2>
+  <p>AIS is mandatory for larger ships under international rules (SOLAS) and voluntary for many smaller craft; reception from shore stations and satellites is incomplete and positions can be wrong or spoofed. Apparent fishing maps add a model on top of this incomplete record. VMS reports licensed fishing vessels to the fisheries authority and is usually confidential. Around Seychelles, much artisanal fishing appears in neither system. State the observation period and coverage, aggregate tracks to protect identifiable vessels and commercially sensitive information, and use controlled access where needed.</p>
+
+  <h2>Local knowledge as data</h2>
+  <p>Participatory mapping can fill gaps where activities have no licence or reporting system. The Seychelles Marine Spatial Plan used paper charts, GeoPDF maps and online sketch tools, with safeguards for confidential information. Record who contributed, when, by what method, at what scale and with what consent, and agree how the information may be shared and credited.</p>
+
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>A coral-monitoring briefing uses OISST, MODIS chlorophyll and a reef habitat map. Rated with the workbook's 0 to 3 rubric: provenance 3 (versions recorded); spatial coverage 1 (0.25° SST is coarse for individual reefs); temporal coverage 2; reference compatibility 2; uncertainty documentation 1 (no error stated for the habitat map); legal reuse 3; reproducibility 2. Supported: regional heat stress during the period. Not supported: whether a particular reef bleached; that needs in-water surveys.</p>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>Product, version, algorithm and processing level recorded.</li>
+      <li>Acquisition dates, resolution and support recorded.</li>
+      <li>Flags applied, excluded counts reported, rules kept.</li>
+      <li>Positional and value uncertainty stated, with validation evidence.</li>
+      <li>Coverage gaps, including outer islands and small vessels, named.</li>
+      <li>Resolution compared with the decision scale.</li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-04">Workbook exercise 04: Quality and coverage worksheet</a> and rate it with <a href="exercises.html#exercise-05">Workbook exercise 05: Fitness-for-purpose rubric</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="https://oceancolor.gsfc.nasa.gov/" target="_blank" rel="noopener">NASA Ocean Color data and flags</a></li>
+      <li><a href="https://www.ghrsst.org/" target="_blank" rel="noopener">Group for High Resolution Sea Surface Temperature (GHRSST)</a></li>
+      <li><a href="https://argo.ucsd.edu/data/" target="_blank" rel="noopener">Argo data guidance and quality control</a></li>
+      <li><a href="https://www.imo.org/en/OurWork/Safety/Pages/AIS.aspx" target="_blank" rel="noopener">IMO: Automatic Identification Systems</a></li>
+      <li><a href="https://globalfishingwatch.org/" target="_blank" rel="noopener">Global Fishing Watch</a></li>
+      <li><a href="https://data.marine.copernicus.eu/product/BATHYMETRY_GLO_PHY_COASTAL_L4_MY_016_001/description" target="_blank" rel="noopener">Copernicus Marine global coastal satellite-derived bathymetry</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="cluster-3-data-quality.html">← Back to Knowledge Cluster 3</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

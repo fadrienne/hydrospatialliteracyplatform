@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marine Spatial Data Infrastructure: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c4);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'04';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Knowledge Cluster 4 · Practitioner details</div>
+  <h1>Marine Spatial Data Infrastructure: practitioner details</h1>
+  <p class="hero-summary">Metadata, licences, exchange standards and stewardship agreements for sharing marine data between Seychelles institutions.</p>
+  <p class="meta">Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>Data managers, GIS officers, project leads and legal or policy staff who publish, exchange or look after marine data.</p>
+    <p>New to this topic? Start with the <a href="cluster-4-msdi.html">Knowledge Cluster 4 overview</a>.</p>
+  </div>
+
+  <h2>Map the institutional landscape</h2>
+  <p>List the institutions that collect, approve, maintain and use each dataset you rely on. In Seychelles these include, for example, the fisheries authority, the maritime safety authority and its hydrographic office, the parks authority, the environment ministry, the marine spatial planning agency, research institutes and international partners. Names and mandates change, so confirm them against the current government directory. Distinguish technical hosting from legal control: a file on an overseas server, or a dataset collected by a foreign project, is not automatically under national authority. Check contracts, licences, decision rights, access dependencies and exit options. Research permits commonly require that data and samples are shared with the national authority; check the conditions attached to any research in Seychelles waters.</p>
+
+  <h2>Minimum metadata</h2>
+  <p>Describe each dataset to an agreed profile such as ISO 19115. At minimum record: title and identifier, custodian and contact, version, spatial and temporal extent, horizontal and vertical references, methods and lineage, quality and uncertainty, licence, sensitivity, access route and update schedule. Use a persistent identifier (such as a DOI) where available, and distinguish a catalogue page from a download endpoint. A metadata record for a controlled dataset can remain publicly discoverable without exposing the data itself.</p>
+
+  <h2>Licences and reuse</h2>
+  <p>Read the licence before combining data. Common licences include Creative Commons Attribution (CC BY), which allows reuse with credit; non-commercial variants (CC BY-NC), which restrict commercial use; and the Open Database Licence (ODbL) used by OpenStreetMap, which requires derived databases to be shared alike. Combined products inherit the most restrictive conditions. Keep the licence and required attribution attached to every export, and record redistribution rights separately from viewing rights.</p>
+
+  <h2>Interoperable exchange</h2>
+  <p>Agree units, controlled vocabularies (for example habitat class names), date formats (ISO 8601), geometry types, identifiers and coordinate systems before merging layers. Validate geometry and CRS at each exchange. OGC services include WMS for rendered maps, WFS and OGC API Features for vector features and WCS for grids; service access depends on configuration and permissions. Document API limits, authentication and who maintains the service. For hydrographic products, the IHO S-100 framework defines the next generation of exchange standards, including S-101 for electronic navigational charts and S-102 for bathymetric surfaces. For low-bandwidth users, provide clipped extracts in a single-file format such as GeoPackage, with checksums and a readme.</p>
+
+  <h2>Stewardship and access</h2>
+  <p>For each shared dataset, name the custodian, access approver, technical maintainer and escalation contact. Set an update cycle, archive procedure, backup location and recurring budget. Define how partners report and correct errors, and how the national institution retrieves its records if a project or hosting agreement ends. Classify access as public, registered, controlled or withheld with justification, and record the authority for each restriction. The Seychelles Marine Spatial Plan relies on a spatial data catalogue, a data manager and data sharing agreements to keep its layers current between reviews; the same pattern suits other national datasets.</p>
+
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>A survey team shares a habitat layer with a planning authority. The one-page agreement names the authoritative version and its identifier; permits use for planning and environmental assessment but not resale; requires the acknowledgement "Habitat data: [survey team], [year], used under agreement"; sets an annual update through the custodian, who logs changes; and removes exact locations of sensitive species from the shared copy, keeping them under controlled access.</p>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>Custodian, access approver, technical maintainer and backup owner named.</li>
+      <li>Metadata complete to the agreed profile, with lineage.</li>
+      <li>Licence, attribution and redistribution rights recorded.</li>
+      <li>Access class and its authority recorded; sensitive fields handled.</li>
+      <li>Hosting location, retention, update schedule and recurring cost agreed.</li>
+      <li>Exit arrangement: how the national institution gets its data back.</li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-02">Workbook exercise 02: Source and rights register</a> and <a href="exercises.html#exercise-06">Workbook exercise 06: National stewardship agreement</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="https://iho.int/en/msdiwg" target="_blank" rel="noopener">IHO Marine Spatial Data Infrastructures Working Group</a></li>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications, including S-100</a></li>
+      <li><a href="https://www.ogc.org/standards/" target="_blank" rel="noopener">OGC standards</a></li>
+      <li><a href="https://www.iso.org/standard/53798.html" target="_blank" rel="noopener">ISO 19115-1 Geographic information: metadata</a></li>
+      <li><a href="https://creativecommons.org/licenses/" target="_blank" rel="noopener">Creative Commons licences</a></li>
+      <li><a href="https://www.go-fair.org/fair-principles/" target="_blank" rel="noopener">GO FAIR: FAIR principles</a></li>
+      <li><a href="https://www.gida-global.org/care" target="_blank" rel="noopener">Global Indigenous Data Alliance: CARE principles</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="cluster-4-msdi.html">← Back to Knowledge Cluster 4</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

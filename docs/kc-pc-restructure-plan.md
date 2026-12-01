@@ -187,6 +187,8 @@ Status: done. PC approved (1 December 2026). Journey question kept above the "Be
 Build from template 4b. Write it last, because it links back to KC1-KC4.
 
 ### Phase 5: Practitioner detail pages
+Status: done. Approved (1 December 2026). Gate G3 passed. Five pages: cluster-N-<slug>-practitioner.html, linked from block 12 of each cluster page. PC main page also broadened beyond marine spatial planning (navigation, coastal protection, fisheries, infrastructure, emergencies, blue carbon).
+
 For each cluster, **only when its main page has passed the checklist (gate G3):**
 1. Create the detail page from template 4c.
 2. Move and expand the technical content.
