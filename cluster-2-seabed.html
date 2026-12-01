@@ -7,36 +7,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--white:#fff;--c2:#1a3a6e;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c2:#1a3a6e;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
 a{color:var(--ocean);text-decoration:none}
 a:hover{text-decoration:underline}
+/* NAV */
 .nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
 .nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
 .nav-home:hover{color:#fff;text-decoration:none}
 .nav-home svg{width:14px;height:14px;flex-shrink:0}
 .nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
 .hero{background:var(--c2);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
 .hero::after{content:'02';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
 .cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
 .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
 .hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
 .meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
 .content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
 .content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c2)}
 .content h2:first-child{margin-top:0}
 .content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
 .practice{background:#f0f5fa;border-left:4px solid var(--c2);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
 .practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
 .practice p{margin:0;color:var(--text)}
+/* REFERENCES */
 .references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
 .references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
 .references ul{list-style:none;padding:0}
 .references ul li{margin-bottom:0.4rem}
 .references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c2);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
 </style>
 <script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
 </head>
@@ -52,40 +71,167 @@ a:hover{text-decoration:underline}
 <div class="hero">
   <div class="cluster-tag">Knowledge Cluster 2</div>
   <h1>Seabed and <a href="glossary.html#term-water-column">Water Column</a></h1>
-  <p class="hero-summary">How to assess bathymetric products, understand acoustic measurement chains, work with water-column observations, and evaluate uncertainty and fitness for use in Seychelles and Western Indian Ocean contexts.</p>
-  <p class="meta">Last reviewed November 2026</p>
+  <p class="hero-summary">How the seabed and the water above it are measured, and what that tells you about the depth maps and ocean data you use.</p>
+  <p class="meta">Last reviewed December 2026</p>
 </div>
 
 <main class="content">
 
-  <h2>Distinguish observations from surfaces</h2>
-  <p><a href="glossary.html#term-bathymetry">Bathymetry</a> represents underwater terrain, but a depth grid is not necessarily a recent survey. Global compilations combine soundings, existing grids and predicted terrain. Inspect source information and acquisition history before using a regional product around the Seychelles Bank. Cell spacing describes the output grid, not a guarantee of independent observations at that spacing.</p>
-  <p>Select survey methods for the intended use. A single-beam system samples beneath the vessel. A <a href="glossary.html#term-multibeam-echosounder">multibeam echosounder</a> covers a swath and requires calibrated positioning, motion, timing and sound-speed information. <a href="glossary.html#term-side-scan-sonar">Side-scan sonar</a> maps acoustic reflectivity and does not alone provide a bathymetric surface.</p>
+  <div class="practice">
+    <p>A depth map looks like a fact, but it is the end of a long chain of measurements, corrections and choices. Some parts of it come from a ship that crossed the area last year; other parts were estimated from satellites because no one has ever surveyed there. The same is true of ocean temperature and salinity: a satellite sees only the surface, while instruments lowered from ships or drifting floats see below it. This cluster explains how the seabed and the water column around Seychelles are measured, why most of the seabed is still poorly mapped, and how to tell a real survey from a smooth estimate. Knowing what was actually measured is the first step to knowing whether you can rely on it.</p>
+  </div>
 
-  <h2>Correct the measurement chain</h2>
-  <p>Acoustic range depends on travel time and sound speed. A <a href="glossary.html#term-sound-speed-profile">sound-speed profile</a> describes how speed changes with depth and affects ray paths. Surface measurements and deeper profiles serve different parts of the correction chain. Update profiles when conditions change, not merely at a fixed convenient interval.</p>
-  <p>Record transducer offsets, vessel draft, positioning corrections, motion measurements and timing offsets. Apply a documented vertical reduction. Investigate cross-line differences and swath-edge behaviour. Retain rejected observations and processing decisions so another practitioner can audit the result.</p>
+  <p><em>What was actually measured, and how?</em></p>
 
-  <h2>Match water-column observations</h2>
-  <p>A <a href="glossary.html#term-ctd">CTD</a> measures conductivity, temperature and pressure. Processing derives <a href="glossary.html#term-salinity">salinity</a> and depth using specified algorithms and assumptions. Keep original measurements, calibration information and quality flags. A satellite surface-temperature estimate, an Argo profile and a coastal instrument can describe different depths and times even when their map positions overlap.</p>
-  <p>For a Western Indian Ocean comparison, state the sampling window, depth range and QC rules before combining observations. Distinguish a climatological mean from an event observation. Ocean reanalyses provide coherent estimates constrained by models and observations; they do not remove the need to examine local performance.</p>
+  <h2>What you will be able to do</h2>
+  <ol>
+    <li>Distinguish a surveyed depth from an estimated or gridded one.</li>
+    <li>Describe how depth is measured and corrected, step by step.</li>
+    <li>Choose a survey method that matches the question.</li>
+    <li>Explain what water-column data can and cannot show.</li>
+  </ol>
 
-  <h2>Assess uncertainty and fitness</h2>
-  <p>Propagate relevant positioning, motion, sound-speed and vertical-reference uncertainties. Report confidence conventions and compare achieved quality with the applicable survey specification. Do not invent a uniform uncertainty for a heterogeneous global grid.</p>
-  <p>For Seychelles reef work, ask whether the shallowest areas, steep slopes and narrow channels are resolved. For regional circulation, ask whether water-column sampling and model <a href="glossary.html#term-resolution">resolution</a> capture the processes of interest. A product suitable for a national overview may fail a site-level impact assessment.</p>
+  <h2>Surveys and surfaces are not the same</h2>
+  <p><a href="glossary.html#term-bathymetry">Bathymetry</a> is the shape and depth of the seabed. A depth grid, such as the free global GEBCO grid, is a smooth surface built from many sources: ship soundings, older charts and depths predicted from satellite measurements of the sea surface. Where no ship has surveyed, the grid is still filled in, so it looks complete even when it is not.</p>
+  <p>The size of the grid cells tells you how the surface was drawn, not how often the seabed was measured. Globally, only about a quarter of the seabed has been mapped directly, and the international Seabed 2030 project aims to close that gap. Around the outer islands of Seychelles, large areas still rely on estimates, so always check which parts of a grid come from real soundings.</p>
+
+  <h2>How the seabed is measured</h2>
+  <p>Ships measure depth with sound. A single-beam echo sounder measures one point directly below the vessel. A <a href="glossary.html#term-multibeam-echosounder">multibeam echo sounder</a> sends out a fan of beams and maps a wide strip, or swath, of seabed in one pass. A <a href="glossary.html#term-side-scan-sonar">side-scan sonar</a> produces pictures of the seabed texture but not reliable depths. In clear, shallow water, aircraft can use laser (<a href="glossary.html#term-lidar">lidar</a>), and satellites can estimate depth from colour (<a href="glossary.html#term-satellite-derived-bathymetry">satellite-derived bathymetry</a>).</p>
+  <p>Sound also reveals what the seabed is made of. The strength of the returning echo, called <a href="glossary.html#term-acoustic-backscatter">backscatter</a>, differs between sand, rock and coral, and helps map <a href="glossary.html#term-benthic-habitat">seabed habitats</a>. These maps still need checking with divers or cameras. Depths recorded by fishing boats and yachts, known as crowdsourced bathymetry, can also help fill gaps when they are collected with care.</p>
+
+  <h2>Getting a depth right</h2>
+  <p>An echo sounder measures the time sound takes to reach the seabed and return. To turn that time into a reliable depth, the survey team must know the speed of sound in the water (measured with a <a href="glossary.html#term-ctd">CTD</a> or <a href="glossary.html#term-sound-speed-profile">sound speed profile</a>), the vessel's exact position, how the vessel is rolling and pitching, and the height of the tide at that moment. The final depth is then reduced to chart datum, the zero line you met in <a href="cluster-1-foundations.html">Knowledge Cluster 1</a>.</p>
+  <p>Each step adds a small error, so every depth carries some <a href="glossary.html#term-depth-uncertainty">uncertainty</a>. International standards from the International Hydrographic Organization (IHO S-44) set how small that uncertainty must be for different uses. A harbour approach needs a much stricter survey than a broad habitat study on the Seychelles Bank.</p>
+
+  <h2>The water column</h2>
+  <p>The <a href="glossary.html#term-water-column">water column</a> is everything between the sea surface and the seabed. Satellites measure the surface only, such as sea surface temperature. To see below, scientists use instruments lowered from ships (CTDs), drifting Argo floats and moored sensors. Computer models, called reanalyses, combine these observations into a complete picture, but they are estimates and can miss local detail.</p>
+  <p>Timing matters as much as place. Seychelles waters change between the northwest monsoon (roughly December to March) and the southeast trade winds (roughly May to October). A long-term average, or climatology, is not the same as conditions during a single event. The warm-water events of 1998 and 2016, which caused severe coral bleaching in Seychelles, would disappear in an average.</p>
+
+  <figure>
+    <svg viewBox="0 0 480 360" role="img" aria-label="A survey vessel sends a fan of sound beams to the seabed. Its position, motion, the speed of sound measured by a CTD cast and the tide are all combined to calculate depth.">
+      <rect x="0" y="70" width="480" height="290" fill="#87ceeb" fill-opacity="0.35"/>
+      <line x1="0" y1="70" x2="480" y2="70" stroke="#1e82c0" stroke-width="2"/>
+      <path d="M170,82 L40,291 L300,280 Z" fill="#1e82c0" fill-opacity="0.18"/>
+      <g stroke="#1e82c0" stroke-width="1.2">
+        <line x1="170" y1="82" x2="40" y2="291"/>
+        <line x1="170" y1="82" x2="105" y2="288"/>
+        <line x1="170" y1="82" x2="170" y2="282"/>
+        <line x1="170" y1="82" x2="235" y2="270"/>
+        <line x1="170" y1="82" x2="300" y2="280"/>
+      </g>
+      <path d="M0,300 C80,282 140,290 200,276 C260,262 300,286 360,290 C420,295 450,280 480,285 L480,360 L0,360 Z" fill="#d4dde6"/>
+      <path d="M0,300 C80,282 140,290 200,276 C260,262 300,286 360,290 C420,295 450,280 480,285" fill="none" stroke="#1a3a6e" stroke-width="2"/>
+      <path d="M118,60 L222,60 L210,80 L130,80 Z" fill="#0a1e3a"/>
+      <line x1="150" y1="60" x2="150" y2="30" stroke="#0a1e3a" stroke-width="2"/>
+      <circle cx="150" cy="28" r="5" fill="#e8921e"/>
+      <rect x="182" y="48" width="12" height="12" fill="#e8921e"/>
+      <circle cx="170" cy="82" r="4" fill="#e8921e"/>
+      <line x1="385" y1="70" x2="385" y2="235" stroke="#0a1e3a" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <rect x="378" y="235" width="14" height="22" rx="3" fill="#0a1e3a"/>
+      <path d="M450,104 C448,128 430,148 428,172 C426,196 440,212 442,226" fill="none" stroke="#e8921e" stroke-width="2.5"/>
+      <g font-family="DM Sans, sans-serif" font-size="14" fill="#0a1e3a">
+        <text x="150" y="16" text-anchor="middle">GNSS position</text>
+        <text x="200" y="40">Motion sensor</text>
+        <text x="170" y="210" text-anchor="middle">Multibeam swath</text>
+        <text x="474" y="92" text-anchor="end">Sound speed</text>
+        <text x="474" y="252" text-anchor="end">CTD cast</text>
+        <text x="20" y="62">Tide</text>
+        <text x="240" y="318" text-anchor="middle" font-size="13">Travel time + sound speed + position</text>
+        <text x="240" y="338" text-anchor="middle" font-size="13">+ motion + tide = depth</text>
+      </g>
+      <line x1="32" y1="66" x2="32" y2="76" stroke="#0a1e3a" stroke-width="2"/>
+    </svg>
+    <figcaption>A depth is calculated, not simply read: travel time, sound speed, position, vessel motion and tide all feed into each sounding.</figcaption>
+  </figure>
+
+  <div class="practice">
+    <div class="practice-label">Common mistakes</div>
+    <ul>
+      <li>Treating a global depth grid as a recent survey. Many cells are estimates, not measurements.</li>
+      <li>Reading a small grid cell size as proof of detailed survey coverage.</li>
+      <li>Using side-scan sonar images as if they gave depths.</li>
+      <li>Comparing a satellite surface temperature with a reading taken 50 m down.</li>
+      <li>Using a long-term average to describe what happened during a single bleaching event.</li>
+    </ul>
+  </div>
+
+  <h2>Check your understanding</h2>
+  <details>
+    <summary>A global depth grid shows a smooth, detailed seabed around an outer island. Does that mean the area has been surveyed?</summary>
+    <p>Not necessarily. Grids fill gaps with depths predicted from satellite data. Check the grid's source information to see whether real soundings exist there. A smooth surface can hide the fact that no ship has ever measured it.</p>
+  </details>
+  <details>
+    <summary>A survey team skipped measuring sound speed because the water "looked the same" all day. What could go wrong?</summary>
+    <p>The depths could be wrong, especially at the edges of a multibeam swath. Sound speed changes with temperature and salinity, which can vary through the day and with depth. Without a sound speed profile the travel times are converted to depth with the wrong speed.</p>
+  </details>
+  <details>
+    <summary>You need to know whether bottom water on a reef slope was warm during a bleaching event. Is satellite sea surface temperature enough?</summary>
+    <p>No. Satellites measure the surface only. Water at depth can be cooler or warmer. Look for in-water measurements from the same period, such as loggers on the reef, CTD casts or Argo floats nearby.</p>
+  </details>
+  <details>
+    <summary>Which method would you suggest for mapping coral habitat in a shallow, clear lagoon on Praslin, and why?</summary>
+    <p>Lidar or satellite-derived depths can map shallow, clear water quickly, and backscatter or imagery can help classify habitat. Either way, divers or underwater cameras are needed to check what the maps show.</p>
+  </details>
 
   <div class="practice">
     <div class="practice-label">Practice</div>
-    <p>Prepare a survey specification for a hypothetical Seychelles Bank habitat study. Define the area, purpose, reference surfaces, environmental constraints, overlap, independent checks and deliverables. Then identify which parts a GEBCO extract can inform and which require new observations.</p>
+    <p>Compare a regional depth grid, a sea surface temperature product and a reef habitat map for part of the Seychelles Bank. Note what each one actually measured, at what depth and when, and write one conclusion the data support and one they do not.</p>
+    <p>Use <a href="exercises.html#exercise-08">Workbook exercise 08: Seychelles Bank exercise</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="data-directory.html#ds-gebco-2026">GEBCO_2026 global bathymetric grid</a></li>
+      <li><a href="data-directory.html#ds-etopo-2022">ETOPO 2022 global relief model</a></li>
+      <li><a href="data-directory.html#ds-argo">Argo GDAC float profile observations</a></li>
+      <li><a href="data-directory.html#ds-wod-2023">World Ocean Database 2023 profile archive</a></li>
+      <li><a href="data-directory.html#ds-woa-2023">World Ocean Atlas 2023 climatological fields</a></li>
+      <li><a href="data-directory.html#ds-copernicus-physics">Copernicus Global Ocean Physics Reanalysis</a></li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h2>Key terms</h2>
+    <ul>
+      <li><a href="glossary.html#term-bathymetry">Bathymetry</a></li>
+      <li><a href="glossary.html#term-hydrography">Hydrography</a></li>
+      <li><a href="glossary.html#term-acoustic-sounding">Acoustic sounding</a></li>
+      <li><a href="glossary.html#term-multibeam-echosounder">Multibeam echo sounder</a></li>
+      <li><a href="glossary.html#term-side-scan-sonar">Side-scan sonar</a></li>
+      <li><a href="glossary.html#term-lidar">Lidar</a></li>
+      <li><a href="glossary.html#term-satellite-derived-bathymetry">Satellite-derived bathymetry</a></li>
+      <li><a href="glossary.html#term-acoustic-backscatter">Acoustic backscatter</a></li>
+      <li><a href="glossary.html#term-benthic-habitat">Benthic habitat</a></li>
+      <li><a href="glossary.html#term-sound-speed-profile">Sound speed profile</a></li>
+      <li><a href="glossary.html#term-ctd">CTD</a></li>
+      <li><a href="glossary.html#term-depth-uncertainty">Depth uncertainty</a></li>
+      <li><a href="glossary.html#term-water-column">Water column</a></li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Practitioner details</div>
+    <p>Checking GEBCO source codes, choosing survey methods, correcting the measurement chain, IHO S-44 survey orders and water-column quality control.</p>
+    <p><a href="cluster-2-seabed-practitioner.html">Open the practitioner details for Knowledge Cluster 2 →</a></p>
   </div>
 
   <div class="references">
     <h2>References</h2>
     <ul>
       <li><a href="https://www.gebco.net/" target="_blank" rel="noopener">GEBCO data products</a></li>
+      <li><a href="https://seabed2030.org/" target="_blank" rel="noopener">The Nippon Foundation-GEBCO Seabed 2030 Project</a></li>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications, including S-44</a></li>
       <li><a href="https://argo.ucsd.edu/data/" target="_blank" rel="noopener">Argo data guidance</a></li>
+      <li><a href="https://marine.copernicus.eu/" target="_blank" rel="noopener">Copernicus Marine Service</a></li>
+      <li><a href="https://coralreefwatch.noaa.gov/" target="_blank" rel="noopener">NOAA Coral Reef Watch</a></li>
     </ul>
   </div>
+
+  <nav class="journey-nav" aria-label="Practitioner journey">
+    <a href="cluster-1-foundations.html">← Knowledge Cluster 1: Hydrospatial Foundations</a>
+    <a href="cluster-3-data-quality.html">Knowledge Cluster 3: Data Types and Quality →</a>
+  </nav>
 
 </main>
 

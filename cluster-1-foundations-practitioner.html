@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hydrospatial Foundations: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c1);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'01';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c1)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Knowledge Cluster 1 · Practitioner details</div>
+  <h1>Hydrospatial Foundations: practitioner details</h1>
+  <p class="hero-summary">Reference systems, vertical datums and a reproducible workflow for preparing marine and coastal data in Seychelles.</p>
+  <p class="meta">Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>GIS officers, surveyors, analysts and consultants who prepare, combine or check spatial data for marine and coastal work in Seychelles.</p>
+    <p>New to this topic? Start with the <a href="cluster-1-foundations.html">Knowledge Cluster 1 overview</a>.</p>
+  </div>
+
+  <h2>Specify the spatial question</h2>
+  <p>Record four things before choosing any product: the decision and its owner, the spatial extent, the minimum feature size that matters and the acceptable uncertainty. Include the outer islands when an analysis is national. The Seychelles EEZ extends roughly from 3°S to 11°S and from 46°E to 58°E, so a bounding box clipped to the Inner Islands silently drops most of it.</p>
+  <p>Match the analysis unit to the decision. The Seychelles Marine Spatial Plan used hexagonal planning units of 1 km² in water up to 200 m deep and 50 km² in deeper water. That suits national zoning but not a harbour approach, a mooring field or a coastal defence, which need metre-scale detail. Record where imported products leave gaps; a gap is missing evidence, not evidence of absence. Treat national survey holdings and documented local knowledge as evidence alongside global products.</p>
+
+  <h2>Horizontal reference systems</h2>
+  <p>For every layer, record the datum, coordinate order, units and projection, taken from the metadata rather than assumed. Common systems in Seychelles work include:</p>
+  <ol>
+    <li>WGS 84 geographic coordinates (EPSG:4326). The official axis order is latitude then longitude, but many tools and file formats use longitude then latitude. Check before exchanging coordinates as text.</li>
+    <li>WGS 84 / UTM zones 38S, 39S and 40S (EPSG:32738, 32739 and 32740). The Inner Islands lie in zone 40; the Amirantes, Farquhar and Aldabra groups lie further west in zones 39 and 38.</li>
+    <li>Mahé 1971 (EPSG:4256), a legacy geodetic datum found on older maps and survey records. Moving data between Mahé 1971 and WGS 84 needs a documented datum transformation; look up the available transformations and their stated accuracy in the EPSG registry.</li>
+  </ol>
+  <p>Do not calculate areas or distances in degrees. For EEZ-wide area statistics use an equal-area projection, as the Seychelles Marine Spatial Plan atlas maps do; a single UTM zone distorts areas far from its central meridian. Assigning a CRS label never transforms coordinates. Record the transformation used (for example its EPSG code or PROJ pipeline) and the software version.</p>
+
+  <h2>Vertical references</h2>
+  <p>GNSS receivers report ellipsoidal height (h). Land elevation models usually give orthometric height (H) above a geoid model; the Copernicus DEM, for example, uses the EGM2008 geoid. The two are linked by the geoid separation N, so that h is approximately H + N, provided both use compatible ellipsoids and conventions. A global geoid model is not a substitute for a documented local vertical transformation where one exists.</p>
+  <p>Charted depths refer to chart datum, a low-water level chosen so that the actual depth is rarely less than charted. Mean sea level is derived from tide gauge records over a stated period (the tidal epoch); for Mahé, the Pointe La Rue gauge record is held by the Permanent Service for Mean Sea Level. Global bathymetric grids are nominally referenced to mean sea level but compile sources with mixed or poorly known vertical references. Record each source's reference surface and sign convention (depth positive down or elevation positive up), and carry unresolved differences into the uncertainty statement.</p>
+
+  <h2>Reproducible workflow</h2>
+  <ol>
+    <li>State the intended use, decision scale and acceptable uncertainty.</li>
+    <li>Record each source's version, horizontal CRS, vertical reference, units and access date.</li>
+    <li>Check axis order, land masks, sign conventions and nodata values.</li>
+    <li>Transform using a documented operation; keep the original files untouched.</li>
+    <li>Inspect known positions (survey marks, charted features, tide gauge) and quantify the remaining misalignment.</li>
+    <li>Report what the evidence supports and what needs a local survey.</li>
+  </ol>
+
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>A coastal team wants one land-and-sea surface around Mahé, combining the Copernicus DEM on land with GEBCO offshore.</p>
+    <p>1. The DEM gives heights above the EGM2008 geoid; GEBCO gives depths nominally relative to mean sea level, with mixed sources. 2. Both are on WGS 84 horizontally, but GEBCO's cells are about 450 m wide at the equator and the DEM's about 30 m. 3. Near the shore the two surfaces may disagree by metres, and GEBCO's nearshore cells may be predicted rather than measured. 4. The merged surface can show general land and sea relief for a regional map. It cannot show safe navigable depth or detailed flood extent; those need local surveys and a documented vertical link to chart datum.</p>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>Source horizontal CRS, axis order and units recorded from metadata.</li>
+      <li>Vertical datum, tidal epoch and geoid model recorded, or stated as unknown.</li>
+      <li>Target CRS and transformation method (code or pipeline) recorded.</li>
+      <li>Software and version recorded; originals kept.</li>
+      <li>Residual misalignment measured against known points.</li>
+      <li>Statement of what the result cannot support.</li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-03">Workbook exercise 03: Coordinate and datum worksheet</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="https://epsg.org/" target="_blank" rel="noopener">EPSG Geodetic Parameter Dataset</a></li>
+      <li><a href="https://proj.org/" target="_blank" rel="noopener">PROJ coordinate transformation software</a></li>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications</a></li>
+      <li><a href="https://psmsl.org/" target="_blank" rel="noopener">Permanent Service for Mean Sea Level (PSMSL)</a></li>
+      <li><a href="https://tidesandcurrents.noaa.gov/datum_options.html" target="_blank" rel="noopener">NOAA: tidal datums explained</a></li>
+      <li><a href="https://www.gebco.net/" target="_blank" rel="noopener">GEBCO data products</a></li>
+      <li><a href="https://seymsp.com/" target="_blank" rel="noopener">Seychelles Marine Spatial Plan Initiative</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="cluster-1-foundations.html">← Back to Knowledge Cluster 1</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

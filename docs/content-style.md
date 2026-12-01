@@ -51,7 +51,7 @@ It goes with `docs/kc-pc-restructure-plan.md` and the templates in `docs/templat
 |-------|-------|
 | Hero summary | 1 sentence, max 30 words |
 | Summary box (no label) | 100-150 words |
-| Where this fits | 1-2 sentences |
+| Journey question | 1 question, in italics |
 | What you will be able to do | 3-4 outcomes, max 15 words each, each starts with a verb |
 | Core concepts | 3-4 sections, each 80-160 words |
 | Diagram caption | 1 sentence, max 30 words |

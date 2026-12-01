@@ -7,36 +7,55 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--white:#fff;--c3:#1a5a90;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c3:#1a5a90;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
 a{color:var(--ocean);text-decoration:none}
 a:hover{text-decoration:underline}
+/* NAV */
 .nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
 .nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
 .nav-home:hover{color:#fff;text-decoration:none}
 .nav-home svg{width:14px;height:14px;flex-shrink:0}
 .nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
 .hero{background:var(--c3);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
 .hero::after{content:'03';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
 .cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
 .hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
 .hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
 .meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
 .content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
 .content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c3)}
 .content h2:first-child{margin-top:0}
 .content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
 .practice{background:#f0f5fa;border-left:4px solid var(--c3);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
 .practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
 .practice p{margin:0;color:var(--text)}
+/* REFERENCES */
 .references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
 .references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
 .references ul{list-style:none;padding:0}
 .references ul li{margin-bottom:0.4rem}
 .references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c3);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
 </style>
 <script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
 </head>
@@ -52,40 +71,198 @@ a:hover{text-decoration:underline}
 <div class="hero">
   <div class="cluster-tag">Knowledge Cluster 3</div>
   <h1>Data Types and Quality</h1>
-  <p class="hero-summary">How to identify what sensors actually measure, distinguish <a href="glossary.html#term-resolution">resolution</a> from accuracy, interpret vessel telemetry, and apply quality flags and provenance records to marine data used in Seychelles decision-making.</p>
-  <p class="meta">Last reviewed November 2026</p>
+  <p class="hero-summary">How to recognise the kind of data you have, what it really measures, and whether it is good enough for the job.</p>
+  <p class="meta">Last reviewed December 2026</p>
 </div>
 
 <main class="content">
 
-  <h2>Identify what the sensor observes</h2>
-  <p><a href="glossary.html#term-remote-sensing">Remote sensing</a> measures a signal from which analysts infer properties. Satellite <a href="glossary.html#term-ocean-colour">ocean colour</a> requires atmospheric correction and can be affected by clouds, sun glint, suspended matter and shallow seabed reflectance. A chlorophyll estimate near Mahé may not have the same performance as an offshore estimate. Record the product algorithm, processing level and quality masks.</p>
-  <p><a href="glossary.html#term-satellite-derived-bathymetry">Satellite-derived bathymetry</a> needs calibration and validation within appropriate water clarity, substrate and depth conditions. A plausible-looking depth map does not establish survey quality. Separate training observations from independent validation and report where the model should not be applied.</p>
+  <div class="practice">
+    <p>Marine data comes in many forms: survey points, habitat maps, satellite images, temperature grids and vessel tracks. Each form is good at some things and poor at others, and none of them is perfect. A satellite image with small pixels can still put a reef in the wrong place. A vessel tracking map can look busy and still miss most of the small boats that fish around Seychelles. This cluster helps you recognise what type of data you have, what it actually measures, and how to judge its quality. The aim is simple: to know whether the data is good enough for the decision you need to make, and to say clearly what it cannot tell you.</p>
+  </div>
 
-  <h2>Separate resolution from accuracy</h2>
-  <p>Resolution includes spatial, temporal and spectral detail. Pixel size does not establish <a href="glossary.html#term-positional-accuracy">positional accuracy</a> or the smallest reliably identifiable feature. Resampling a coarse grid to smaller cells increases the number of cells, not the information content.</p>
-  <p>When comparing Western Indian Ocean products, preserve the original support scale and observation interval. Do not combine a monthly regional mean and a short coastal field visit as if they sampled the same event. Document how clouds, missing data and seasonal sampling affect the comparison.</p>
+  <p><em>Is it good enough for this purpose?</em></p>
 
-  <h2>Interpret vessel telemetry carefully</h2>
-  <p><a href="glossary.html#term-ais">AIS</a> records broadcasts from participating vessels subject to reception and reporting conditions. Some vessels do not transmit, some transmissions are not received and some locations may be erroneous. Apparent fishing classifications add model assumptions to an incomplete observation record.</p>
-  <p>Around Seychelles, distinguish observed track density from total marine use. Do not infer the absence of artisanal fishing from an empty AIS layer. Protect identifiable tracks and commercially sensitive information through appropriate aggregation and controlled access. State the observation period and the platform coverage before interpreting a change.</p>
+  <h2>What you will be able to do</h2>
+  <ol>
+    <li>Distinguish raster and vector data and their common file formats.</li>
+    <li>Explain the difference between resolution and accuracy.</li>
+    <li>Identify what a satellite or tracking product does not show.</li>
+    <li>Judge whether a dataset is fit for a stated purpose.</li>
+  </ol>
 
-  <h2>Use flags and provenance</h2>
-  <p>A <a href="glossary.html#term-quality-flag">quality flag</a> encodes checks or suitability specific to a dataset and variable. Read the provider's flag definitions. The same number can mean different things across products. Apply filters explicitly, count excluded observations and retain the selection rules.</p>
-  <p>A minimum quality note includes source version, acquisition period, spatial support, reference systems, processing steps, uncertainty, validation and missing-data treatment. Check whether a product changed algorithm between years before interpreting differences as environmental change.</p>
+  <h2>Two ways to store the world</h2>
+  <p>Most spatial data is either <a href="glossary.html#term-vector">vector</a> or <a href="glossary.html#term-raster">raster</a>. Vector data stores points, lines and shapes, such as dive survey sites, a coastline or a protected-area boundary. Raster data stores a grid of cells, each with a value, such as depth, temperature or a satellite image.</p>
+  <p>The same reef off Praslin could appear as survey points, a habitat polygon, a depth grid and a satellite picture. Each tells you something different. Common formats include <a href="glossary.html#term-shapefile">shapefile</a> and <a href="glossary.html#term-geojson">GeoJSON</a> for vector data, and <a href="glossary.html#term-geotiff">GeoTIFF</a> and <a href="glossary.html#term-netcdf">NetCDF</a> for grids. Knowing which type you have tells you what questions it can answer.</p>
+
+  <h2>What the sensor really sees</h2>
+  <p><a href="glossary.html#term-remote-sensing">Remote sensing</a> means measuring from a distance, usually from satellites. A satellite does not see chlorophyll or depth directly. It measures light or heat, and a computer model turns that signal into an estimate. Near Mahé, clouds, sun glare, sediment from rivers and a bright shallow seabed can all upset <a href="glossary.html#term-ocean-colour">ocean colour</a> estimates that work well offshore.</p>
+  <p>That is why <a href="glossary.html#term-ground-truth">ground truth</a> matters: observations in the water, used to check what the satellite product says. Providers also add <a href="glossary.html#term-quality-flag">quality flags</a> to mark values that failed their checks. Read what each flag means for that product, because the same number can mean different things in different datasets.</p>
+
+  <h2>Resolution is not accuracy</h2>
+  <p><a href="glossary.html#term-resolution">Resolution</a> is the level of detail: how small the cells are, how often data is collected, or how many colour bands a sensor records. Accuracy is how close the data is to the truth. A grid with small cells can still be in the wrong place or have the wrong values.</p>
+  <p>Making cells smaller after the fact, called resampling, does not add information. It only divides the same blocky picture into more pieces, as the diagram shows. Time works the same way: a monthly average and a single afternoon field visit do not describe the same moment, even if they cover the same reef.</p>
+
+  <h2>Vessel tracks and local knowledge</h2>
+  <p>Two systems track vessels. The Automatic Identification System (<a href="glossary.html#term-ais">AIS</a>) broadcasts ship positions openly, but many small boats do not carry it, and signals are sometimes lost. Vessel Monitoring Systems (VMS) report licensed fishing vessels to the authorities and are usually confidential. An empty AIS map is therefore not proof that no one fishes there. Around Seychelles, much artisanal fishing is invisible to both systems.</p>
+  <p>Fishers, divers and coastal communities often know things no dataset records. Their knowledge is evidence too. Record who shared it, when, how it was collected and with what consent, and credit it like any other source.</p>
+
+  <figure>
+    <svg viewBox="0 0 480 230" role="img" aria-label="Three panels: a reef outline, the same reef captured by a coarse grid, and the coarse grid resampled to smaller cells, which keeps the same blocky shape.">
+      <g transform="translate(10,20)">
+        <rect x="0" y="0" width="140" height="140" fill="#87ceeb" fill-opacity="0.35" stroke="#d4dde6"/>
+        <path d="M50,14 C75,4 98,20 112,40 C120,55 100,70 92,78 C100,92 118,100 110,118 C98,130 70,118 64,100 C58,84 30,82 30,60 C30,40 32,22 50,14 Z" fill="#e8921e" fill-opacity="0.85" stroke="#a35f0a" stroke-width="1.5"/>
+      </g>
+      <g transform="translate(170,20)">
+        <rect x="0" y="0" width="140" height="140" fill="#87ceeb" fill-opacity="0.35" stroke="#d4dde6"/>
+        <rect x="28" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="28" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="0" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="84" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="84" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <line x1="28" y1="0" x2="28" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="28" x2="140" y2="28" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="56" y1="0" x2="56" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="56" x2="140" y2="56" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="84" y1="0" x2="84" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="84" x2="140" y2="84" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="112" y1="0" x2="112" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="112" x2="140" y2="112" stroke="#ffffff" stroke-width="1.5"/>
+        <path d="M50,14 C75,4 98,20 112,40 C120,55 100,70 92,78 C100,92 118,100 110,118 C98,130 70,118 64,100 C58,84 30,82 30,60 C30,40 32,22 50,14 Z" fill="none" stroke="#e8921e" stroke-width="2" stroke-dasharray="4 3"/>
+      </g>
+      <g transform="translate(330,20)">
+        <rect x="0" y="0" width="140" height="140" fill="#87ceeb" fill-opacity="0.35" stroke="#d4dde6"/>
+        <rect x="28" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="28" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="0" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="56" y="84" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="28" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="56" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <rect x="84" y="84" width="28" height="28" fill="#1a5a90" fill-opacity="0.85"/>
+        <line x1="14" y1="0" x2="14" y2="140" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="0" y1="14" x2="140" y2="14" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="28" y1="0" x2="28" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="28" x2="140" y2="28" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="42" y1="0" x2="42" y2="140" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="0" y1="42" x2="140" y2="42" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="56" y1="0" x2="56" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="56" x2="140" y2="56" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="70" y1="0" x2="70" y2="140" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="0" y1="70" x2="140" y2="70" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="84" y1="0" x2="84" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="84" x2="140" y2="84" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="98" y1="0" x2="98" y2="140" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="0" y1="98" x2="140" y2="98" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="112" y1="0" x2="112" y2="140" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="0" y1="112" x2="140" y2="112" stroke="#ffffff" stroke-width="1.5"/>
+        <line x1="126" y1="0" x2="126" y2="140" stroke="#ffffff" stroke-width="0.7"/>
+        <line x1="0" y1="126" x2="140" y2="126" stroke="#ffffff" stroke-width="0.7"/>
+        <path d="M50,14 C75,4 98,20 112,40 C120,55 100,70 92,78 C100,92 118,100 110,118 C98,130 70,118 64,100 C58,84 30,82 30,60 C30,40 32,22 50,14 Z" fill="none" stroke="#e8921e" stroke-width="2" stroke-dasharray="4 3"/>
+      </g>
+      <g font-family="DM Sans, sans-serif" font-size="14" fill="#0a1e3a" text-anchor="middle">
+        <text x="80" y="184">The real reef</text>
+        <text x="240" y="184">Coarse grid</text>
+        <text x="400" y="184">Resampled grid</text>
+        <text x="80" y="204" font-size="12" fill="#4a5a6a">Actual shape</text>
+        <text x="240" y="204" font-size="12" fill="#4a5a6a">Large cells, blocky shape</text>
+        <text x="400" y="204" font-size="12" fill="#4a5a6a">Smaller cells, same shape</text>
+      </g>
+    </svg>
+    <figcaption>Smaller cells do not create detail. Resampling a coarse grid divides the same blocky shape into more pieces; only new measurements can show the reef's real outline.</figcaption>
+  </figure>
+
+  <div class="practice">
+    <div class="practice-label">Common mistakes</div>
+    <ul>
+      <li>Assuming small pixels mean the data is accurate. Detail and correctness are different things.</li>
+      <li>Resampling a coarse grid and presenting it as higher-resolution data.</li>
+      <li>Reading an empty AIS map as proof that no fishing happens there.</li>
+      <li>Using a satellite estimate near the coast without checking quality flags or local observations.</li>
+      <li>Ignoring local knowledge because it is not in a standard file format.</li>
+    </ul>
+  </div>
+
+  <h2>Check your understanding</h2>
+  <details>
+    <summary>A consultant delivers a "10 m resolution" habitat map made by resampling a 100 m product. Is it a 10 m map?</summary>
+    <p>No. Resampling divides each 100 m cell into smaller cells with the same value. The detail is still that of the 100 m product. Ask for the original resolution and the source data.</p>
+  </details>
+  <details>
+    <summary>A chlorophyll map shows unusually high values in a bay on Mahé after heavy rain. What might explain this, apart from a plankton bloom?</summary>
+    <p>Sediment carried by rivers, a shallow bright seabed or cloud edges can all make the satellite estimate too high. Check the quality flags and, if possible, compare with water samples.</p>
+  </details>
+  <details>
+    <summary>An AIS density map shows almost no activity around a group of small islands. A planner wants to use this to say the area is not fished. What do you advise?</summary>
+    <p>Advise against it. Many artisanal boats do not carry AIS and signals can be missed. Check VMS records through the fisheries authority and talk to local fishers before drawing any conclusion.</p>
+  </details>
+  <details>
+    <summary>You have a monthly sea surface temperature map and one day of diver temperature readings from the same reef. Can you combine them directly?</summary>
+    <p>Not directly. They describe different times and depths. Use the diver readings to check the satellite product for that day, and state clearly what each one represents.</p>
+  </details>
 
   <div class="practice">
     <div class="practice-label">Practice</div>
-    <p>Draft a fitness-for-purpose statement for a Seychelles coral-monitoring briefing using SST, ocean colour and reef habitat information. Specify which indicator each product supports, how dates and scales align, and one inference the products cannot support.</p>
+    <p>Choose one dataset you rely on, such as a sea surface temperature product or a habitat map. Record its acquisition dates, resolution, known accuracy, quality flags and gaps, then rate it against the decision it is meant to support.</p>
+    <p>Use <a href="exercises.html#exercise-04">Workbook exercise 04: Quality and coverage worksheet</a> and <a href="exercises.html#exercise-05">Workbook exercise 05: Fitness-for-purpose rubric</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="data-directory.html#ds-oisst">NOAA OISST v2.1 daily global sea-surface temperature</a></li>
+      <li><a href="data-directory.html#ds-mur-sst">NASA GHRSST MUR global foundation SST v4.1</a></li>
+      <li><a href="data-directory.html#ds-modis-chlorophyll">NASA Aqua MODIS chlorophyll v2022.0</a></li>
+      <li><a href="data-directory.html#ds-sentinel-2">Sentinel-2 MSI multispectral imagery</a></li>
+      <li><a href="data-directory.html#ds-worldcover">ESA WorldCover 2021 v200 land-cover classification</a></li>
+      <li><a href="data-directory.html#ds-global-fishing-watch">Global Fishing Watch apparent fishing activity</a></li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h2>Key terms</h2>
+    <ul>
+      <li><a href="glossary.html#term-vector">Vector</a></li>
+      <li><a href="glossary.html#term-raster">Raster</a></li>
+      <li><a href="glossary.html#term-shapefile">Shapefile</a></li>
+      <li><a href="glossary.html#term-geojson">GeoJSON</a></li>
+      <li><a href="glossary.html#term-geotiff">GeoTIFF</a></li>
+      <li><a href="glossary.html#term-netcdf">NetCDF</a></li>
+      <li><a href="glossary.html#term-remote-sensing">Remote sensing</a></li>
+      <li><a href="glossary.html#term-ocean-colour">Ocean colour</a></li>
+      <li><a href="glossary.html#term-ground-truth">Ground truth</a></li>
+      <li><a href="glossary.html#term-quality-flag">Quality flag</a></li>
+      <li><a href="glossary.html#term-resolution">Resolution</a></li>
+      <li><a href="glossary.html#term-ais">AIS</a></li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Practitioner details</div>
+    <p>Processing levels, satellite products near the coast, quality flags, vessel data and recording local knowledge, with a worked fitness-for-purpose rating.</p>
+    <p><a href="cluster-3-data-quality-practitioner.html">Open the practitioner details for Knowledge Cluster 3 →</a></p>
   </div>
 
   <div class="references">
     <h2>References</h2>
     <ul>
       <li><a href="https://oceancolor.gsfc.nasa.gov/" target="_blank" rel="noopener">NASA Ocean Color data</a></li>
+      <li><a href="https://www.ghrsst.org/" target="_blank" rel="noopener">Group for High Resolution Sea Surface Temperature (GHRSST)</a></li>
       <li><a href="https://argo.ucsd.edu/data/" target="_blank" rel="noopener">Argo data guidance and quality control</a></li>
+      <li><a href="https://globalfishingwatch.org/" target="_blank" rel="noopener">Global Fishing Watch</a></li>
+      <li><a href="https://www.ogc.org/standards/" target="_blank" rel="noopener">OGC standards for spatial data formats and services</a></li>
     </ul>
   </div>
+
+  <nav class="journey-nav" aria-label="Practitioner journey">
+    <a href="cluster-2-seabed.html">← Knowledge Cluster 2: Seabed and Water Column</a>
+    <a href="cluster-4-msdi.html">Knowledge Cluster 4: Marine Spatial Data Infrastructure →</a>
+  </nav>
 
 </main>
 

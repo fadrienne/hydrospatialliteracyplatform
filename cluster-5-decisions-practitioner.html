@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From Data to Decisions: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--white:#fff;--c5-bg:#daeef8;--c5:#1565a8;--text:#1a2a3a;--muted:#4a5a6a;--rule:#c4d8e8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+.hero{background:var(--c5-bg);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'05';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(21,101,168,0.08);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(21,101,168,0.12);color:var(--c5);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:var(--navy);line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:var(--muted);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:#8899aa;font-size:0.78rem;letter-spacing:0.03em}
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c5)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.practice{background:var(--c5-bg);border-left:4px solid var(--c5);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--c5);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:var(--c5-bg);border-left:4px solid var(--c5);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Practical Cluster · Practitioner details</div>
+  <h1>From Data to Decisions: practitioner details</h1>
+  <p class="hero-summary">Checking authority and legal sources, verifying boundaries, specifying indicators and writing decision briefs that can be audited.</p>
+  <p class="meta">Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>Planners, policy officers, fisheries and coastal managers, consultants and analysts who prepare evidence for decisions about Seychelles' ocean and coast.</p>
+    <p>New to this topic? Start with the <a href="cluster-5-decisions.html">Practical Cluster overview</a>.</p>
+  </div>
+
+  <h2>Identify the authority and the instrument</h2>
+  <p>For each decision, record the deciding body, the law, regulation, plan or permit it acts under, and the form of evidence it requires. Typical cases:</p>
+  <ol>
+    <li>Navigation, ports and dredging: the maritime safety authority and its hydrographic office; surveys to the relevant IHO S-44 order.</li>
+    <li>Fishing seasons, closures and gear rules: the fisheries authorities, under fisheries legislation and regional commitments such as those of the Indian Ocean Tuna Commission.</li>
+    <li>Coastal works, reclamation and defences: the planning and environment authorities, usually with an environmental impact assessment.</li>
+    <li>Protected areas and allowable activities: the parks authority and the Seychelles Marine Spatial Plan regulations, overseen by the marine spatial planning agency.</li>
+    <li>Emergencies such as oil spills and search and rescue: the coast guard and disaster management agencies, under contingency plans.</li>
+  </ol>
+  <p>Read the current gazetted text, not a summary or a learning page. Record the version and date of every legal source used, and ask the responsible authority to clarify where evidence and the text conflict.</p>
+
+  <h2>Verify boundaries and sites</h2>
+  <p>Obtain official coordinates and confirm their datum and format before overlaying them on other layers. Global layers such as Marine Regions boundaries or the WDPA are for context; they do not determine a legal limit or allowable activity. Maritime limits are measured from official baselines and basepoints, so changes to survey data can move them. Where a site lies close to a boundary, show the positional uncertainty of both the boundary and the site, record unresolved overlaps and seek a ruling rather than assuming.</p>
+
+  <h2>Specify indicators</h2>
+  <p>For each indicator, state the objective it serves, the baseline and its date, the numerator and denominator, the observation period, sampling method, update frequency and owner. Examples across sectors:</p>
+  <ol>
+    <li>Coastal: beach width or shoreline position from repeated profile surveys or images at similar tidal stages.</li>
+    <li>Navigation: share of a port approach surveyed to the required S-44 order within the last set number of years.</li>
+    <li>Fisheries: catch per unit effort from logbooks, with the effort definition stated.</li>
+    <li>Reefs: NOAA Coral Reef Watch Degree Heating Weeks, where values of 4 and 8 °C-weeks are widely used thresholds for likely bleaching and severe bleaching risk, paired with repeated in-water coral surveys.</li>
+    <li>Protection: area of each zone as a share of the EEZ, calculated in an equal-area projection.</li>
+  </ol>
+  <p>A habitat map estimates extent, not condition; thermal stress shows risk, not mortality. Do not present a more frequent satellite update as a more frequent ecological survey.</p>
+
+  <h2>Trade-offs and consultation</h2>
+  <p>Compare at least two options, including doing nothing. For each, state who gains, who bears costs and which values the data cannot capture, such as cultural uses. Use stakeholder mapping to find affected groups, including those hard to reach during working hours, such as fishers at sea. Record what each group said and how it changed the recommendation. Tools that compare scenarios, such as those used in the Seychelles Marine Spatial Plan, help make trade-offs visible but do not replace judgement.</p>
+
+  <h2>Write the brief</h2>
+  <p>Use five fields: action, authority, evidence, uncertainty and review date. Attach source metadata and a short reproducible processing note. Separate observed, modelled and policy content. Describe uncertainty in words a decision-maker can act on, for example "the shoreline position is uncertain by about 5 m, which does not change the choice of option" or "the evidence cannot tell whether the site overlaps seagrass; a diver survey would settle it".</p>
+
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>A briefing reports the share of Seychelles' waters under protection. Protected area: 441,456 km². Using an EEZ of 1,350,000 km² gives 32.7%; using 1,358,000 km² gives 32.5%; a published figure is 32.6%. The differences come from the denominator, not from any change on the water. State which area figure you used, its source and the projection used to calculate it.</p>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>Deciding body, instrument and version of the legal text recorded.</li>
+      <li>Official boundary or site coordinates verified, with datum.</li>
+      <li>Each piece of evidence linked to a source, method and uncertainty.</li>
+      <li>Indicators fully specified, with an owner.</li>
+      <li>Options compared and stakeholder input recorded.</li>
+      <li>Review date and the observation that would change the decision named.</li>
+    </ul>
+  </div>
+
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-01">Workbook exercise 01: Decision brief</a> and <a href="exercises.html#exercise-07">Workbook exercise 07: MSP and MPA evidence chain</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications, including S-44</a></li>
+      <li><a href="https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf" target="_blank" rel="noopener">UN Convention on the Law of the Sea (UNCLOS)</a></li>
+      <li><a href="https://seymsp.com/wp-content/uploads/2025/06/SMSP_PLAN-WEB.pdf" target="_blank" rel="noopener">Seychelles Marine Spatial Plan (2025)</a></li>
+      <li><a href="https://leap.unep.org/en/countries/sc/national-legislation/seychelles-marine-spatial-planning-agency-act-no-6-2026" target="_blank" rel="noopener">Seychelles Marine Spatial Planning Agency Act, No. 6 of 2026 (UNEP LEAP)</a></li>
+      <li><a href="https://coralreefwatch.noaa.gov/" target="_blank" rel="noopener">NOAA Coral Reef Watch</a></li>
+      <li><a href="https://www.marineregions.org/" target="_blank" rel="noopener">Marine Regions</a></li>
+      <li><a href="https://www.mspglobal2030.org/" target="_blank" rel="noopener">IOC-UNESCO MSPglobal</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="cluster-5-decisions.html">← Back to the Practical Cluster</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

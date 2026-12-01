@@ -81,7 +81,7 @@ a:hover{text-decoration:underline}
     <p>Every map, chart and depth grid answers two questions: where is this, and how high or deep is it? Those answers only make sense if you know what they are measured from. Two datasets of Mahé can look perfectly aligned on screen yet sit metres apart, or give depths from different zero lines. This cluster explains what hydrospatial means, why it matters for a country whose territory is more than 99% ocean, and how to set up a question so the data you choose can actually answer it. You will see the difference between position and height, why there is more than one "sea level", and a simple routine for checking data before you combine it. Everything later in the platform builds on this.</p>
   </div>
 
-  <p><strong>Where this fits:</strong> Stop 1 of 5 in the practitioner journey. Next: <a href="cluster-2-seabed.html">Seabed and Water Column</a>. The question at this stop: <em>What exactly am I asking, and where is "here"?</em></p>
+  <p><em>What exactly am I asking, and where is "here"?</em></p>
 
   <h2>What you will be able to do</h2>
   <ol>
@@ -93,14 +93,14 @@ a:hover{text-decoration:underline}
 
   <h2>What hydrospatial means</h2>
   <p>Hydrography has long been about measuring the seabed and the water above it to make safe nautical charts. <a href="glossary.html#term-hydrospatial">Hydrospatial</a> widens that view. It treats the seabed, water column, sea surface and coast as one connected space, and links those observations to the people and institutions who use them for planning, conservation, fisheries and climate adaptation.</p>
-  <p>For Seychelles this is not abstract. The country has about 455 km² of land and an <a href="glossary.html#term-eez">exclusive economic zone (EEZ)</a> of roughly 1.3 million km². Almost every national decision about fishing, tourism, protected areas or coastal works rests on marine spatial data. Hydrospatial literacy is the ability to ask whether that data can support the decision in front of you.</p>
+  <p>For Seychelles this is not abstract. The country has about 455 km² of land and an <a href="glossary.html#term-eez">exclusive economic zone (EEZ)</a> of about 1.35 million km². Almost every national decision about fishing, tourism, protected areas or coastal works rests on marine spatial data. Hydrospatial literacy is the ability to ask whether that data can support the decision in front of you.</p>
 
   <h2>Start with the question, not the dataset</h2>
   <p>The same dataset can support one decision and fail another. A free global depth grid describes the Seychelles Bank well enough for a national overview, but it is far too coarse to plan the approach to a harbour in Victoria.</p>
   <p>Before you choose any data, write down four things: the decision being made, the area it covers (including the outer islands if it is a national question), the smallest feature that matters, such as a reef channel or a mooring, and how much uncertainty is acceptable. Remember that a gap in a global dataset is not proof that nothing is there. Local knowledge and national survey records are evidence too.</p>
 
   <h2>Position: where on the map</h2>
-  <p>Every coordinate is measured against a model of the Earth called a <a href="glossary.html#term-datum">datum</a>, and most maps then flatten the curved Earth using a projection. Together these make up the <a href="glossary.html#term-coordinate-reference-system">coordinate reference system (CRS)</a>. In Seychelles you will often meet WGS 84 latitude and longitude (used by GPS), UTM zone 40 South (which gives coordinates in metres) and older maps on the Mahé 1971 datum. The same reef has different coordinates in each.</p>
+  <p>Every coordinate is measured against a model of the Earth called a <a href="glossary.html#term-datum">datum</a>, and most maps then flatten the curved Earth using a projection. Together these make up the <a href="glossary.html#term-coordinate-reference-system">coordinate reference system (CRS)</a>. In Seychelles you will often meet WGS 84 latitude and longitude (used by GPS), UTM zones 38 to 40 South (which give coordinates in metres; the Inner Islands fall in zone 40, the outer islands further west in zones 38 and 39) and older maps on the Mahé 1971 datum. The same reef has different coordinates in each.</p>
   <p>Each CRS has an <a href="glossary.html#term-epsg-code">EPSG code</a>, such as EPSG:4326 for WGS 84, which helps software read it correctly. One point matters more than any other: telling software that a layer is in a certain CRS does not move the data. If the label is wrong, the layer stays in the wrong place. Moving data between systems properly is called <a href="glossary.html#term-reprojection">reprojection</a>.</p>
 
   <h2>Height and depth: measured from what?</h2>
@@ -216,9 +216,16 @@ a:hover{text-decoration:underline}
     </ul>
   </div>
 
+  <div class="practice">
+    <div class="practice-label">Practitioner details</div>
+    <p>Reference systems used in Seychelles, vertical datums, transformations and a step-by-step workflow with a worked example.</p>
+    <p><a href="cluster-1-foundations-practitioner.html">Open the practitioner details for Knowledge Cluster 1 →</a></p>
+  </div>
+
   <div class="references">
     <h2>References</h2>
     <ul>
+      <li><a href="https://seymsp.com/" target="_blank" rel="noopener">Seychelles Marine Spatial Plan Initiative</a></li>
       <li><a href="https://iho.int/en/standards-and-specifications" target="_blank" rel="noopener">IHO standards and specifications</a></li>
       <li><a href="https://epsg.org/" target="_blank" rel="noopener">EPSG Geodetic Parameter Dataset</a></li>
       <li><a href="https://psmsl.org/" target="_blank" rel="noopener">Permanent Service for Mean Sea Level (PSMSL)</a></li>
