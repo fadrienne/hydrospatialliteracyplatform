@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fair access to ocean data for island communities</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.nav-parent{color:rgba(255,255,255,0.5);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:400}
+.nav-parent:hover{color:rgba(255,255,255,0.8);text-decoration:none}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'¶';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+.content ul.plain{margin:0 0 1.1rem 1.4rem}
+.content ul.plain li{margin-bottom:0.4rem;color:var(--text)}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-sep">/</span>
+  <a class="nav-parent" href="briefs.html">Briefs</a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Brief</div>
+  <h1>Fair access to ocean data for island communities</h1>
+  <p class="hero-summary">Why ocean data is hard to reach for the people who depend on the sea most, and what would make access fairer in Seychelles and other island states.</p>
+  <p class="meta">By Francesca Adrienne &middot; Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Key messages</div>
+    <ul>
+      <li>Small island states look after a large share of the world&rsquo;s ocean, yet often have the least access to data about it.</li>
+      <li>When ocean data is missing, scattered or held outside the country, local fishers, businesses and communities are left out of decisions about their own waters.</li>
+      <li>Fair access means data that exists, can be found, can be understood, and stays under national control.</li>
+      <li>Clear rules, one place to find data, and training for non-specialists can change this, and none of them needs large budgets to start.</li>
+    </ul>
+  </div>
+
+  <h2>The situation</h2>
+  <p>Small Island Developing States (SIDS) are responsible for about 16% of the world&rsquo;s exclusive economic zones, yet they are among the most data-poor places on Earth. Seychelles is a clear example: its ocean area is about 3,000 times its land area, and much of it has never been surveyed in detail.</p>
+  <p>Seychelles has shown what good data can do. Its Marine Spatial Plan, signed into law in March 2025, was built with map layers and wide public consultation. But even here, seafloor data is incomplete, data is spread across many agencies, and communities often cannot get the information that affects them in time to use it.</p>
+
+  <h2>Why access is unequal</h2>
+  <p>In most small island states, ocean data is often:</p>
+  <ul class="plain">
+    <li><strong>missing:</strong> there are no detailed depth maps, habitat surveys or long-term measurements;</li>
+    <li><strong>scattered:</strong> it sits with different agencies, researchers and foreign partners, with no single place to look;</li>
+    <li><strong>hard to use:</strong> it comes in technical formats, or behind permissions that local users cannot get;</li>
+    <li><strong>held abroad:</strong> data collected by foreign expeditions or companies stays outside national control.</li>
+  </ul>
+  <p>The result is that decisions are made for island communities rather than with them. A fisher cannot check whether a new zone covers their fishing grounds without depth and habitat maps. A community group cannot weigh up a coastal project without knowing what the data says. Local and traditional knowledge is easily overlooked when there is no formal data to compare it with.</p>
+
+  <h2>What fair access means</h2>
+  <ol>
+    <li><strong>Available:</strong> the basic data on depth, habitats, the water and how people use the sea exists.</li>
+    <li><strong>Accessible:</strong> it can be found and opened by people who are not specialists, in formats they can use.</li>
+    <li><strong>Inclusive:</strong> fishers, women, young people and communities take part in deciding what is collected and how it is used.</li>
+    <li><strong>Under national control:</strong> the country keeps authority over data collected in its waters.</li>
+    <li><strong>Fair in use:</strong> data helps share the benefits of the ocean fairly, not only among those who can afford it.</li>
+  </ol>
+
+  <h2>What could help</h2>
+  <p>The author recommends:</p>
+  <ol>
+    <li><strong>Clear national rules.</strong> Set out who owns marine data collected in Seychelles waters, when publicly funded data must be shared, and how communities are consulted before data that affects them is collected.</li>
+    <li><strong>One place to find data.</strong> Bring national ocean data together in one system based on open standards, with a simple public portal and maps that non-specialists can read.</li>
+    <li><strong>Data skills for everyone.</strong> Offer training for officials, community leaders, fishers and young people on finding, reading and questioning ocean data.</li>
+    <li><strong>Sharing agreements.</strong> Agree common standards and data-sharing arrangements with regional partners, and take part in global networks such as the IOC Ocean InfoHub.</li>
+    <li><strong>Respect for local knowledge.</strong> Record local and traditional knowledge only with consent, and make sure the people who share it benefit, following the CARE principles.</li>
+  </ol>
+
+  <div class="practice">
+    <div class="practice-label">Use this brief</div>
+    <p>To find out who holds a dataset and whether you may use it, see <a href="cluster-4-msdi.html">Knowledge Cluster 4: Marine Spatial Data Infrastructure</a> and use <a href="exercises.html#exercise-02">Workbook exercise 02: Source and rights register</a> and <a href="exercises.html#exercise-05">Workbook exercise 05: National Agreement</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/sids_in_numbers_oceans_2020.pdf" target="_blank" rel="noopener">UN-OHRLLS (2020). Small Island Developing States in Numbers: Oceans</a></li>
+      <li><a href="https://natureseychelles.org/news/latest-news/the-seychelles-marine-spatial-plan-signed-into-law/" target="_blank" rel="noopener">Nature Seychelles (2025). The Seychelles Marine Spatial Plan signed into law</a></li>
+      <li><a href="https://oceaninfohub.org/" target="_blank" rel="noopener">IOC-UNESCO Ocean InfoHub</a></li>
+      <li><a href="https://doi.org/10.5334/dsj-2020-043" target="_blank" rel="noopener">CARE Principles for Indigenous Data Governance (Carroll et al., 2020)</a></li>
+      <li><a href="https://www.go-fair.org/fair-principles/" target="_blank" rel="noopener">GO FAIR: FAIR principles</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to briefs">
+    <a href="briefs.html">&larr; All briefs</a>
+    <a href="exercises.html">Workbooks &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>
