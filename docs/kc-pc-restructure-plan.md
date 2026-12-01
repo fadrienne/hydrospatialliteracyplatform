@@ -205,6 +205,8 @@ Status: done. Approved (1 December 2026). Workbook exercises, practitioner guide
 5. Card deck page: update planned sets to KC1-KC4 + PC.
 
 ### Phase 7: Final QA
+Status: done (1 December 2026). No broken internal links; two broken external links fixed (CARE principles, IHO DCDB); styles differ from main only by the approved component rules and the homepage Practical cluster tile; all 19 pages fit a 375 px phone screen; headings, diagram labels, captions and self-check questions pass; review dates set to December 2026. Optional stakeholder read-through not done.
+
 1. Link check across all pages (no broken internal or external links).
 2. `<style>` diff against `main` shows only the agreed component rules.
 3. Phone width (360px) and desktop check of every page and diagram.
