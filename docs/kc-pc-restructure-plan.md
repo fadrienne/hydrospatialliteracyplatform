@@ -182,6 +182,8 @@ Repeat the phase 2 steps for each, using the adjusted template. They can be writ
 - **Gate G2:** each cluster passes the checklist.
 
 ### Phase 4: PC (main page)
+Status: done. PC approved (1 December 2026). Journey question kept above the "Before you start" box. Original technical text saved in docs/practitioner-drafts/pc-decisions.md.
+
 Build from template 4b. Write it last, because it links back to KC1-KC4.
 
 ### Phase 5: Practitioner detail pages
