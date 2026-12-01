@@ -196,6 +196,8 @@ For each cluster, **only when its main page has passed the checklist (gate G3):*
 4. Link the detail page from the workbook exercise and practitioner guide where useful.
 
 ### Phase 6: Cross-linking the journey
+Status: done. Approved (1 December 2026). Workbook exercises, practitioner guides, data directory (24 datasets), glossary (60 terms) and card deck now link to the clusters and detail pages.
+
 1. Workbook: each exercise links back to its cluster (and detail page).
 2. Practitioner guides: each role links to its starting cluster and the relevant detail pages.
 3. Data directory: each dataset lists the clusters that use it.
