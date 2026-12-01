@@ -328,13 +328,13 @@
 
   .tile-full { grid-column: 1 / -1; }
 
-  /* Cluster 5 light treatment */
-  .c5 { background: #daeef8; border-top: 1px solid rgba(0,0,0,0.04); }
-  .c5 .tile-num { color: rgba(10,30,58,0.1); }
-  .c5 .tile-label { color: var(--navy); }
-  .c5 .tile-sub { color: rgba(10,30,58,0.5); }
-  .c5 .tile-arrow { color: rgba(10,30,58,0.4); }
-  .c5 .tile-icon { filter: brightness(0) opacity(0.55); }
+  /* Practical cluster: sky background (matches "decision-makers" in the hero title), dark text for contrast */
+  .c5 { background: var(--sky); }
+  .c5 .tile-num { color: rgba(7,21,37,0.22); }
+  .c5 .tile-label { color: var(--deep); }
+  .c5 .tile-sub { color: rgba(7,21,37,0.75); }
+  .c5 .tile-arrow { color: rgba(7,21,37,0.6); }
+  .c5 .tile-icon { filter: brightness(0) opacity(0.75); }
 
   /* RESOURCES ROW */
   .resources-label {
@@ -509,7 +509,7 @@
 <!-- INTRO -->
 <div class="intro">
   <p>
-    The <strong>Hydrospatial Literacy Platform</strong> gives marine practitioners, planners, and policymakers the knowledge to understand, interpret, and act on ocean spatial data. Five knowledge clusters. A searchable glossary of 80+ terms. A directory of 35 hydrospatial datasets for the region. Free, open access.
+    The <strong>Hydrospatial Literacy Platform</strong> gives marine practitioners, planners, and policymakers the knowledge to understand, interpret, and act on ocean spatial data. Four knowledge clusters and one practical cluster. A searchable glossary of 80+ terms. A directory of 35 hydrospatial datasets for the region. Free, open access.
   </p>
 </div>
 
@@ -542,7 +542,7 @@
       <line x1="23" y1="10" x2="23" y2="40" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="2 2"/>
     </svg>
     <div class="tile-body">
-      <span class="tile-label">The Seabed and Water Column</span>
+      <span class="tile-label">Seabed and Water Column</span>
       <span class="tile-sub">Bathymetry, seafloor habitats, water column properties</span>
     </div>
     <span class="tile-arrow">→</span>
@@ -583,6 +583,12 @@
     </div>
     <span class="tile-arrow">→</span>
   </a>
+
+</div>
+
+<!-- PRACTICAL CLUSTER -->
+<div class="section-label" style="background:#fff;">Practical cluster</div>
+<div class="clusters">
 
   <!-- Cluster 5, full width -->
   <a class="tile c5 tile-full" href="cluster-5-decisions.html">
