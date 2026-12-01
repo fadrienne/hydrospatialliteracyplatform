@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Hydrospatial Domain: the potential to advance seafloor mapping and ocean exploration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.nav-parent{color:rgba(255,255,255,0.5);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:400}
+.nav-parent:hover{color:rgba(255,255,255,0.8);text-decoration:none}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'¶';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+.content ul.plain{margin:0 0 1.1rem 1.4rem}
+.content ul.plain li{margin-bottom:0.4rem;color:var(--text)}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-sep">/</span>
+  <a class="nav-parent" href="articles.html">Articles</a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Article</div>
+  <h1>The Hydrospatial Domain: the potential to advance seafloor mapping and ocean exploration</h1>
+  <p class="hero-summary">What hydrospatial means, why it expands hydrography rather than replacing it, and how it brings seafloor, water and coast together.</p>
+  <p class="meta">By Francesca Adrienne and Denis Hains &middot; WIOMSA Newsbrief, June 2023</p>
+</div>
+
+<main class="content">
+
+  <p>In recent years, the field of seafloor mapping and ocean exploration has witnessed a transformative shift and is now part of the broader hydrospatial context. The hydrospatial domain, combines parameters such as: bathymetry, bottom, sub bottom, water column, surface and atmosphere; physical, biological and chemical parameters which can be visualized using Geographic Information Systems (GIS) and satellite, airborne, automated and in-situ remote sensing data offering a more comprehensive understanding of our ocean's seascape and its coastal zone landscape. It is important, however, to clarify what hydrospatial is and what it is not: it is not replacing hydrography but expanding it.</p>
+  <p>The Hydrospatial domain, at its core, is about harnessing the power of the blue geospatial+ data, information, and knowledge related to the spatial and temporal aspects of our water bodies and their contiguous zones. It provides a multidimensional and temporal view of the underwater world and its contiguous zones, enabling professionals, researchers, policymakers, and stakeholders to make informed decisions and effectively manage “all the Blue of our Blue Planet and its contiguous zones”. However, hydrospatial should not be seen as a replacement for hydrography but rather as a broader context that includes it, as well as all other disciplines, such as marine geology, marine biology, oceanography, ports management, fisheries, commercial shipping, etc. for better knowledge, understanding and sustainable management of the marine environment.</p>
+  <p>Seafloor mapping is a vital step in unlocking the mysteries of our oceans. By accurately mapping the seafloor, we gain valuable insights into its topography, geomorphology, and associated hazards. Hydrospatial elements, such as bathymetry, 3D models, Artificial Intelligence, Digital Twins and GIS, plays a crucial role in its monitoring and management. These amongst many others allow us to create detailed visual representation, such as maps that highlight changes in depth, identify submerged objects, and assess potential risks to navigation, the environment, and its marine resources.</p>
+  <p>One of the significant advantages of considering the hydrospatial domain is its ability to integrate different layers including of course the primary; seafloor data. By combining bathymetry with hydro-referencing, 3D visualization, and terrain analysis, we can enhance the value of that data, facilitating a comprehensive understanding of the seafloor environment, and enabling us to explore the interactions between underwater features and their impact on currents, wave patterns, and other phenomena.</p>
+  <p>However, the hydrospatial domain extends beyond seafloor mapping. It has broader extent,  such as the coastal zone management, urban planning, environmental management, and other domains that require a good understanding of water bodies and their surrounding areas. By leveraging on the hydrospatial domain and its associated technologies, we can make informed decisions about coastal development, conservation efforts, and resource management.</p>
+  <p>The power of the hydrospatial domain lies in its ability to provide a holistic view of our Blue Planet. It encompasses not only the oceans but also lakes, rivers, estuaries, and other water bodies. The hydrospatial sciences, as a subset of geospatial sciences, focuses on collecting and analysing multi dimensions spatio-temporal data related to these water bodies. This comprehensive approach allows us to study the interconnectedness of aquatic ecosystems, monitor changes over time, and develop sustainable management strategies.</p>
+  <p>It is important to note that the hydrospatial domain is an evolving field. The term itself has gained traction and support and is now adopted within the ocean science community. It is essential to clarify that hydrospatial is not intended to replace hydrography or undermine the valuable contributions of the hydrographic community, but it should be used instead of using “marine geospatial” or “marine spatial”. It complements and enhances our understanding of the marine environment.</p>
+  <p>In conclusion, the hydrospatial domain is advancing seafloor mapping and ocean exploration by providing a more comprehensive and integrated approach to studying our underwater world. By leveraging the power of data, information, and knowledge, the hydrospatial domain empowers us to make informed decisions, protect our oceans and its contiguous zones, and ensure sustainable use of marine resources. As we continue to explore and better know and understand our Blue Planet, let us embrace the hydrospatial domain as a valuable context in our quest for knowledge and stewardship of the world's oceans.</p>
+
+  <div class="references">
+    <h2>Reference</h2>
+    <ul>
+      <li><a href="https://ihr.iho.int/articles/hydrospatial-update-and-progress-in-the-definition-of-this-term-it-is-term-it-is-all-about-the-blue-of-our-blue-planet-and-it-is-not-replacing-hydrography/" target="_blank" rel="noopener">Hains, D. et al. (2022). Hydrospatial: update and progress in the definition of this term. International Hydrographic Review</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to articles">
+    <a href="articles.html">&larr; All articles</a>
+    <a href="cluster-1-foundations.html">Knowledge Cluster 1 &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seafloor mapping for fair marine management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.nav-parent{color:rgba(255,255,255,0.5);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:400}
+.nav-parent:hover{color:rgba(255,255,255,0.8);text-decoration:none}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'¶';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+.content ul.plain{margin:0 0 1.1rem 1.4rem}
+.content ul.plain li{margin-bottom:0.4rem;color:var(--text)}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-sep">/</span>
+  <a class="nav-parent" href="briefs.html">Briefs</a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Brief</div>
+  <h1>Seafloor mapping for fair marine management</h1>
+  <p class="hero-summary">Why Seychelles needs better maps of its seafloor, and how building national mapping skills would make ocean decisions stronger and fairer.</p>
+  <p class="meta">By Francesca Adrienne &middot; Last reviewed December 2026</p>
+</div>
+
+<main class="content">
+
+  <div class="practice">
+    <div class="practice-label">Key messages</div>
+    <ul>
+      <li>Seychelles has a marine spatial plan that protects more than 30% of its waters, but most of its seafloor has still not been mapped in detail.</li>
+      <li>Good seafloor maps show where habitats, fishing grounds and hazards are. They make decisions fairer because everyone can see the same evidence.</li>
+      <li>Seychelles still relies largely on foreign expeditions and global datasets for this information.</li>
+      <li>Building national survey skills, and keeping the data in Seychelles, would make planning stronger and more independent over time.</li>
+    </ul>
+  </div>
+
+  <h2>The situation</h2>
+  <p>Seychelles has an <a href="glossary.html#term-eez">exclusive economic zone</a> of about 1.35 million km², roughly 3,000 times its land area. The Seychelles Marine Spatial Plan, signed into law on 31 March 2025, divides this ocean into zones and protects more than 30% of it through 13 <a href="glossary.html#term-marine-protected-area">marine protected areas</a>.</p>
+  <p>The plan was built on more than a hundred map layers. Many of them, however, came from coarse global datasets or limited surveys. In deep water, where no surveys existed, the planners used modelled seafloor shapes instead of measured depths. You can read how to spot this in <a href="cluster-2-seabed.html">Knowledge Cluster 2</a>.</p>
+  <p>New surveys keep showing how much is still unknown. In early 2024 the OceanX expedition, working with the Government of Seychelles, mapped more than 22,500 km² of seafloor that had never been mapped before, including parts of the Amirantes Trench. A national seagrass study mapped about 1,600 km² of seagrass meadows across the islands, an important habitat for fish and for storing carbon.</p>
+
+  <h2>Why it matters</h2>
+  <p>Seafloor maps are not only for scientists. They are needed to:</p>
+  <ul class="plain">
+    <li>keep ships safe, by keeping nautical charts up to date;</li>
+    <li>find and protect fish nursery and spawning areas;</li>
+    <li>check that protected areas cover every type of habitat;</li>
+    <li>choose sites for moorings, aquaculture, cables and coastal works;</li>
+    <li>map seagrass and other habitats that store carbon;</li>
+    <li>understand how coasts will change as sea levels rise.</li>
+  </ul>
+  <p>Fairness is also at stake. When good maps are missing, or held by only a few, decisions favour those who can pay for their own surveys. Small-scale fishers, tourism operators and community groups may then find it hard to take part in planning on equal terms.</p>
+
+  <h2>The challenge</h2>
+  <p>Seychelles has few people trained to plan, run and process seafloor surveys, no dedicated national survey vessel, and no steady budget for mapping. Survey data is spread across many organisations and international partners, in different formats and of different quality. Each expedition adds valuable data, but it does not add up to systematic coverage of the areas the country needs most.</p>
+
+  <h2>What could help</h2>
+  <p>The author recommends:</p>
+  <ol>
+    <li><strong>One national home for seafloor data.</strong> Keep survey, habitat and depth data in a single national system, following international standards, with public copies of non-sensitive data.</li>
+    <li><strong>National survey skills.</strong> Train a national team to plan surveys and process data to IHO standards, using portable equipment on boats that are already at sea, such as fisheries, coast guard and research vessels.</li>
+    <li><strong>Data from development.</strong> Ask companies that survey in Seychelles waters, for example for cables or coastal works, to share non-confidential survey data with the national system as part of their permits.</li>
+    <li><strong>Global partnerships.</strong> Contribute data to the Nippon Foundation-GEBCO Seabed 2030 project and the IHO Data Centre for Digital Bathymetry, and gain technical support in return.</li>
+    <li><strong>Local priorities first.</strong> Involve fishers, tourism operators and communities in choosing where to map next.</li>
+  </ol>
+
+  <div class="practice">
+    <div class="practice-label">Use this brief</div>
+    <p>To check what a seafloor map can and cannot tell you, start with <a href="cluster-2-seabed.html">Knowledge Cluster 2: Seabed and Water Column</a> and use <a href="exercises.html#exercise-03">Workbook exercise 03: Quality and coverage worksheet</a>.</p>
+  </div>
+
+  <div class="references">
+    <h2>References</h2>
+    <ul>
+      <li><a href="https://natureseychelles.org/news/latest-news/the-seychelles-marine-spatial-plan-signed-into-law/" target="_blank" rel="noopener">Nature Seychelles (2025). The Seychelles Marine Spatial Plan signed into law</a></li>
+      <li><a href="https://www.oceanx.org/missions/seychelles-2024" target="_blank" rel="noopener">OceanX (2024). Seychelles 2024 mission</a></li>
+      <li><a href="https://www.biology.ox.ac.uk/node/3514951" target="_blank" rel="noopener">University of Oxford. Mapping the national seagrass extent in Seychelles</a></li>
+      <li><a href="https://seabed2030.org/" target="_blank" rel="noopener">The Nippon Foundation-GEBCO Seabed 2030 Project</a></li>
+      <li><a href="https://www.ncei.noaa.gov/iho-data-centre-digital-bathymetry" target="_blank" rel="noopener">IHO Data Centre for Digital Bathymetry (NOAA NCEI)</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to briefs">
+    <a href="briefs.html">&larr; All briefs</a>
+    <a href="exercises.html">Workbooks &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

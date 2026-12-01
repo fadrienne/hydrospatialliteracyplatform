@@ -47,7 +47,7 @@ a:hover{text-decoration:underline}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:680px){.main{padding:1.5rem 1rem 3rem}.persona-guides{grid-template-columns:1fr}.pg-head,.pg-body{padding:1rem 1.25rem}}
 </style>
-<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){if(!window.location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 
@@ -68,14 +68,72 @@ a:hover{text-decoration:underline}
 </div>
 
 <div class="wip-notice">
-  <strong>These briefs are in development.</strong> The topics below are planned; each brief will be published here once it has been reviewed.
+  <strong>More briefs are in development.</strong> The first two briefs can be read now; the other topics below are planned and will be published once reviewed.
 </div>
 
 <div class="main">
 
   <div class="persona-guides">
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-seafloor-mapping">
+      <div class="pg-head">
+        <div class="pg-title"><a href="brief-seafloor-mapping.html">Seafloor mapping for fair marine management</a></div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">How much of the Seychelles seafloor is mapped, why it matters for safety, fisheries, conservation and coasts, and how national mapping skills could be built.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Policy makers, planners, fishers and anyone taking part in marine planning.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c2" href="cluster-2-seabed.html">KC2 Seabed</a>
+            <a class="pg-cluster c5" href="cluster-5-decisions.html">PC Decisions</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <a class="pg-ex" href="brief-seafloor-mapping.html">Read the brief</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card" id="br-data-access">
+      <div class="pg-head">
+        <div class="pg-title"><a href="brief-ocean-data-access.html">Fair access to ocean data for island communities</a></div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">Why ocean data is hard to reach in small island states, what fair access means, and the rules and skills that would improve it.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Community leaders, officials, data managers and development partners.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c4" href="cluster-4-msdi.html">KC4 MSDI</a>
+            <a class="pg-cluster c5" href="cluster-5-decisions.html">PC Decisions</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <a class="pg-ex" href="brief-ocean-data-access.html">Read the brief</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card" id="br-navigation">
       <div class="pg-head">
         <div class="pg-title">Survey evidence for safe navigation</div>
       </div>
@@ -104,7 +162,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-coastal">
       <div class="pg-head">
         <div class="pg-title">Shoreline change and coastal protection</div>
       </div>
@@ -134,7 +192,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-fisheries">
       <div class="pg-head">
         <div class="pg-title">Spatial evidence for fisheries measures</div>
       </div>
@@ -164,7 +222,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-emergency">
       <div class="pg-head">
         <div class="pg-title">Marine data for emergency response</div>
       </div>
@@ -194,7 +252,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-blue-carbon">
       <div class="pg-head">
         <div class="pg-title">Mapping blue carbon habitats</div>
       </div>
@@ -223,7 +281,7 @@ a:hover{text-decoration:underline}
       </div>
     </div>
 
-    <div class="pg-card">
+    <div class="pg-card" id="br-data-control">
       <div class="pg-head">
         <div class="pg-title">Keeping national marine data under national control</div>
       </div>
@@ -257,7 +315,7 @@ a:hover{text-decoration:underline}
 </div>
 
 <footer class="footer">
-  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
 </footer>
 </body>
 </html>

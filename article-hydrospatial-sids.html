@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The potential of the hydrospatial domain for Small Island Developing States: a focus on Seychelles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c4:#1e6aaa;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.nav-parent{color:rgba(255,255,255,0.5);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:400}
+.nav-parent:hover{color:rgba(255,255,255,0.8);text-decoration:none}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'¶';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c4)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c4);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+.content ul.plain{margin:0 0 1.1rem 1.4rem}
+.content ul.plain li{margin-bottom:0.4rem;color:var(--text)}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-sep">/</span>
+  <a class="nav-parent" href="articles.html">Articles</a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <div class="cluster-tag">Article</div>
+  <h1>The potential of the hydrospatial domain for Small Island Developing States: a focus on Seychelles</h1>
+  <p class="hero-summary">How a hydrospatial approach can help small island states such as Seychelles overcome limited survey capacity and manage their ocean.</p>
+  <p class="meta">By Francesca Adrienne &middot; Paper for the Map the Gaps Symposium</p>
+</div>
+
+<main class="content">
+
+  <h2>Abstract</h2>
+  <p>This paper explores the potential of the hydrospatial domain in empowering Small Island Developing States (SIDS), with a specific focus on Seychelles. SIDS face unique challenges in managing their marine environments due to limited capacity and resources. The hydrospatial approach, which integrates oceanography, hydrography, geography, and geospatial analysis, offers a multidimensional and comprehensive understanding of the marine environment. By leveraging advanced geospatial technologies and adopting the hydrospatial paradigm, SIDS can enhance their capabilities in sustainable ocean management. The case study sheds light on the benefits of the hydrospatial approach for SIDS, examines the challenges they face, and highlights opportunities for collaboration and capacity-building initiatives.</p>
+  <h2>Introduction</h2>
+  <p>The hydrospatial domain has revolutionised hydrography by integrating oceanography, hydrography, geography, and geospatial analysis. Small Island Developing States (SIDS) or Large Ocean States (LOS), like Seychelles, face unique challenges in managing their marine resources. This paper explores the potential of the hydrospatial domain to address these challenges and enhance sustainable ocean management in SIDS.</p>
+  <h2>Background</h2>
+  <p>Seychelles, with its heavy reliance on marine resources, can greatly benefit from the hydrospatial domain. The country's marine environment plays a crucial role in its economy, livelihoods, and cultural heritage. Recognizing the importance of sustainable ocean management, a newly established organization, the Seychelles Hydrospatial Observatory for Research and Exploration (SHORE) Institute, aims to advance the understanding and management of Seychelles' marine environment through the adoption of the ‘hydrospatial’ domain.</p>
+  <h2>Objectives</h2>
+  <p>The objectives of this paper are to explore the potential of the hydrospatial domain for SIDS, with a specific focus on Seychelles, and to highlight the initiatives of SHORE. By leveraging advanced geospatial technologies, interdisciplinary collaboration, and capacity-building initiatives, SHORE strives to support the sustainable development of Seychelles' blue economy.</p>
+  <h2>Understanding the Hydrospatial Domain</h2>
+  <p>The hydrospatial domain integrates various disciplines to provide a comprehensive view of the marine environment, considering physical, biological, and chemical parameters. It goes beyond traditional hydrography by incorporating advanced geospatial technologies and analysis techniques.</p>
+  <h2>Definition and Scope</h2>
+  <p>The hydrospatial domain offers a multidimensional view of the marine environment, going beyond traditional hydrography. It considers factors such as bathymetry, water quality, coastal dynamics, and ecological parameters. This comprehensive understanding enables SIDS to make informed decisions in sustainable ocean management.</p>
+  <p>The hydrospatial domain integrates oceanography, hydrography, geography, and geospatial analysis to provide a holistic understanding of the marine environment. By combining these disciplines, SIDS can gain valuable insights into the complex interactions between physical processes, marine ecosystems, and human activities.</p>
+  <h2>Comprehensive View of the Marine Environment</h2>
+  <p>By adopting the hydrospatial paradigm, Seychelles can enhance its understanding and management of its vast ocean territory. SHORE Institute, as a newly established organization, plays a crucial role in advancing the hydrospatial approach in Seychelles. It leverages advanced geospatial technologies, interdisciplinary collaboration, and capacity-building initiatives to support the sustainable development of Seychelles' blue economy.</p>
+  <h2>Challenges Faced by SIDS in Marine Management</h2>
+  <p>SIDS often have limited capacity and resources, making it challenging to gather accurate and up-to-date information about their marine environments. The hydrospatial approach provides a cost-effective solution by leveraging advanced geospatial technologies and open-source data. It addresses data gaps, including incomplete or outdated information, by integrating various data sources and technologies to enhance data collection, analysis, and visualization. Moreover, the hydrospatial approach recognizes the complexity of marine ecosystems and enables SIDS to assess ecosystem health, identify critical habitats, and develop targeted conservation and management strategies.</p>
+  <h2>Enhancing Hydrographic Capabilities</h2>
+  <p>Seychelles, with its heavy reliance on marine resources, can greatly benefit from SHORE’s, advancement of the understanding and management of Seychelles' marine environment through the adoption of the hydrospatial approach. By leveraging advanced geospatial technologies, interdisciplinary collaboration, and capacity-building initiatives, SHORE strives to support the sustainable development of Seychelles' blue economy. This hydrospatial approach enables Seychelles to overcome its limitations in hydrographic capabilities, enhancing the accuracy and availability of hydrographic information. This, in turn, supports sustainable ocean management and resource development.</p>
+  <h2>Benefits of the Hydrospatial Domain for Seychelles and SIDS</h2>
+  <p>The hydrospatial domain offers numerous benefits for Seychelles and other SIDS in their sustainable ocean management efforts. By integrating various disciplines and advanced technologies, the hydrospatial approach enables a comprehensive understanding of marine environments, facilitating informed decision-making and effective resource management. It supports the identification and protection of critical habitats, monitoring of changes over time, and assessment of vulnerabilities, all crucial for conservation and sustainable use of marine resources. Additionally, the hydrospatial domain promotes collaboration, knowledge sharing, and capacity-building among SIDS and international stakeholders, fostering regional cooperation and advancements in sustainable ocean management practices.</p>
+  <h2>Addressing Challenges in Coastal Zone Management</h2>
+  <p>Coastal areas in the country are vulnerable to erosion, sea-level rise, and coastal development. SHORE's adoption of the hydrospatial approach facilitates comprehensive coastal zone management by integrating land and sea data, identifying vulnerable areas, and supporting informed decision-making on sustainable development practices. Through SHORE's efforts, Seychelles can effectively tackle these challenges and ensure the resilience of its coastal zones.</p>
+  <h2>Supporting Marine Spatial Planning and Ecosystem-Based Management</h2>
+  <p>By integrating diverse datasets, such as habitat maps, species distribution data, and oceanographic information, SHORE’s approach to the hydrospatial domain would enable Seychelles to refine its identification of priority areas for conservation, sustainable fisheries, and tourism activities as part of Marine Spatial Planning initiative. This comprehensive understanding  would help in the effective planning and management of marine resources, ensuring their long-term sustainability. This will support the goals of marine spatial planning and ecosystem-based management, enhancing Seychelles' capacity to protect and utilize its marine ecosystems in a more sustainable manner.</p>
+  <h2>Collaboration and Knowledge Sharing</h2>
+  <p>Fostering collaboration and knowledge sharing among SIDS, regional and international stakeholders maximizes the benefits of the hydrospatial domain and is one of SHORE’s main goal. Through regional cooperation initiatives facilitated by organizations like the Indian Ocean Commission and the Indian Ocean Rim Association (IORA), SHORE can promote collaboration, knowledge-sharing, and the exchange of best practices among SIDS facing similar challenges. Additionally, SHORE actively engages with research institutions, governmental organizations, private and other non-profit entities to foster partnerships that provide access to technical expertise, funding opportunities, and knowledge-sharing platforms. Data sharing, open science initiatives, capacity-building programs, and effective policy coordination and governance are integral to SHORE's efforts. By actively participating in collaboration and knowledge sharing, Seychelles and other SIDS can leverage the hydrospatial domain's benefits and advance sustainable ocean management practices on a regional and global scale.</p>
+  <h2>Conclusion</h2>
+  <p>The potential of the hydrospatial domain for Small Island Developing States (SIDS) like Seychelles is significant. By adopting the hydrospatial paradigm and leveraging advanced geospatial technologies, interdisciplinary collaboration, and capacity-building initiatives, SIDS can enhance their capabilities in sustainable ocean management. SHORE, as a newly established organization, plays a crucial role in advancing the hydrospatial approach in Seychelles. The hydrospatial domain, as exemplified by the initiatives of SHORE in Seychelles, offers numerous benefits for Seychelles and other SIDS. By addressing challenges in coastal zone management, supporting marine spatial planning and ecosystem-based management, and fostering collaboration and knowledge sharing, SHORE plays a pivotal role in enhancing Seychelles' capabilities in sustainable ocean management.</p>
+  <p>Through the comprehensive understanding provided by the hydrospatial approach, SHORE enables informed decision-making, effective resource management, and the conservation of critical habitats. Furthermore, SHORE's efforts facilitate regional cooperation and advancements in sustainable ocean management practices among SIDS and international stakeholders. The emergence of SHORE and the adoption of the hydrospatial approach represent transformative shifts that empower SIDS like Seychelles to overcome challenges and become leaders in the sustainable management of their marine resources.</p>
+  <p>Through these collective efforts, Seychelles can effectively protect and sustainably utilize its marine resources, contributing to the long-term resilience and well-being of its coastal communities and the blue economy. The hydrospatial domain represents a transformative shift in hydrography, empowering SIDS to overcome limitations and become leaders in the sustainable management of their precious marine resources.</p>
+
+
+  <nav class="journey-nav" aria-label="Back to articles">
+    <a href="articles.html">&larr; All articles</a>
+    <a href="cluster-1-foundations.html">Knowledge Cluster 1 &rarr;</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>
