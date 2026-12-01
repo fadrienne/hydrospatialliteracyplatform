@@ -1,0 +1,161 @@
+<!doctype html>
+<!--
+  PRACTITIONER DETAIL PAGE TEMPLATE (one per cluster, built after gate G3)
+  Plan: docs/kc-pc-restructure-plan.md, section 4c
+  Style: docs/content-style.md (section 2: practitioner voice)
+
+  File name: cluster-[N]-[slug]-practitioner.html
+  (for example cluster-1-foundations-practitioner.html)
+
+  How to use:
+  1. Use the same :root colour token and hero watermark as the cluster's main
+     page (this template shows KC1, --c1). Replace "--c1" for other clusters.
+  2. Replace every [SQUARE BRACKET] placeholder. Delete these comments.
+  3. Move the technical text (rules, workflows, specifications) from the
+     current cluster page here and expand it. "Do / do not" language belongs
+     here, not on the main page.
+  4. CSS is identical to the main page template. Do not add new rules here.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Cluster title]: Practitioner details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c1);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'01';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c1)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <!-- KC: "KC1 · Practitioner details"   PC: "PC · Practitioner details" -->
+  <div class="cluster-tag">KC[N] · Practitioner details</div>
+  <h1>[Cluster title]: practitioner details</h1>
+  <p class="hero-summary">[One sentence: the technical methods, standards and checks this page covers.]</p>
+  <p class="meta">Last reviewed [Month Year]</p>
+</div>
+
+<main class="content">
+
+  <!-- INTRO: who this page is for, and a link back to the main page -->
+  <div class="practice">
+    <div class="practice-label">Who this page is for</div>
+    <p>[GIS officers, surveyors, analysts... who need to carry out the work described in KC[N].]</p>
+    <p>New to this topic? Start with the <a href="[cluster main page file]">KC[N] overview</a>.</p>
+  </div>
+
+  <!-- TECHNICAL SECTIONS (as many as needed). Rules, parameters, worked numbers. -->
+  <h2>[Technical topic 1]</h2>
+  <p>[Detailed explanation, rules and parameters.]</p>
+
+  <h2>[Workflow name]</h2>
+  <ol>
+    <li>[Step]</li>
+    <li>[Step]</li>
+    <li>[Step]</li>
+  </ol>
+
+  <h2>[Technical topic 2]</h2>
+  <p>[...]</p>
+
+  <!-- WORKED EXAMPLE (optional; label hypothetical examples as such) -->
+  <div class="practice">
+    <div class="practice-label">Worked example</div>
+    <p>[Step-by-step example with real numbers or settings.]</p>
+  </div>
+
+  <!-- CHECKLIST: what a practitioner should record or confirm -->
+  <div class="practice">
+    <div class="practice-label">Checklist</div>
+    <ul>
+      <li>[Item to record or confirm]</li>
+      <li>[...]</li>
+      <li>[...]</li>
+    </ul>
+  </div>
+
+  <!-- APPLY IT: link to the workbook exercise -->
+  <div class="practice">
+    <div class="practice-label">Apply it</div>
+    <p>Record your work in <a href="exercises.html#exercise-0[N]">Workbook exercise 0[N]: [exercise name]</a>.</p>
+  </div>
+
+  <!-- STANDARDS AND REFERENCES -->
+  <div class="references">
+    <h2>Standards and references</h2>
+    <ul>
+      <li><a href="[url]" target="_blank" rel="noopener">[Standard or source]</a></li>
+      <li><a href="[url]" target="_blank" rel="noopener">[Standard or source]</a></li>
+    </ul>
+  </div>
+
+  <nav class="journey-nav" aria-label="Back to cluster">
+    <a href="[cluster main page file]">← Back to KC[N] [cluster name]</a>
+    <a href="practitioner-guides.html">Practitioner guides →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

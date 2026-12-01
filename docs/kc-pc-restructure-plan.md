@@ -61,7 +61,7 @@ How the flow shows up on every page:
 | # | Block | Built with | Content rules |
 |---|-------|-----------|---------------|
 | 1 | **Hero** | existing `.hero` | Tag: `Knowledge Cluster 1 · KC1`. Title unchanged. `hero-summary` = one sentence. "Last reviewed" date. |
-| 2 | **In plain English** | `.practice` box, label "In plain English" | 100-150 words. What this cluster is about and why it matters in Seychelles. No acronyms without explanation, no "do not" rules. Written for a minister, a fisher, a planner. |
+| 2 | **Summary** | `.practice` box, no label | 100-150 words. What this cluster is about and why it matters in Seychelles. No acronyms without explanation, no "do not" rules. Written for a minister, a fisher, a planner. |
 | 3 | **Where this fits** | one `p` | "Stop 1 of 5 in the practitioner journey. Next: KC2..." plus the journey question for this stop. |
 | 4 | **What you will be able to do** | `h2` + `ol` | 3-4 outcomes, each starting with a verb. |
 | 5 | **Core concepts** | 3-4 `h2` sections | Plain-language explanations of the key ideas, with Seychelles examples. Technical rules move to the detail page. Glossary links kept. |
@@ -204,7 +204,7 @@ For each cluster, **only when its main page has passed the checklist (gate G3):*
 
 A cluster main page is done when:
 - [ ] Hero uses the KC/PC label; one-sentence summary; review date.
-- [ ] "In plain English" box, 100-150 words, no unexplained jargon.
+- [ ] Plain-English summary box (no label), 100-150 words, no unexplained jargon.
 - [ ] "Where this fits" line with previous / next stop and the journey question.
 - [ ] 3-4 learning outcomes.
 - [ ] 3-4 core-concept sections in plain language, glossary links in place.

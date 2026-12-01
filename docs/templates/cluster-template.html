@@ -1,0 +1,249 @@
+<!doctype html>
+<!--
+  CLUSTER MAIN PAGE TEMPLATE (KC1-KC4 and PC)
+  Plan: docs/kc-pc-restructure-plan.md, section 4a / 4b
+  Style: docs/content-style.md
+
+  How to use:
+  1. Copy the matching existing page's <head> colour token line (:root) so the
+     cluster colour stays the same. This template shows KC1 (--c1:#0a2a52).
+     For KC2-KC4 and PC, replace every "--c1" below with that page's token
+     (--c2, --c3, --c4, --c5) and use the value from the existing page.
+  2. Replace the hero watermark number in .hero::after (content:'01').
+  3. Replace every [SQUARE BRACKET] placeholder. Delete these comments.
+  4. Block 12 (Practitioner details) stays commented out until gate G3.
+  5. For PC, follow the "PC ONLY" comments.
+
+  Look and feel: the CSS above "NEW COMPONENT RULES" is copied unchanged from
+  the existing cluster pages. The rules below that line only reuse existing
+  tokens, sizes and the .practice / .references patterns. Copy them
+  identically into every cluster and detail page.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[Cluster title]</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--sky:#87ceeb;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.65}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+/* NAV */
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s}
+.nav-home:hover{color:#fff;text-decoration:none}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+/* HERO */
+.hero{background:var(--c1);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'01';position:absolute;right:1.5rem;bottom:-0.5rem;font-family:'Syne',sans-serif;font-weight:800;font-size:8rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none}
+.cluster-tag{display:inline-block;background:rgba(255,255,255,0.12);color:rgba(255,255,255,0.7);font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:1rem}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,4vw,2.4rem);color:#fff;line-height:1.15;max-width:640px}
+.hero-summary{margin-top:0.9rem;color:rgba(255,255,255,0.7);font-size:1rem;max-width:580px;line-height:1.6}
+.meta{margin-top:1.4rem;color:rgba(255,255,255,0.4);font-size:0.78rem;letter-spacing:0.03em}
+/* CONTENT */
+.content{max-width:720px;margin:0 auto;padding:3rem 2rem 4rem}
+.content h2{font-family:'Syne',sans-serif;font-weight:700;font-size:1.25rem;color:var(--navy);margin:2.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--c1)}
+.content h2:first-child{margin-top:0}
+.content p{margin-bottom:1.1rem;color:var(--text)}
+.content ol{margin:0 0 1.1rem 1.4rem}
+.content ol li{margin-bottom:0.4rem;color:var(--text)}
+/* PRACTICE BOX */
+.practice{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:1.25rem 1.5rem;margin:2rem 0}
+.practice-label{font-size:0.72rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--ocean);margin-bottom:0.5rem}
+.practice p{margin:0;color:var(--text)}
+/* REFERENCES */
+.references{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
+.references h2{font-size:0.85rem;font-weight:500;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:0.75rem;padding:0;border:none}
+.references ul{list-style:none;padding:0}
+.references ul li{margin-bottom:0.4rem}
+.references ul li a{color:var(--ocean);font-size:0.9rem}
+/* FOOTER */
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:600px){.hero{padding:2rem 1.25rem 2rem}.content{padding:2rem 1.25rem 3rem}}
+/* NEW COMPONENT RULES (existing tokens and patterns only) */
+.practice p+p{margin-top:0.6rem}
+.practice ul{margin:0 0 0 1.2rem}
+.practice ul li{margin-bottom:0.4rem;color:var(--text)}
+.content figure{margin:2rem 0}
+.content figure svg{display:block;width:100%;height:auto}
+.content figcaption{margin-top:0.6rem;font-size:0.9rem;color:var(--muted)}
+.content details{background:#f0f5fa;border-left:4px solid var(--c1);border-radius:0 6px 6px 0;padding:0.9rem 1.5rem;margin-bottom:0.75rem}
+.content summary{cursor:pointer;font-weight:500;color:var(--navy)}
+.content details p{margin:0.6rem 0 0}
+.journey-nav{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:0.9rem}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<!-- BLOCK 1: HERO -->
+<div class="hero">
+  <!-- KC: "Knowledge Cluster 1 · KC1"   PC ONLY: "Practical Cluster · PC" -->
+  <div class="cluster-tag">Knowledge Cluster [N] · KC[N]</div>
+  <h1>[Cluster title, with glossary link on the key term if relevant]</h1>
+  <p class="hero-summary">[One sentence, max 30 words: what this cluster helps you do.]</p>
+  <p class="meta">Last reviewed [Month Year]</p>
+</div>
+
+<main class="content">
+
+  <!-- BLOCK 2: SUMMARY (plain English, 100-150 words, no unexplained jargon; box has no label) -->
+  <div class="practice">
+    <p>[What this cluster is about and why it matters in Seychelles. Written so a minister, a fisher and a planner all understand it.]</p>
+  </div>
+
+  <!-- BLOCK 3: WHERE THIS FITS
+       KC: stop number, previous / next stop, journey question.
+       PC ONLY: replace with the "Before you start" box shown below. -->
+  <p><strong>Where this fits:</strong> Stop [N] of 5 in the practitioner journey. [Previous: <a href="[file]">[KCx name]</a>. ]Next: <a href="[file]">[KCx name]</a>. The question at this stop: <em>[journey question]</em></p>
+
+  <!-- PC ONLY: use this instead of the paragraph above
+  <div class="practice">
+    <div class="practice-label">Before you start</div>
+    <ul>
+      <li>Have you defined the question and fixed your horizontal and vertical references? (<a href="cluster-1-foundations.html">KC1</a>)</li>
+      <li>Do you know what was actually measured, and how? (<a href="cluster-2-seabed.html">KC2</a>)</li>
+      <li>Have you judged whether the data are good enough for this purpose? (<a href="cluster-3-data-quality.html">KC3</a>)</li>
+      <li>Do you know who holds the data, whether you can use it and who keeps it current? (<a href="cluster-4-msdi.html">KC4</a>)</li>
+    </ul>
+  </div>
+  -->
+
+  <!-- BLOCK 4: LEARNING OUTCOMES (3-4, each starts with a verb) -->
+  <h2>What you will be able to do</h2>
+  <ol>
+    <li>[Verb + outcome]</li>
+    <li>[Verb + outcome]</li>
+    <li>[Verb + outcome]</li>
+  </ol>
+
+  <!-- BLOCK 5: CORE CONCEPTS (3-4 sections, 80-160 words each, plain language) -->
+  <h2>[Concept 1 heading]</h2>
+  <p>[Plain-language explanation with a Seychelles example. Link glossary terms on first use.]</p>
+
+  <h2>[Concept 2 heading]</h2>
+  <p>[...]</p>
+
+  <h2>[Concept 3 heading]</h2>
+  <p>[...]</p>
+
+  <!-- BLOCK 6: DIAGRAM (one per cluster; existing colour tokens only) -->
+  <figure>
+    <svg viewBox="0 0 720 360" role="img" aria-label="[Short description of the diagram]">
+      <!-- [Diagram content. Use fill/stroke values from the :root tokens only, text in 'DM Sans'.] -->
+      <rect x="0" y="0" width="720" height="360" fill="#f0f5fa"/>
+      <text x="360" y="185" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="16" fill="#4a5a6a">[Diagram placeholder]</text>
+    </svg>
+    <figcaption>[One sentence, max 30 words, explaining what the diagram shows.]</figcaption>
+  </figure>
+
+  <!-- PC ONLY: worked decision brief, labelled as hypothetical
+  <div class="practice">
+    <div class="practice-label">Hypothetical example</div>
+    <p>This is a made-up decision used for teaching. It is not a real proposal.</p>
+    <p><strong>Action:</strong> [...]</p>
+    <p><strong>Authority:</strong> [...]</p>
+    <p><strong>Evidence:</strong> [...]</p>
+    <p><strong>Uncertainty:</strong> [...]</p>
+    <p><strong>Review date:</strong> [...]</p>
+  </div>
+  -->
+
+  <!-- BLOCK 7: COMMON MISTAKES (3-5 items, max 25 words each) -->
+  <div class="practice">
+    <div class="practice-label">Common mistakes</div>
+    <ul>
+      <li>[What people actually do] ... [consequence in a few words].</li>
+      <li>[...]</li>
+      <li>[...]</li>
+    </ul>
+  </div>
+
+  <!-- BLOCK 8: CHECK YOUR UNDERSTANDING (3-5 questions, answers max 50 words) -->
+  <h2>Check your understanding</h2>
+  <details>
+    <summary>[Situation-based question]</summary>
+    <p>[Answer, explaining why.]</p>
+  </details>
+  <details>
+    <summary>[Spot-the-mistake question]</summary>
+    <p>[Answer.]</p>
+  </details>
+  <details>
+    <summary>[What-would-you-do question]</summary>
+    <p>[Answer.]</p>
+  </details>
+
+  <!-- BLOCK 9: PRACTICE (links to the workbook exercise for this cluster) -->
+  <div class="practice">
+    <div class="practice-label">Practice</div>
+    <p>[2-4 sentences describing the task.]</p>
+    <p>Use <a href="exercises.html#exercise-0[N]">Workbook exercise 0[N]: [exercise name]</a>.</p>
+  </div>
+
+  <!-- BLOCK 10: RELATED DATASETS (3-6, from the data directory) -->
+  <div class="references">
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="data-directory.html#[anchor]">[Dataset name]</a></li>
+      <li><a href="data-directory.html#[anchor]">[Dataset name]</a></li>
+      <li><a href="data-directory.html#[anchor]">[Dataset name]</a></li>
+    </ul>
+  </div>
+
+  <!-- BLOCK 11: KEY TERMS (glossary terms used on this page) -->
+  <div class="references">
+    <h2>Key terms</h2>
+    <ul>
+      <li><a href="glossary.html#term-[slug]">[Term]</a></li>
+      <li><a href="glossary.html#term-[slug]">[Term]</a></li>
+    </ul>
+  </div>
+
+  <!-- BLOCK 12: PRACTITIONER DETAILS (add only after gate G3)
+  <div class="practice">
+    <div class="practice-label">Practitioner details</div>
+    <p>[1-2 sentences on what the detail page covers.]</p>
+    <p><a href="cluster-[N]-[slug]-practitioner.html">Open the practitioner details for KC[N] →</a></p>
+  </div>
+  -->
+
+  <!-- BLOCK 13: REFERENCES (at least 4) -->
+  <div class="references">
+    <h2>References</h2>
+    <ul>
+      <li><a href="[url]" target="_blank" rel="noopener">[Source title]</a></li>
+      <li><a href="[url]" target="_blank" rel="noopener">[Source title]</a></li>
+      <li><a href="[url]" target="_blank" rel="noopener">[Source title]</a></li>
+      <li><a href="[url]" target="_blank" rel="noopener">[Source title]</a></li>
+    </ul>
+  </div>
+
+  <!-- BLOCK 14: PREVIOUS / NEXT
+       KC1: no previous (use an empty span).
+       PC ONLY: previous = KC4, and replace "next" with
+       <a href="practitioner-guides.html">Back to your practitioner guide</a> -->
+  <nav class="journey-nav" aria-label="Practitioner journey">
+    <a href="[previous file]">← [Previous cluster, e.g. KC1 Hydrospatial Foundations]</a>
+    <a href="[next file]">[Next cluster, e.g. KC3 Data Types and Quality] →</a>
+  </nav>
+
+</main>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>
