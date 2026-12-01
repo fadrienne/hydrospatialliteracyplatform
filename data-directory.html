@@ -61,7 +61,7 @@ a:hover{text-decoration:underline}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.controls{padding:0.75rem 1rem}.directory{padding:1.25rem 1rem 3rem;grid-template-columns:1fr}}
 </style>
-<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){if(!window.location.hash)window.scrollTo(0,0);});</script>
 </head>
 <body>
 <nav class="nav">
@@ -84,11 +84,11 @@ a:hover{text-decoration:underline}
   </div>
   <div class="filters" role="group" aria-label="Filter by cluster">
     <button class="filter-btn active" data-cluster="all">All</button>
-    <button class="filter-btn" data-cluster="1">Cluster 1</button>
-    <button class="filter-btn" data-cluster="2">Cluster 2</button>
-    <button class="filter-btn" data-cluster="3">Cluster 3</button>
-    <button class="filter-btn" data-cluster="4">Cluster 4</button>
-    <button class="filter-btn" data-cluster="5">Cluster 5</button>
+    <button class="filter-btn" data-cluster="1">KC1</button>
+    <button class="filter-btn" data-cluster="2">KC2</button>
+    <button class="filter-btn" data-cluster="3">KC3</button>
+    <button class="filter-btn" data-cluster="4">KC4</button>
+    <button class="filter-btn" data-cluster="5">PC</button>
   </div>
   <span class="count" id="count">35 datasets</span>
 </div>
@@ -98,12 +98,12 @@ a:hover{text-decoration:underline}
 <div class="directory" id="directory">
   <div class="empty" id="empty">No datasets match your search.</div>
 
-  <div class="card" data-cluster="2">
+  <div class="card" id="ds-gebco-2026" data-cluster="2">
     <div class="card-head"><div class="card-title">GEBCO_2026 global bathymetric grid</div><div class="card-provider">GEBCO / IHO / IOC-UNESCO / Seabed 2030</div></div>
     <div class="card-body">
       <div class="card-use">Global 15-arc-second coverage includes Seychelles. HTTP 200 product metadata verified. Provider documents global files, OPeNDAP and regional extraction; no data file tested.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Free use, attribution</span>
         <span class="badge badge-format">NetCDF / GeoTIFF</span>
       </div>
@@ -111,12 +111,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="2">
+  <div class="card" id="ds-etopo-2022" data-cluster="2">
     <div class="card-head"><div class="card-title">ETOPO 2022 global relief model</div><div class="card-provider">NOAA NCEI</div></div>
     <div class="card-body">
       <div class="card-use">Global topography and bathymetry covers WIO. Product page verified; direct download not verified.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Public NOAA</span>
         <span class="badge badge-format">GeoTIFF / NetCDF</span>
       </div>
@@ -129,7 +129,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global temperature, salinity, currents and sea level include WIO. Free sign-in required for downloads and subsetting.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Login required</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -142,7 +142,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global nutrients, oxygen and chlorophyll include WIO. Free sign-in documented for download. Distinct biogeochemical model product.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Login required</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -155,7 +155,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global significant wave height, period and direction cover WIO. Free sign-in documented for downloads.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Login required</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -168,7 +168,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global satellite altimetry, sea-level anomaly and geostrophic currents include WIO. Free sign-in documented for downloads.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Login required</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -181,7 +181,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Anonymous partial NetCDF download confirmed. Use index and QC flags to select regional profiles. CC BY 4.0.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">CC BY 4.0</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -194,7 +194,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Anonymous partial NetCDF download verified for annual 1-degree temperature file. Global climatology, not individual measurements.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Public NOAA</span>
         <span class="badge badge-format">NetCDF / ASCII</span>
       </div>
@@ -207,7 +207,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global historical in-situ profiles relevant to WIO. WODselect extraction not exercised. Distinct observational archive underlying WOA climatology.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Public NOAA</span>
         <span class="badge badge-format">WOD ASCII / NetCDF</span>
       </div>
@@ -220,7 +220,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global 0.25-degree near-surface current analysis covers WIO. Earthdata account is the standard archive route. Distinct diagnostic product.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Earthdata login</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -233,7 +233,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global salinity observations support WIO water-mass studies, with coastal contamination and resolution caveats. Earthdata account is the standard archive route.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">Earthdata login</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -246,7 +246,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global hourly winds, pressure and waves include WIO. CDS retrieval requires free account, API credentials and licence acceptance.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-login">CDS account</span>
         <span class="badge badge-format">GRIB / NetCDF</span>
       </div>
@@ -259,7 +259,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global and Indian Ocean synthesis; gridded files available. Use regional/subset services; global synthesis ZIP is approximately 1.4 GB. Cite release DOI.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Data use statement</span>
         <span class="badge badge-format">CSV / NetCDF</span>
       </div>
@@ -272,7 +272,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Anonymous partial Indian Ocean CSV download verified. Header includes position, pressure, temperature, salinity, oxygen, nitrate and QC fields.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">Data use statement</span>
         <span class="badge badge-format">CSV / MATLAB</span>
       </div>
@@ -285,7 +285,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">ERDDAP metadata/schema endpoint verified without login; global coverage includes WIO. No data query tested. CC BY 4.0.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 2</span>
+        <span class="badge badge-cluster">KC2</span>
         <span class="badge badge-free">CC BY 4.0</span>
         <span class="badge badge-format">NetCDF / JSON</span>
       </div>
@@ -298,7 +298,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global ocean colour covers WIO. CMR collection and one granule's metadata verified. Free Earthdata account required for download.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-login">Earthdata login</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -311,7 +311,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">10 m classes support coastal context. Anonymous Seychelles-area tile probe verified from public AWS. Do not infer change directly between 2020/2021 versions.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-free">CC BY 4.0</span>
         <span class="badge badge-format">Cloud-Optimized GeoTIFF</span>
       </div>
@@ -324,7 +324,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global inland/coastal water context 1984-2024 includes Seychelles. Not a bathymetry or open-ocean mask product. Tile download not tested.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-free">Copernicus free use</span>
         <span class="badge badge-format">GeoTIFF</span>
       </div>
@@ -337,7 +337,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Relevant to Seychelles shallow-water mapping. Scene availability not verified; standard CDSE downloads require free sign-in.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-login">CDSE login</span>
         <span class="badge badge-format">SAFE / JPEG2000</span>
       </div>
@@ -350,7 +350,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global land/coastal imagery applies to Seychelles. Collection overview verified; EarthExplorer typically requires free login. No scene tested.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-login">EarthExplorer login</span>
         <span class="badge badge-format">GeoTIFF</span>
       </div>
@@ -363,7 +363,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global 0.25-degree data cover WIO. Anonymous partial NetCDF download verified. Coarse for island-scale coastal analysis.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-free">Public NOAA</span>
         <span class="badge badge-format">NetCDF-4</span>
       </div>
@@ -376,7 +376,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global high-resolution analysed SST includes WIO. Product metadata verified; Earthdata registration is the standard access route.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-login">Earthdata login</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -389,7 +389,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global precipitation estimates include Seychelles and WIO for runoff/storm context. Product metadata verified; authentication depends on distribution route.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-login">NASA login</span>
         <span class="badge badge-format">HDF5 / NetCDF</span>
       </div>
@@ -402,7 +402,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">AIS/VMS-derived activity covers WIO but misses much small-vessel activity. Downloads require free registration. Non-commercial use only.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 3</span>
+        <span class="badge badge-cluster">KC3</span>
         <span class="badge badge-restricted">CC BY-NC 4.0</span>
         <span class="badge badge-login">Registration</span>
       </div>
@@ -410,12 +410,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-gshhg" data-cluster="1">
     <div class="card-head"><div class="card-title">GSHHG global shoreline database v2.3.7</div><div class="card-provider">GSHHG authors / Generic Mapping Tools</div></div>
     <div class="card-body">
       <div class="card-use">Global shoreline includes WIO islands. Anonymous partial download verified. LGPL-3.0; retain notices and attribution.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 1</span>
+        <span class="badge badge-cluster">KC1</span>
         <span class="badge badge-free">LGPL-3.0</span>
         <span class="badge badge-format">Shapefile</span>
       </div>
@@ -423,12 +423,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-natural-earth-coastline" data-cluster="1">
     <div class="card-head"><div class="card-title">Natural Earth 1:10m coastline</div><div class="card-provider">Natural Earth</div></div>
     <div class="card-body">
       <div class="card-use">Global small-scale coastline covers WIO but may omit small Seychelles features. Anonymous partial download verified. Unsuitable for navigation or engineering.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 1</span>
+        <span class="badge badge-cluster">KC1</span>
         <span class="badge badge-free">Public domain</span>
         <span class="badge badge-format">Shapefile</span>
       </div>
@@ -436,12 +436,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-osm-seychelles" data-cluster="1">
     <div class="card-head"><div class="card-title">OpenStreetMap geographic features, Seychelles extract</div><div class="card-provider">OpenStreetMap contributors / Geofabrik</div></div>
     <div class="card-body">
       <div class="card-use">Covers mapped Seychelles coast and infrastructure with variable volunteer completeness. HTTP 206 range sample verified. ODbL 1.0.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 1</span>
+        <span class="badge badge-cluster">KC1</span>
         <span class="badge badge-free">ODbL 1.0</span>
         <span class="badge badge-format">OSM PBF</span>
       </div>
@@ -449,12 +449,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-psmsl-point-la-rue" data-cluster="1">
     <div class="card-head"><div class="card-title">PSMSL monthly mean sea level, Point La Rue</div><div class="card-provider">Permanent Service for Mean Sea Level / NOC</div></div>
     <div class="card-body">
       <div class="card-use">Point La Rue, Seychelles (-4.667, 55.533), station 1846. Anonymous 512-byte data sample verified. Reference datum and QC flags matter.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 1</span>
+        <span class="badge badge-cluster">KC1</span>
         <span class="badge badge-free">Free access, cite PSMSL</span>
         <span class="badge badge-format">Semicolon-delimited text</span>
       </div>
@@ -462,12 +462,12 @@ a:hover{text-decoration:underline}
     </div>
   </div>
 
-  <div class="card" data-cluster="1">
+  <div class="card" id="ds-copernicus-dem" data-cluster="1">
     <div class="card-head"><div class="card-title">Copernicus DEM GLO-30 digital surface model</div><div class="card-provider">ESA / DLR / Airbus; AWS distribution by Sinergise</div></div>
     <div class="card-body">
       <div class="card-use">Public AWS route needs no account. Seychelles-area objects exist in bucket. DSM supports terrestrial coastal context, not seabed depth.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 1</span>
+        <span class="badge badge-cluster">KC1</span>
         <span class="badge badge-free">Copernicus DEM licence</span>
         <span class="badge badge-format">Cloud-Optimized GeoTIFF</span>
       </div>
@@ -480,7 +480,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Indian Ocean sea-area boundaries support WIO regional indexing. Registration required. Non-commercial and share-alike conditions apply. Cite DOI 10.14284/323.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 4</span>
+        <span class="badge badge-cluster">KC4</span>
         <span class="badge badge-restricted">CC BY-NC-SA 4.0</span>
         <span class="badge badge-login">Registration</span>
       </div>
@@ -493,7 +493,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">30 m global extent 1985-2025; DN 1=mangrove, 0=non-mangrove. Seychelles applications include coastal blue carbon. Tile download not tested.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-free">JAXA research terms</span>
         <span class="badge badge-format">GeoTIFF</span>
       </div>
@@ -506,7 +506,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global tropical reefs include WIO. API sample verified. Contact WCMC before redistribution and for commercial use.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-restricted">WCMC licence, restricted</span>
       </div>
       <a class="card-link" href="https://resources.unep-wcmc.org/products/0613604367334836863f5c0c10e452bf" target="_blank" rel="noopener">resources.unep-wcmc.org &#8599;</a>
@@ -518,7 +518,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global occurrence compilation relevant to WIO; local completeness unassessed. Contact WCMC before redistribution and for commercial use.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-restricted">WCMC licence, restricted</span>
       </div>
       <a class="card-link" href="https://resources.unep-wcmc.org/products/aaa46cd3d3d640b2916b8f0a0ffe07cb" target="_blank" rel="noopener">resources.unep-wcmc.org &#8599;</a>
@@ -530,7 +530,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Tropical WIO coverage is depth/visibility limited. Capabilities metadata verified; FAQ states downloads require free login. Review redistribution terms.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-free">CC BY 4.0 (see terms)</span>
         <span class="badge badge-login">Login for downloads</span>
       </div>
@@ -543,7 +543,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global product includes Seychellois EEZ. Registration/disclaimer form observed on access. Boundaries are not a legal determination. CC BY 4.0, cite DOI 10.14284/632.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-free">CC BY 4.0</span>
         <span class="badge badge-login">Registration</span>
       </div>
@@ -556,7 +556,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global accumulated thermal-stress indicator applies to Seychelles bleaching risk. Product page verified; no NetCDF download verified. Distinct derived stress product.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-free">Public NOAA</span>
         <span class="badge badge-format">NetCDF</span>
       </div>
@@ -569,7 +569,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Anonymous partial download verified. CSV header inspected. Filter to South Indian Ocean; not an independent regional product.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-free">Public NOAA, cite IBTrACS</span>
         <span class="badge badge-format">CSV / NetCDF / Shapefile</span>
       </div>
@@ -582,7 +582,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Bounded API sample verified; returned over 240,000 records including Aldabra observations. Mixed licence across contributing datasets; filter before redistribution.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-login">Free API, mixed licences</span>
         <span class="badge badge-format">JSON / TSV</span>
       </div>
@@ -595,7 +595,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Seychelles query returned over 530,000 records. Search API needs no login; bulk downloads require free GBIF account. Includes terrestrial records.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-login">Free API, mixed licences</span>
         <span class="badge badge-format">Darwin Core / CSV</span>
       </div>
@@ -608,7 +608,7 @@ a:hover{text-decoration:underline}
     <div class="card-body">
       <div class="card-use">Global protected-area context relevant to Seychelles marine planning. Account/terms-mediated bulk access not exercised. Does not confirm completeness of Seychelles designations.</div>
       <div class="card-meta">
-        <span class="badge badge-cluster">Cluster 5</span>
+        <span class="badge badge-cluster">PC</span>
         <span class="badge badge-restricted">Protected Planet terms</span>
         <span class="badge badge-login">Account required</span>
       </div>
