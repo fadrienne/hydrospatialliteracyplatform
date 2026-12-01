@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Factsheets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--c2:#1a3a6e;--c3:#1a5a90;--c4:#1e6aaa;--c5:#1565a8;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6;--bg:#f7f9fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.6}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s;text-decoration:none}
+.nav-home:hover{color:#fff}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-sep{color:rgba(255,255,255,0.2);font-size:0.8rem}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+.nav-parent{color:rgba(255,255,255,0.5);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:400;text-decoration:none}
+.nav-parent:hover{color:rgba(255,255,255,0.8)}
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'❏';position:absolute;right:1.5rem;bottom:-0.5rem;font-size:7rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none;font-family:'Syne',sans-serif}
+.wip-badge{display:inline-flex;align-items:center;gap:0.4rem;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.75);font-size:0.68rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:0.25rem 0.65rem;border-radius:3px;margin-bottom:0.9rem}
+.wip-badge::before{content:'';display:inline-block;width:6px;height:6px;background:#e8921e;border-radius:50%}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.5rem,3.5vw,2.2rem);color:#fff;line-height:1.2}
+.hero p{margin-top:0.6rem;color:rgba(255,255,255,0.6);font-size:0.95rem;max-width:600px;line-height:1.6}
+.wip-notice{background:#fffbf0;border-left:3px solid var(--amber);padding:1rem 1.5rem;margin:0;font-size:0.88rem;color:#5a4a1a;line-height:1.55}
+.wip-notice strong{color:#3a2a0a}
+.main{max-width:900px;margin:0 auto;padding:2.5rem 2rem 5rem}
+.persona-guides{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.pg-card{border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.pg-head{padding:1.25rem 1.5rem 1rem;background:var(--bg);border-bottom:1px solid var(--rule)}
+.pg-title{font-family:'Syne',sans-serif;font-weight:800;font-size:1.05rem;color:var(--navy);line-height:1.3}
+.pg-body{padding:1.25rem 1.5rem;display:flex;flex-direction:column;gap:1rem}
+.pg-section{display:flex;flex-direction:column;gap:0.4rem}
+.pg-label{font-size:0.65rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted)}
+.pg-text{font-size:0.88rem;color:var(--text);line-height:1.6}
+.pg-meta{display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center}
+.pg-tags{display:flex;flex-wrap:wrap;gap:0.4rem}
+.pg-cluster{display:inline-flex;align-items:center;font-size:0.68rem;font-weight:500;padding:0.18rem 0.5rem;border-radius:3px;text-transform:uppercase;letter-spacing:0.04em;color:#fff}
+.pg-cluster:hover,.pg-cluster:focus-visible{text-decoration:none;filter:brightness(1.15)}
+.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}.c5{background:var(--c5)}
+.pg-ex{font-size:0.75rem;color:var(--muted);background:var(--bg);border:1px solid var(--rule);border-radius:3px;padding:0.18rem 0.5rem}
+.pg-ex:hover,.pg-ex:focus-visible{color:var(--ocean);border-color:var(--ocean);text-decoration:none}
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+@media(max-width:680px){.main{padding:1.5rem 1rem 3rem}.persona-guides{grid-template-columns:1fr}.pg-head,.pg-body{padding:1rem 1.25rem}}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-sep">/</span>
+  <a class="nav-parent" href="workbook.html">Workbooks and Guides</a>
+  <span class="nav-title">Factsheets</span>
+</nav>
+
+<div class="hero">
+  <div class="wip-badge">Work in progress</div>
+  <h1>Factsheets</h1>
+  <p>Concise two-page reference sheets on key <a href="glossary.html#term-hydrospatial">hydrospatial</a> concepts, data sources and standards relevant to Seychelles governance contexts.</p>
+</div>
+
+<div class="wip-notice">
+  <strong>These factsheets are in development.</strong> The topics below are planned; each sheet will be published here once it has been reviewed.
+</div>
+
+<div class="main">
+
+  <div class="persona-guides">
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">Depth and reference surfaces</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">Chart datum, mean sea level, the geoid and the ellipsoid; why the same seabed can have different depths; how to state which surface a value uses.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Anyone reading charts, tide tables or bathymetry grids.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c1" href="cluster-1-foundations.html">KC1 Foundations</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">Coordinate reference systems in Seychelles</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">WGS 84 and UTM zones 38 to 40 South; when to use geographic or projected coordinates; checking a layer before an overlay.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">GIS officers and analysts combining layers.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c1" href="cluster-1-foundations.html">KC1 Foundations</a>
+            <a class="pg-cluster c3" href="cluster-3-data-quality.html">KC3 Data Quality</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">Reading the GEBCO grid</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">What the 15 arc-second grid shows, how to use the Type Identifier grid, and how to tell measured depths from predicted ones.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Planners and analysts using global bathymetry.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c2" href="cluster-2-seabed.html">KC2 Seabed</a>
+            <a class="pg-cluster c3" href="cluster-3-data-quality.html">KC3 Data Quality</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">IHO S-44 survey orders</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">The four survey orders, how total vertical uncertainty is calculated, and what each order is suitable for.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Surveyors and those commissioning or approving surveys.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c2" href="cluster-2-seabed.html">KC2 Seabed</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">Fitness for purpose</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">Resolution, accuracy, coverage and currency; a short set of questions to decide whether a dataset can support a given use.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Anyone choosing data for a report or decision.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c3" href="cluster-3-data-quality.html">KC3 Data Quality</a>
+            <a class="pg-cluster c5" href="cluster-5-decisions.html">PC Decisions</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pg-card">
+      <div class="pg-head">
+        <div class="pg-title">Metadata and licences</div>
+      </div>
+      <div class="pg-body">
+        <div class="pg-section">
+          <span class="pg-label">Covers</span>
+          <p class="pg-text">The minimum information a dataset record needs, common open licences, and what to check before sharing or combining data.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Useful for</span>
+          <p class="pg-text">Data managers, GIS officers and project leads.</p>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Draws on</span>
+          <div class="pg-meta">
+            <a class="pg-cluster c4" href="cluster-4-msdi.html">KC4 MSDI</a>
+          </div>
+        </div>
+        <div class="pg-section">
+          <span class="pg-label">Status</span>
+          <div class="pg-tags">
+            <span class="pg-ex">In development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 SHORE Institute &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+</footer>
+</body>
+</html>

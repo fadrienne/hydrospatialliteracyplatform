@@ -51,6 +51,9 @@ a:hover{text-decoration:underline}
 .steps{list-style:none;counter-reset:steps;display:flex;flex-direction:column;gap:0.5rem}
 .steps li{counter-increment:steps;display:flex;align-items:flex-start;gap:0.75rem;font-size:0.88rem;color:var(--text);line-height:1.4}
 .steps li::before{content:counter(steps);display:inline-flex;align-items:center;justify-content:center;width:1.4rem;height:1.4rem;min-width:1.4rem;background:var(--navy);color:#fff;font-size:0.68rem;font-weight:500;border-radius:50%;flex-shrink:0;margin-top:0.1rem}
+.ex-download{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.82rem;font-weight:500;color:var(--ocean);border:1px solid var(--ocean);border-radius:3px;padding:0.35rem 0.8rem}
+.ex-download::before{content:'\2193'}
+.ex-download:hover,.ex-download:focus-visible{background:var(--ocean);color:#fff;text-decoration:none}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
 @media(max-width:600px){.main{padding:1.5rem 1rem 3rem}.ex-head{padding:1rem 1.25rem;gap:0.75rem}.ex-num{font-size:1.1rem}.ex-body{padding:1rem 1.25rem}}
 </style>
@@ -71,11 +74,11 @@ a:hover{text-decoration:underline}
 <div class="hero">
   <div class="wip-badge">Work in progress</div>
   <h1>Workbooks</h1>
-  <p>Eight field and institutional exercises for Seychelles and Western Indian Ocean marine data practitioners. Work through them sequentially or use them as standalone reference tools for the task at hand.</p>
+  <p>Six simple exercises to help you find ocean data, check whether it is good enough, and use it in your work. No mapping or GIS experience is needed. Work through them in order, or pick the one that fits the task in front of you.</p>
 </div>
 
 <div class="wip-notice">
-  <strong>This workbook is in development.</strong> Exercises are drafts and have not been reviewed for final publication. Content, field labels, and instructions will change before the platform's public launch.
+  <strong>This workbook is in development.</strong> Exercises are drafts and have not been reviewed for final publication. Each exercise has a downloadable workbook; these are placeholders until each workbook is designed. Content and instructions will change before the platform's public launch.
 </div>
 
 <div class="main">
@@ -90,12 +93,24 @@ a:hover{text-decoration:underline}
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">Name the Seychelles decision, responsible institution, statutory or policy instrument, affected communities, spatial extent, and decision date. Record which evidence could change the choice. Separate a technical recommendation from the legal authority to decide.</p>
+        <p class="ex-desc">Before you look for any data, write down the question you need to answer. This short brief helps you say what decision the data will support, who makes it, where it applies and by when. It saves you from collecting data you do not need, and gives a data provider a clear idea of what you are asking for.</p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">What you will write down</p>
           <div class="field-pills">
-            <span class="pill">Decision</span><span class="pill">Institution</span><span class="pill">Instrument</span><span class="pill">Communities</span><span class="pill">Spatial extent</span><span class="pill">Decision date</span><span class="pill">Evidence that could change the choice</span><span class="pill">Technical recommendation vs. legal authority</span>
+            <span class="pill">The question or decision</span><span class="pill">Who decides</span><span class="pill">Where it applies</span><span class="pill">By when</span><span class="pill">Who is affected</span><span class="pill">What information could change the answer</span>
           </div>
+        </div>
+        <div class="output-box">
+          <p><strong>Output:</strong> a one-page brief you can share with colleagues or with the organisation that holds the data.</p>
+        </div>
+        <div>
+          <p class="fields-label">Related clusters</p>
+          <div class="field-pills">
+            <a class="pill" href="cluster-1-foundations.html">KC1 Foundations</a><a class="pill" href="cluster-1-foundations-practitioner.html">KC1 practitioner details</a><a class="pill" href="cluster-5-decisions.html">PC Decisions</a><a class="pill" href="cluster-5-decisions-practitioner.html">PC practitioner details</a>
+          </div>
+        </div>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-01-decision-brief.pdf" download>Download workbook 01 (PDF)</a>
         </div>
       </div>
     </div>
@@ -108,12 +123,21 @@ a:hover{text-decoration:underline}
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">For each layer record product/version, provider, custodian, source URL, access date, licence, citation, permitted redistribution, sensitivity, and update frequency. Classify access as public, registered, controlled or unavailable. <strong>A reachable landing page does not establish usable data access.</strong></p>
+        <p class="ex-desc">Use this list every time you find a dataset, whether it comes from a national agency, a global website such as GEBCO or Copernicus Marine, or a colleague. It records where the data came from, who looks after it and whether you are allowed to use and share it. A good place to start looking is the <a href="data-directory.html">Data Directory</a>. <strong>Being able to see data online does not always mean you may use it.</strong></p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">What you will write down</p>
           <div class="field-pills">
-            <span class="pill">Product/version</span><span class="pill">Provider</span><span class="pill">Custodian</span><span class="pill">Source URL</span><span class="pill">Access date</span><span class="pill">Licence</span><span class="pill">Citation</span><span class="pill">Redistribution</span><span class="pill">Sensitivity</span><span class="pill">Update frequency</span><span class="pill">Access classification</span>
+            <span class="pill">Name of the dataset</span><span class="pill">Where I found it (link)</span><span class="pill">Who provides it</span><span class="pill">Date I downloaded it</span><span class="pill">Licence or permission</span><span class="pill">How to credit it</span><span class="pill">Can I share it?</span><span class="pill">How often it is updated</span>
           </div>
+        </div>
+        <div>
+          <p class="fields-label">Related clusters</p>
+          <div class="field-pills">
+            <a class="pill" href="cluster-4-msdi.html">KC4 MSDI</a><a class="pill" href="cluster-4-msdi-practitioner.html">KC4 practitioner details</a>
+          </div>
+        </div>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-02-source-and-rights-register.pdf" download>Download workbook 02 (PDF)</a>
         </div>
       </div>
     </div>
@@ -122,16 +146,25 @@ a:hover{text-decoration:underline}
       <div class="ex-head">
         <span class="ex-num">03</span>
         <div class="ex-title-block">
-          <span class="ex-title">Coordinate and datum worksheet</span>
+          <span class="ex-title">Quality and coverage worksheet</span>
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">Record source horizontal CRS, axis order, coordinate units, vertical datum, tidal epoch, geoid model, target CRS, transformation method, and software version. State unknowns explicitly. <strong>Do not assign a CRS merely to force an overlay to align.</strong></p>
+        <p class="ex-desc">Before you use a dataset, check that it covers your area, is recent enough and is detailed enough for your question. Also note two basic references: the coordinate system the map uses (for example WGS 84), and, for depths or heights, the level they are measured from (for example chart datum or mean sea level). Layers on different references will not line up correctly. <strong>If you cannot find this information, write &ldquo;unknown&rdquo; and ask the provider; do not guess.</strong></p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">What you will check</p>
           <div class="field-pills">
-            <span class="pill">Source horizontal CRS</span><span class="pill">Axis order</span><span class="pill">Coordinate units</span><span class="pill">Vertical datum</span><span class="pill">Tidal epoch</span><span class="pill">Geoid model</span><span class="pill">Target CRS</span><span class="pill">Transformation method</span><span class="pill">Software version</span><span class="pill">Unknowns</span>
+            <span class="pill">Does it cover my area?</span><span class="pill">When was it collected?</span><span class="pill">How detailed is it?</span><span class="pill">Are there gaps, for example around the outer islands?</span><span class="pill">Coordinate system</span><span class="pill">Depths or heights measured from</span><span class="pill">Warnings from the provider</span><span class="pill">What is still unknown</span>
           </div>
+        </div>
+        <div>
+          <p class="fields-label">Related clusters</p>
+          <div class="field-pills">
+            <a class="pill" href="cluster-1-foundations.html">KC1 Foundations</a><a class="pill" href="cluster-1-foundations-practitioner.html">KC1 practitioner details</a><a class="pill" href="cluster-2-seabed.html">KC2 Seabed</a><a class="pill" href="cluster-2-seabed-practitioner.html">KC2 practitioner details</a><a class="pill" href="cluster-3-data-quality.html">KC3 Data Quality</a><a class="pill" href="cluster-3-data-quality-practitioner.html">KC3 practitioner details</a>
+          </div>
+        </div>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-03-quality-and-coverage-worksheet.pdf" download>Download workbook 03 (PDF)</a>
         </div>
       </div>
     </div>
@@ -140,16 +173,25 @@ a:hover{text-decoration:underline}
       <div class="ex-head">
         <span class="ex-num">04</span>
         <div class="ex-title-block">
-          <span class="ex-title">Quality and coverage worksheet</span>
+          <span class="ex-title">Fitness-for-purpose rubric</span>
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">Record acquisition dates, cell size or sampling interval, positional and depth uncertainty, quality flags, missing values, and validation evidence. Identify gaps around outer islands. Compare the product resolution with the decision scale. <strong>Retain the original data and processing lineage.</strong></p>
+        <p class="ex-desc">A simple scorecard to decide whether a dataset is good enough for your question. Score each item from 0 to 3: 0 = no information, 1 = a known problem, 2 = good enough for my use, 3 = checked by someone else for this use. Look at each score on its own. <strong>A single 0 on something important can be enough to stop, even if the other scores are high.</strong> Navigation and engineering work also needs the relevant professional standards.</p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">Items to score</p>
           <div class="field-pills">
-            <span class="pill">Acquisition dates</span><span class="pill">Cell size or sampling interval</span><span class="pill">Positional uncertainty</span><span class="pill">Depth uncertainty</span><span class="pill">Quality flags</span><span class="pill">Missing values</span><span class="pill">Validation evidence</span><span class="pill">Outer-island gaps</span><span class="pill">Resolution vs. decision scale</span><span class="pill">Processing lineage</span>
+            <span class="pill">Where it came from</span><span class="pill">Covers my area</span><span class="pill">Recent enough</span><span class="pill">Lines up with my other data</span><span class="pill">Accuracy is stated</span><span class="pill">I am allowed to use it</span><span class="pill">Someone else could repeat my steps</span>
           </div>
+        </div>
+        <div>
+          <p class="fields-label">Related clusters</p>
+          <div class="field-pills">
+            <a class="pill" href="cluster-3-data-quality.html">KC3 Data Quality</a><a class="pill" href="cluster-3-data-quality-practitioner.html">KC3 practitioner details</a>
+          </div>
+        </div>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-04-fitness-for-purpose-rubric.pdf" download>Download workbook 04 (PDF)</a>
         </div>
       </div>
     </div>
@@ -158,16 +200,25 @@ a:hover{text-decoration:underline}
       <div class="ex-head">
         <span class="ex-num">05</span>
         <div class="ex-title-block">
-          <span class="ex-title">Fitness-for-purpose rubric</span>
+          <span class="ex-title">National Agreement</span>
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">Use this operational checklist, not a validated HCAF score. Rate each item on a 0 to 3 scale: 0 = undocumented, 1 = documented limitation, 2 = adequate for the stated use, 3 = independently checked for that use. Assess each dimension separately. <strong>Do not average away a critical failure.</strong> Navigation and engineering require applicable professional standards.</p>
+        <p class="ex-desc">When your organisation shares data with another, or a project collects data in Seychelles waters, agree in writing who looks after it. This template helps you name the people responsible, where the data is kept, who may see it and what happens when the project ends, so the data stays available in Seychelles. <strong>Whoever stores the files is not automatically the one who decides who may use them.</strong></p>
         <div>
-          <p class="fields-label">Items to rate</p>
+          <p class="fields-label">What you will agree</p>
           <div class="field-pills">
-            <span class="pill">Provenance</span><span class="pill">Spatial coverage</span><span class="pill">Temporal coverage</span><span class="pill">Reference compatibility</span><span class="pill">Uncertainty documentation</span><span class="pill">Legal reuse</span><span class="pill">Reproducibility</span>
+            <span class="pill">Who looks after the data</span><span class="pill">Who approves access</span><span class="pill">Who keeps it running</span><span class="pill">Where it is stored</span><span class="pill">Who may see it</span><span class="pill">How often it is updated</span><span class="pill">Who pays for upkeep</span><span class="pill">What happens when the project ends</span>
           </div>
+        </div>
+        <div>
+          <p class="fields-label">Related clusters</p>
+          <div class="field-pills">
+            <a class="pill" href="cluster-4-msdi.html">KC4 MSDI</a><a class="pill" href="cluster-4-msdi-practitioner.html">KC4 practitioner details</a>
+          </div>
+        </div>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-05-national-agreement.pdf" download>Download workbook 05 (PDF)</a>
         </div>
       </div>
     </div>
@@ -176,49 +227,25 @@ a:hover{text-decoration:underline}
       <div class="ex-head">
         <span class="ex-num">06</span>
         <div class="ex-title-block">
-          <span class="ex-title">National stewardship agreement</span>
+          <span class="ex-title">Evidence chain</span>
         </div>
       </div>
       <div class="ex-body">
-        <p class="ex-desc">Name a national custodian, access approver, technical maintainer, and backup owner. Define hosting location, controlled access, retention, incident contact, licence review, update schedule, recurring cost, and exit arrangements. <strong>Record the authority to grant access separately from the ability to host files.</strong></p>
+        <p class="ex-desc">Link what you are proposing to the data behind it. For each proposal, such as a mooring site, a fishing closure, a coastal works permit or a protected area, note the rule or plan it falls under, the data you used, how sure you are and who you consulted. This lets others follow and check your reasoning. <strong>Always check boundaries against the official legal text: a boundary in a global database is not the legal boundary.</strong></p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">What you will link</p>
           <div class="field-pills">
-            <span class="pill">Custodian</span><span class="pill">Access approver</span><span class="pill">Technical maintainer</span><span class="pill">Backup owner</span><span class="pill">Hosting location</span><span class="pill">Access controls</span><span class="pill">Retention policy</span><span class="pill">Incident contact</span><span class="pill">Licence review date</span><span class="pill">Update schedule</span><span class="pill">Recurring cost</span><span class="pill">Exit arrangements</span><span class="pill">Access authority</span>
+            <span class="pill">What I propose</span><span class="pill">Rule or plan it falls under</span><span class="pill">Data or map used</span><span class="pill">How sure I am</span><span class="pill">Who I consulted</span><span class="pill">How we will know it is working</span><span class="pill">Who checks it, and how often</span>
           </div>
         </div>
-      </div>
-    </div>
-
-    <div class="ex-card" id="exercise-07">
-      <div class="ex-head">
-        <span class="ex-num">07</span>
-        <div class="ex-title-block">
-          <span class="ex-title">MSP and MPA evidence chain</span>
-        </div>
-      </div>
-      <div class="ex-body">
-        <p class="ex-desc">Link each proposed action to a current official instrument, spatial layer, uncertainty statement, and stakeholder record. Use authoritative Seychelles gazettes and management plans for legal interpretation. Establish a baseline date, numerator, denominator, update frequency, and accountable indicator owner. <strong>A global protected-area record is not a legal boundary determination.</strong></p>
         <div>
-          <p class="fields-label">Fields</p>
+          <p class="fields-label">Related clusters</p>
           <div class="field-pills">
-            <span class="pill">Proposed action</span><span class="pill">Official instrument</span><span class="pill">Spatial layer</span><span class="pill">Uncertainty statement</span><span class="pill">Stakeholder record</span><span class="pill">Baseline date</span><span class="pill">Indicator numerator</span><span class="pill">Indicator denominator</span><span class="pill">Update frequency</span><span class="pill">Indicator owner</span>
+            <a class="pill" href="cluster-5-decisions.html">PC Decisions</a><a class="pill" href="cluster-5-decisions-practitioner.html">PC practitioner details</a>
           </div>
         </div>
-      </div>
-    </div>
-
-    <div class="ex-card" id="exercise-08">
-      <div class="ex-head">
-        <span class="ex-num">08</span>
-        <div class="ex-title-block">
-          <span class="ex-title">Seychelles Bank exercise</span>
-        </div>
-      </div>
-      <div class="ex-body">
-        <p class="ex-desc">Compare a regional bathymetric grid, a sea-surface temperature product, and a candidate reef habitat map for a conservation briefing. Document why their scales, depths, and observation dates differ. Produce an evidence note explaining one supported conclusion, one unsupported conclusion, and the local observations needed next.</p>
-        <div class="output-box">
-          <p><strong>Output:</strong> Evidence note with three sections: (1) supported conclusion, (2) unsupported conclusion, (3) observations needed next.</p>
+        <div>
+          <a class="ex-download" href="downloads/workbooks/workbook-06-evidence-chain.pdf" download>Download workbook 06 (PDF)</a>
         </div>
       </div>
     </div>
