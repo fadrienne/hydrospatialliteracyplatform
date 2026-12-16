@@ -140,8 +140,8 @@ a:hover{text-decoration:underline}
 (function(){
   // Supabase project settings. The publishable (anon) key is safe to publish:
   // the registrations table only allows inserts, never reads.
-  var SUPABASE_URL = '[SUPABASE_URL]';
-  var SUPABASE_ANON_KEY = '[SUPABASE_ANON_KEY]';
+  var SUPABASE_URL = 'https://zwbmupdeukbcctjxiruo.supabase.co';
+  var SUPABASE_ANON_KEY = 'sb_publishable_1mLsCH6z2VEAffwUKFj4EQ_iZnuotWQ';
 
   var form = document.getElementById('register-form');
   var btn = document.getElementById('reg-submit');
@@ -165,11 +165,10 @@ a:hover{text-decoration:underline}
     if (!form.elements['consent'].checked) { say('Please tick the box to agree to receive updates.'); return; }
     btn.disabled = true;
     say('Sending...');
-    fetch(SUPABASE_URL + '/rest/v1/registrations', {
+    fetch(SUPABASE_URL + '/rest/v1/hlp_registrations', {
       method: 'POST',
       headers: {
         'apikey': SUPABASE_ANON_KEY,
-        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
         'Content-Type': 'application/json',
         'Prefer': 'return=minimal'
       },
