@@ -9,7 +9,7 @@ This folder holds the working files behind the Hydrospatial Literacy Platform. N
 | `content-style.md` | Writing rules for cluster and practitioner pages. |
 | `kc-pc-restructure-plan.md` | The KC1-KC4 + PC restructure plan. |
 | `practitioner-drafts/` | Earlier drafts of the practitioner detail pages. The current text is in `pages/clusters/*-practitioner.md`. |
-| `templates/` | HTML layout templates for cluster and practitioner pages. |
+| `templates/` | Fill-in templates for each page type, for partners and new content (see `templates/README.md`). |
 | `supabase/registrations.sql` | Table used by the Register form. |
 
 ## pages/: one Markdown file per page
