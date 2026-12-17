@@ -5,6 +5,7 @@ This folder holds the working files behind the Hydrospatial Literacy Platform. N
 | Folder or file | What it is |
 |---|---|
 | `pages/` | **The Markdown source of every page on the site.** One `.md` file per `.html` page, plus the shared pieces needed to rebuild them. Edit content here first. |
+| `page-types.md` | The page types on the site and what a template for each would hold. |
 | `content-style.md` | Writing rules for cluster and practitioner pages. |
 | `kc-pc-restructure-plan.md` | The KC1-KC4 + PC restructure plan. |
 | `practitioner-drafts/` | Earlier drafts of the practitioner detail pages. The current text is in `pages/clusters/*-practitioner.md`. |
