@@ -1,0 +1,11 @@
+  <div class="card"{{#id}} id="{{id}}"{{/id}} data-cluster="{{Cluster}}">
+    <div class="card-head"><div class="card-title">{{title}}</div><div class="card-provider">{{Provider}}</div></div>
+    <div class="card-body">
+      <div class="card-use">{{Use}}</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">{{cluster_label}}</span>{{#badges}}
+        <span class="badge badge-{{kind}}">{{text}}</span>{{/badges}}
+      </div>
+      <a class="card-link" href="{{link_url}}" target="_blank" rel="noopener">{{link_label}} &#8599;</a>
+    </div>
+  </div>
