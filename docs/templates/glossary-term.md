@@ -23,6 +23,7 @@ Writing rules: docs/content-style.md (UK spelling, short sentences, no dashes fo
 - Cluster: 1-4 for KC1-KC4, 5 for PC. It sets the coloured dot and the filter.
 - Definition: one sentence, max 25 words.
 - Use or Purpose: one sentence on how it applies in Seychelles, written as advice. -->
+
 ### [ADD: term] {#term-[ADD: term-in-lower-case-with-hyphens]}
 
 - Cluster: [ADD: 1-5]
