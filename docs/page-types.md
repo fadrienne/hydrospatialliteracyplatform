@@ -1,6 +1,6 @@
 # Page types and what each template needs
 
-Written 17/12/2026 from the Markdown sources in `docs/pages` (commit 3d33570). This is the plan for templates. Nothing here is built yet.
+Written 17/12/2026 from the Markdown sources in `docs/pages` (commit 3d33570). This is the plan for templates. The fill-in templates for each type are in `docs/templates`; the build script that would join them to a shared layout does not exist yet.
 
 ## The idea
 
