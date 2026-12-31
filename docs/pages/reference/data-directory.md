@@ -52,7 +52,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 - Cluster: 2
 - Provider: UK Hydrographic Office / Government of Seychelles
-- Use: High-resolution survey of 650 km² around Mahé, Praslin, La Digue and inter-island routes, plus satellite imaging of the EEZ, handed to the Government of Seychelles in March 2025. No public portal found. Holder and access route [to check].
+- Use: High-resolution survey of 650 km² around Mahé, Praslin, La Digue and inter-island routes, plus satellite imaging of the EEZ, handed to the Government of Seychelles in March 2025. No public portal found; holder and access route not yet confirmed.
 - Access (restricted): Not public, holder to confirm
 - Link: [blueeconomyseychelles.org](https://blueeconomyseychelles.org/2025/03/26/uk-hands-over-vital-hydrographic-data-to-seychelles/)
 
@@ -96,7 +96,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 - Cluster: 4
 - Provider: Nairobi Convention Secretariat (UNEP)
-- Use: Regional catalogue of about 30 map layers. Most re-host global products already in this directory; WIO layers include locally managed marine areas, seagrass and undersea cables. Listing checked. Formats and download routes vary by entry [to check].
+- Use: Regional catalogue of about 30 map layers. Most re-host global products already in this directory; WIO layers include locally managed marine areas, seagrass and undersea cables. Listing checked. Formats and download routes vary by entry.
 - Access (free): Open catalogue, terms vary
 - Link: [nairobiconvention.org](https://nairobiconvention.org/clearinghouse?filter=maps)
 
@@ -104,7 +104,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 - Cluster: 5
 - Provider: Government of Seychelles / Seychelles MSP Initiative
-- Use: The national plan signed into law on 31/03/2025, with 26 full-page zoning maps and 19 tables. Plan page checked. PDF only; no zone shapefiles or coordinates listed. Reuse terms not stated [to check].
+- Use: The national plan signed into law on 31/03/2025, with 26 full-page zoning maps and 19 tables. Plan page checked. PDF only; no zone shapefiles or coordinates listed. Reuse terms not stated on the plan page.
 - Access (free): Public PDF
 - Format: PDF
 - Link: [seymsp.com](https://seymsp.com/outputs/marine-spatial-plan/)
@@ -122,7 +122,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 - Cluster: 5
 - Provider: Nairobi Convention / Swedish Agency for Marine and Water Management
-- Use: Planning tool for the ten Nairobi Convention states, Seychelles included, combining over 80 ecology and human-activity maps into cumulative impact. Web tool needs a login; layer list and code on GitHub. Licence and formats [to check].
+- Use: Planning tool for the ten Nairobi Convention states, Seychelles included, combining over 80 ecology and human-activity maps into cumulative impact. Web tool needs a login; layer list and code on GitHub. Licence and formats not yet confirmed.
 - Access (login): Login for web tool
 - Link: [havochvatten.se](https://www.havochvatten.se/en/eu-and-international/international-cooperation/swam-ocean---improving-lives-through-sustainable-use-of-the-ocean/wio-symphony---a-tool-for-ecosystem-based-marine-spatial-planning.html)
 
@@ -130,7 +130,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 - Cluster: 5
 - Provider: SeyCCAT / GCRMN Western Indian Ocean node
-- Use: Harmonised national coral reef evidence base, 1994-2025: 3,778 observations at 285 sites from 11 providers across five island groups. Report public since May 2026. Underlying data not released; access route [to check].
+- Use: Harmonised national coral reef evidence base, 1994-2025: 3,778 observations at 285 sites from 11 providers across five island groups. Report public since May 2026. Underlying data not released; access route not yet confirmed.
 - Access (restricted): Data not released
 - Format: PDF report
 - Link: [gcrmn.net](https://gcrmn.net/2026/06/01/seychelles-coral-reefs-2026/)
