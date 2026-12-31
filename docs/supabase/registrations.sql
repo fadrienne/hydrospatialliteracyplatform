@@ -27,3 +27,17 @@ create policy "Anyone can register"
 -- Funder reporting: unique registrants by sector and by country.
 -- select coalesce(sector,'not given') as sector, count(distinct email) from public.hlp_registrations group by 1 order by 2 desc;
 -- select coalesce(country,'not given') as country, count(distinct email) from public.hlp_registrations group by 1 order by 2 desc;
+
+-- Added 31/12/2026 (migration hlp_registrations_add_gender_age_group) for the
+-- SeyCCAT final report: direct beneficiaries by gender and the number under 35.
+alter table public.hlp_registrations
+  add column if not exists gender text check (gender in ('female','male','other','prefer_not_to_say')),
+  add column if not exists age_group text check (age_group in ('under_18','18_24','25_34','35_44','45_54','55_plus','prefer_not_to_say'));
+
+grant insert (gender, age_group) on public.hlp_registrations to anon;
+
+-- Funder reporting: beneficiaries by gender, and the number under 35.
+-- select coalesce(gender,'not given') as gender, count(distinct email) from public.hlp_registrations group by 1 order by 2 desc;
+-- select count(distinct email) filter (where age_group in ('under_18','18_24','25_34')) as under_35,
+--        count(distinct email) filter (where age_group is null or age_group = 'prefer_not_to_say') as age_not_given
+--   from public.hlp_registrations;

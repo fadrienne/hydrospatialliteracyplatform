@@ -22,7 +22,7 @@ pages/
   briefs/      briefs list and the two full briefs
   workbooks/   workbook hub, exercises, factsheets, practitioner guides, card deck
   reference/   glossary (80 terms) and data directory (dataset cards)
-  _partials/   shared HTML: <head>, top nav, footers, glossary term and dataset card templates
+  _partials/   shared HTML: <head>, SeyCCAT_ETF funder strip, top nav, footers, glossary term and dataset card templates
   _styles/     the inline <style> block of each page, one file per distinct block
   _scripts/    page scripts that sit after the footer (glossary, data directory, register)
 ```
@@ -134,7 +134,7 @@ The cluster badge (KC2) is added from the Cluster number. `Access (free|login|re
 ## Updating the site from these files
 
 1. Edit the `.md` file (and `_styles`, `_partials` or `_scripts` only if layout or behaviour changes).
-2. Rebuild the matching `.html` page: head from `_partials/head.html`, nav and footer partials, the body converted from Markdown with the rules above, the page script last.
+2. Rebuild the matching `.html` page: head from `_partials/head.html`, the funder strip from `_partials/funders.html` straight after `<body>` (every page, required by the SeyCCAT_ETF branding guidelines), nav and footer partials, the body converted from Markdown with the rules above, the page script last.
 3. Open the page locally and compare with the live one before merging.
 
 There is no build script in the repo yet. Rebuilding by hand works for small text edits. For regular updates, a small script is the reliable route: Pandoc (with `auto_identifiers` and `smart` turned off) plus a post-processing step that applies the `tag` rules and the record templates. Pandoc turns a `<div class="section">`, and some divs that start with a heading, into `<section>`; the script has to turn those back into `<div>`.

@@ -32,7 +32,7 @@ Hear when new clusters, workbook exercises and resources are published. Reading 
 
 ## Your details
 
-Only your name and email are required. Your organisation, sector and country help us see who the platform reaches. See the [privacy notice](privacy.html) for how we use them.
+Only your name and email are required. Your organisation, sector, country, gender and age group help us see who the platform reaches. See the [privacy notice](privacy.html) for how we use them.
 
 ```{=html}
 <form class="form" id="register-form" novalidate>
@@ -63,6 +63,29 @@ Only your name and email are required. Your organisation, sector and country hel
       <div class="field">
         <label for="reg-country">Country (optional)</label>
         <input id="reg-country" name="country" type="text" autocomplete="country-name" maxlength="100">
+      </div>
+      <div class="field">
+        <label for="reg-gender">Gender (optional)</label>
+        <select id="reg-gender" name="gender">
+          <option value="">Choose one</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+          <option value="prefer_not_to_say">Prefer not to say</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="reg-age">Age group (optional)</label>
+        <select id="reg-age" name="age_group">
+          <option value="">Choose one</option>
+          <option value="under_18">Under 18</option>
+          <option value="18_24">18 to 24</option>
+          <option value="25_34">25 to 34</option>
+          <option value="35_44">35 to 44</option>
+          <option value="45_54">45 to 54</option>
+          <option value="55_plus">55 or over</option>
+          <option value="prefer_not_to_say">Prefer not to say</option>
+        </select>
       </div>
       <div class="hp" aria-hidden="true">
         <label for="reg-website">Leave this empty</label>

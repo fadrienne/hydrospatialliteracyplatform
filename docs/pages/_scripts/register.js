@@ -39,6 +39,8 @@
         organisation: form.elements['organisation'].value.trim() || null,
         sector: form.elements['sector'].value || null,
         country: form.elements['country'].value.trim() || null,
+        gender: form.elements['gender'].value || null,
+        age_group: form.elements['age_group'].value || null,
         consent: true
       })
     }).then(function(r){
