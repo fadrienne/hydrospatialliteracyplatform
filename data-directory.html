@@ -56,6 +56,9 @@ a:hover{text-decoration:underline}
 .badge-login{background:#fff3cd;color:#7a5c00}
 .badge-format{background:#f0f5fa;color:var(--muted)}
 .card-link{display:block;margin-top:0.6rem;font-size:0.78rem;color:var(--ocean);font-weight:500;word-break:break-all}
+.section-head{grid-column:1/-1;font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--navy);margin:0.75rem 0 0;padding-bottom:0.4rem;border-bottom:1px solid var(--rule)}
+.section-head:first-of-type{margin-top:0}
+.section-head[hidden]{display:none}
 .empty{grid-column:1/-1;text-align:center;padding:3rem;color:var(--muted);font-size:0.95rem;display:none}
 .note{background:#f0f5fa;border-top:1px solid var(--rule);padding:0.75rem 1rem;font-size:0.72rem;color:var(--muted);max-width:980px;margin:0 auto 2rem}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
@@ -75,7 +78,7 @@ a:hover{text-decoration:underline}
 
 <div class="hero">
   <h1>Seychelles Hydrospatial Data Directory</h1>
-  <p>35 verified entries covering bathymetry, oceanography, earth observation, biodiversity and planning datasets relevant to Seychelles.</p>
+  <p>50 entries covering bathymetry, oceanography, earth observation, biodiversity, boundaries and planning datasets relevant to Seychelles, including 10 Seychelles and Western Indian Ocean sources.</p>
 </div>
 
 <div class="controls">
@@ -91,13 +94,144 @@ a:hover{text-decoration:underline}
     <button class="filter-btn" data-cluster="4">KC4</button>
     <button class="filter-btn" data-cluster="5">PC</button>
   </div>
-  <span class="count" id="count">35 datasets</span>
+  <span class="count" id="count">50 datasets</span>
 </div>
 
-<div class="note">All entries verified 2026-11-04. Verification records whether source metadata was accessible; it does not confirm data download or scientific validation. Access conditions and licences may change.</div>
+<div class="note">Global and regional entries verified 2026-11-04. Seychelles and WIO entries added 31/12/2026: source pages checked, no data downloaded. Verification records whether source metadata was accessible; it does not confirm data download or scientific validation. Access conditions and licences may change.</div>
 
 <div class="directory" id="directory">
   <div class="empty" id="empty">No datasets match your search.</div>
+
+  <h2 class="section-head">Seychelles and Western Indian Ocean</h2>
+
+  <div class="card" id="ds-ukho-syc-survey-2024" data-cluster="2">
+    <div class="card-head"><div class="card-title">UKHO hydrographic survey of the Inner Islands (handed over 2025)</div><div class="card-provider">UK Hydrographic Office / Government of Seychelles</div></div>
+    <div class="card-body">
+      <div class="card-use">High-resolution survey of 650 km² around Mahé, Praslin, La Digue and inter-island routes, plus satellite imaging of the EEZ, handed to the Government of Seychelles in March 2025. No public portal found. Holder and access route [to check].</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC2</span>
+        <span class="badge badge-restricted">Not public, holder to confirm</span>
+      </div>
+      <a class="card-link" href="https://blueeconomyseychelles.org/2025/03/26/uk-hands-over-vital-hydrographic-data-to-seychelles/" target="_blank" rel="noopener">blueeconomyseychelles.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-iotc-catch-effort" data-cluster="3">
+    <div class="card-head"><div class="card-title">IOTC geo-referenced catch and effort, all fisheries, 1952-2024</div><div class="card-provider">Indian Ocean Tuna Commission (IOTC) Secretariat, Victoria</div></div>
+    <div class="card-body">
+      <div class="card-use">Bigeye, skipjack and yellowfin catch and effort reported to IOTC, on 1° grids for surface fisheries and 5° for longline. Released 10/10/2025. Not all fisheries report and some records are samples. Dataset page checked; zip not downloaded.</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC3</span>
+        <span class="badge badge-free">Public domain, acknowledge source</span>
+        <span class="badge badge-format">CSV (zip)</span>
+      </div>
+      <a class="card-link" href="https://iotc.org/node/20617" target="_blank" rel="noopener">iotc.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-syc-maritime-zones" data-cluster="4">
+    <div class="card-head"><div class="card-title">Seychelles maritime zone deposits with the UN (baselines, EEZ, Joint Zone)</div><div class="card-provider">UN DOALOS / Government of Seychelles</div></div>
+    <div class="card-body">
+      <div class="card-use">Official coordinate lists deposited with the UN: EEZ and continental shelf outer limits (M.Z.N. 44 and 68), archipelagic baselines (M.Z.N. 70) and the Seychelles-Mauritius Joint Zone (M.Z.N. 91). Index page checked; coordinate files not opened.</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC4</span>
+        <span class="badge badge-free">Public UN record</span>
+        <span class="badge badge-format">PDF / HTML</span>
+      </div>
+      <a class="card-link" href="https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/STATEFILES/SYC.htm" target="_blank" rel="noopener">un.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-clcs-mascarene" data-cluster="4">
+    <div class="card-head"><div class="card-title">Mascarene Plateau joint continental shelf submission (Mauritius and Seychelles)</div><div class="card-provider">UN CLCS / Governments of Mauritius and Seychelles</div></div>
+    <div class="card-body">
+      <div class="card-use">Joint submission on the shelf beyond 200 nm, lodged 01/12/2008. CLCS recommendations adopted 30/03/2011. Executive summary, maps and recommendations are public. The legal basis of the Joint Management Area. Submission page checked.</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC4</span>
+        <span class="badge badge-free">Public UN record</span>
+        <span class="badge badge-format">PDF</span>
+      </div>
+      <a class="card-link" href="https://www.un.org/depts/los/clcs_new/submissions_files/submission_musc.htm" target="_blank" rel="noopener">un.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-clcs-northern-plateau" data-cluster="4">
+    <div class="card-head"><div class="card-title">Seychelles Northern Plateau continental shelf submission</div><div class="card-provider">UN CLCS / Government of Seychelles</div></div>
+    <div class="card-body">
+      <div class="card-use">Seychelles' own submission on the shelf beyond 200 nm north of the Mascarene Plateau, lodged 07/05/2009. Summary of CLCS recommendations, approved 27/08/2018, opened. Outer-limit coordinates in it not tested.</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC4</span>
+        <span class="badge badge-free">Public UN record</span>
+        <span class="badge badge-format">PDF</span>
+      </div>
+      <a class="card-link" href="https://www.un.org/Depts/los/clcs_new/submissions_files/syc39_09/2018_08_27_COM_SUMREC_SYC.pdf" target="_blank" rel="noopener">un.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-nairobi-chm-maps" data-cluster="4">
+    <div class="card-head"><div class="card-title">Nairobi Convention Clearinghouse map catalogue</div><div class="card-provider">Nairobi Convention Secretariat (UNEP)</div></div>
+    <div class="card-body">
+      <div class="card-use">Regional catalogue of about 30 map layers. Most re-host global products already in this directory; WIO layers include locally managed marine areas, seagrass and undersea cables. Listing checked. Formats and download routes vary by entry [to check].</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">KC4</span>
+        <span class="badge badge-free">Open catalogue, terms vary</span>
+      </div>
+      <a class="card-link" href="https://nairobiconvention.org/clearinghouse?filter=maps" target="_blank" rel="noopener">nairobiconvention.org &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-smsp-plan" data-cluster="5">
+    <div class="card-head"><div class="card-title">Seychelles Marine Spatial Plan (2025)</div><div class="card-provider">Government of Seychelles / Seychelles MSP Initiative</div></div>
+    <div class="card-body">
+      <div class="card-use">The national plan signed into law on 31/03/2025, with 26 full-page zoning maps and 19 tables. Plan page checked. PDF only; no zone shapefiles or coordinates listed. Reuse terms not stated [to check].</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">PC</span>
+        <span class="badge badge-free">Public PDF</span>
+        <span class="badge badge-format">PDF</span>
+      </div>
+      <a class="card-link" href="https://seymsp.com/outputs/marine-spatial-plan/" target="_blank" rel="noopener">seymsp.com &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-smsp-atlas" data-cluster="5">
+    <div class="card-head"><div class="card-title">Seychelles Marine Spatial Plan Atlas map series</div><div class="card-provider">Government of Seychelles (MACCE) / Seychelles MSP Initiative</div></div>
+    <div class="card-body">
+      <div class="card-use">About 50 maps behind the plan: WIO context, maritime boundaries, bathymetry, artisanal fishing effort, archipelagos, biodiversity and zoning. Maps current to March 2020, files dated May 2025. PDF only; reuse needs written permission. Atlas page checked.</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">PC</span>
+        <span class="badge badge-restricted">Written permission to reuse</span>
+        <span class="badge badge-format">PDF</span>
+      </div>
+      <a class="card-link" href="https://seymsp.com/outputs/atlas/" target="_blank" rel="noopener">seymsp.com &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-wio-symphony" data-cluster="5">
+    <div class="card-head"><div class="card-title">WIO Symphony cumulative impact tool</div><div class="card-provider">Nairobi Convention / Swedish Agency for Marine and Water Management</div></div>
+    <div class="card-body">
+      <div class="card-use">Planning tool for the ten Nairobi Convention states, Seychelles included, combining over 80 ecology and human-activity maps into cumulative impact. Web tool needs a login; layer list and code on GitHub. Licence and formats [to check].</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">PC</span>
+        <span class="badge badge-login">Login for web tool</span>
+      </div>
+      <a class="card-link" href="https://www.havochvatten.se/en/eu-and-international/international-cooperation/swam-ocean---improving-lives-through-sustainable-use-of-the-ocean/wio-symphony---a-tool-for-ecosystem-based-marine-spatial-planning.html" target="_blank" rel="noopener">havochvatten.se &#8599;</a>
+    </div>
+  </div>
+
+  <div class="card" id="ds-syc-coral-status-2026" data-cluster="5">
+    <div class="card-head"><div class="card-title">Status and Trend of Seychelles Coral Reefs: 2026</div><div class="card-provider">SeyCCAT / GCRMN Western Indian Ocean node</div></div>
+    <div class="card-body">
+      <div class="card-use">Harmonised national coral reef evidence base, 1994-2025: 3,778 observations at 285 sites from 11 providers across five island groups. Report public since May 2026. Underlying data not released; access route [to check].</div>
+      <div class="card-meta">
+        <span class="badge badge-cluster">PC</span>
+        <span class="badge badge-restricted">Data not released</span>
+        <span class="badge badge-format">PDF report</span>
+      </div>
+      <a class="card-link" href="https://gcrmn.net/2026/06/01/seychelles-coral-reefs-2026/" target="_blank" rel="noopener">gcrmn.net &#8599;</a>
+    </div>
+  </div>
+
+  <h2 class="section-head">Global and regional datasets</h2>
 
   <div class="card" id="ds-gebco-2026" data-cluster="2">
     <div class="card-head"><div class="card-title">GEBCO_2026 global bathymetric grid</div><div class="card-provider">GEBCO / IHO / IOC-UNESCO / Seabed 2030</div></div>
@@ -643,6 +777,14 @@ a:hover{text-decoration:underline}
       const searchMatch=(!searchQuery||text.includes(searchQuery.toLowerCase()));
       if(clusterMatch&&searchMatch){c.hidden=false;visible++;}
       else{c.hidden=true;}
+    });
+    document.querySelectorAll('.section-head').forEach(h=>{
+      let n=h.nextElementSibling,any=false;
+      while(n&&!n.classList.contains('section-head')){
+        if(n.classList.contains('card')&&!n.hidden){any=true;break;}
+        n=n.nextElementSibling;
+      }
+      h.hidden=!any;
     });
     countEl.textContent=visible+' dataset'+(visible===1?'':'s');
     empty.style.display=visible===0?'block':'none';

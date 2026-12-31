@@ -129,11 +129,11 @@ Cards: title, description, badge ("Work in progress", "Phase 2"), link and butto
 
 ## 9. Search list (glossary, data directory)
 
-Already split into entries in the Markdown (`###` per term or dataset) with record templates in `docs/pages/_partials`. What's left: generate the counts ("80 terms", "35 datasets") from the number of entries instead of typing them. The data directory has 40 cards today but says 35 in its hero, its counter and on the home page.
+Already split into entries in the Markdown (`###` per term or dataset) with record templates in `docs/pages/_partials`. What's left: generate the counts ("80 terms", "50 datasets") from the number of entries instead of typing them. Until then, update the data directory hero, its counter and the two home page mentions by hand whenever a card is added (50 cards on 31/12/2026).
 
 ## One-offs
 
-- **Home page:** unique layout (tiles, resource strip). Keep it as one page with its own CSS. The counts it shows (80 terms, 35 datasets) should come from the glossary and directory once a build exists.
+- **Home page:** unique layout (tiles, resource strip). Keep it as one page with its own CSS. The counts it shows (80 terms, 50 datasets) should come from the glossary and directory once a build exists.
 - **Card deck:** a single "coming in Phase 2" page. Could become an info page.
 - **Exercises:** 6 workbook cards with field pills and a PDF download each. Could be a card list later, but it is the only page of its kind.
 
