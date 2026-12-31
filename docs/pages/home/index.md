@@ -57,7 +57,7 @@ converted_from: index.html (commit 9b51461, 17/12/2026)
 <!-- INTRO -->
 
 ::: intro
-The **Hydrospatial Literacy Platform** gives marine practitioners, planners, and policymakers the knowledge to understand, interpret, and act on ocean spatial data. Four knowledge clusters and one practical cluster. A searchable glossary of 80 terms. A directory of 35 hydrospatial datasets for the region. Free, open access.
+The **Hydrospatial Literacy Platform** gives marine practitioners, planners, and policymakers the knowledge to understand, interpret, and act on ocean spatial data. Four knowledge clusters and one practical cluster. A searchable glossary of 80 terms. A directory of 50 hydrospatial datasets for the region. Free, open access.
 :::
 
 <!-- CLUSTERS -->
@@ -136,7 +136,7 @@ The **Hydrospatial Literacy Platform** gives marine practitioners, planners, and
 ::: {.res-tile tag="a" href="data-directory.html"}
 [`<svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"> <rect x="3" y="3" width="18" height="18" rx="2"/> <line x1="3" y1="9" x2="21" y2="9"/> <line x1="3" y1="15" x2="21" y2="15"/> <line x1="9" y1="3" x2="9" y2="21"/> </svg>`{=html}]{.res-icon .ri-dir tag="div"}
 
-[[Data Directory]{.res-label} [35 WIO datasets]{.res-count}]{tag="none"}
+[[Data Directory]{.res-label} [50 datasets]{.res-count}]{tag="none"}
 :::
 
 ::: {.res-tile tag="a" href="resources.html"}

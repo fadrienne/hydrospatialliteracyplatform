@@ -47,6 +47,9 @@ a:hover{text-decoration:underline}
 .badge-login{background:#fff3cd;color:#7a5c00}
 .badge-format{background:#f0f5fa;color:var(--muted)}
 .card-link{display:block;margin-top:0.6rem;font-size:0.78rem;color:var(--ocean);font-weight:500;word-break:break-all}
+.section-head{grid-column:1/-1;font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:var(--navy);margin:0.75rem 0 0;padding-bottom:0.4rem;border-bottom:1px solid var(--rule)}
+.section-head:first-of-type{margin-top:0}
+.section-head[hidden]{display:none}
 .empty{grid-column:1/-1;text-align:center;padding:3rem;color:var(--muted);font-size:0.95rem;display:none}
 .note{background:#f0f5fa;border-top:1px solid var(--rule);padding:0.75rem 1rem;font-size:0.72rem;color:var(--muted);max-width:980px;margin:0 auto 2rem}
 .footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}

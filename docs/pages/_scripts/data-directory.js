@@ -18,6 +18,14 @@
       if(clusterMatch&&searchMatch){c.hidden=false;visible++;}
       else{c.hidden=true;}
     });
+    document.querySelectorAll('.section-head').forEach(h=>{
+      let n=h.nextElementSibling,any=false;
+      while(n&&!n.classList.contains('section-head')){
+        if(n.classList.contains('card')&&!n.hidden){any=true;break;}
+        n=n.nextElementSibling;
+      }
+      h.hidden=!any;
+    });
     countEl.textContent=visible+' dataset'+(visible===1?'':'s');
     empty.style.display=visible===0?'block':'none';
   }

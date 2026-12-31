@@ -28,7 +28,7 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 ::: hero
 # Seychelles Hydrospatial Data Directory
 
-35 verified entries covering bathymetry, oceanography, earth observation, biodiversity and planning datasets relevant to Seychelles.
+50 entries covering bathymetry, oceanography, earth observation, biodiversity, boundaries and planning datasets relevant to Seychelles, including 10 Seychelles and Western Indian Ocean sources.
 :::
 
 ::: controls
@@ -36,13 +36,108 @@ converted_from: data-directory.html (commit 9b51461, 17/12/2026)
 
 [`<button class="filter-btn active" data-cluster="all">All</button>`{=html} `<button class="filter-btn" data-cluster="1">KC1</button>`{=html} `<button class="filter-btn" data-cluster="2">KC2</button>`{=html} `<button class="filter-btn" data-cluster="3">KC3</button>`{=html} `<button class="filter-btn" data-cluster="4">KC4</button>`{=html} `<button class="filter-btn" data-cluster="5">PC</button>`{=html}]{.filters tag="div" role="group" aria-label="Filter by cluster"}
 
-[35 datasets]{#count .count tag="span"}
+[50 datasets]{#count .count tag="span"}
 :::
 
-[All entries verified 2026-11-04. Verification records whether source metadata was accessible; it does not confirm data download or scientific validation. Access conditions and licences may change.]{.note tag="div"}
+[Global and regional entries verified 2026-11-04. Seychelles and WIO entries added 31/12/2026: source pages checked, no data downloaded. Verification records whether source metadata was accessible; it does not confirm data download or scientific validation. Access conditions and licences may change.]{.note tag="div"}
 
 ::: {#directory .directory}
 [No datasets match your search.]{#empty .empty tag="div"}
+
+[Seychelles and Western Indian Ocean]{.section-head tag="h2"}
+
+::: {.records template="dataset"}
+
+### UKHO hydrographic survey of the Inner Islands (handed over 2025) {#ds-ukho-syc-survey-2024}
+
+- Cluster: 2
+- Provider: UK Hydrographic Office / Government of Seychelles
+- Use: High-resolution survey of 650 km² around Mahé, Praslin, La Digue and inter-island routes, plus satellite imaging of the EEZ, handed to the Government of Seychelles in March 2025. No public portal found. Holder and access route [to check].
+- Access (restricted): Not public, holder to confirm
+- Link: [blueeconomyseychelles.org](https://blueeconomyseychelles.org/2025/03/26/uk-hands-over-vital-hydrographic-data-to-seychelles/)
+
+### IOTC geo-referenced catch and effort, all fisheries, 1952-2024 {#ds-iotc-catch-effort}
+
+- Cluster: 3
+- Provider: Indian Ocean Tuna Commission (IOTC) Secretariat, Victoria
+- Use: Bigeye, skipjack and yellowfin catch and effort reported to IOTC, on 1° grids for surface fisheries and 5° for longline. Released 10/10/2025. Not all fisheries report and some records are samples. Dataset page checked; zip not downloaded.
+- Access (free): Public domain, acknowledge source
+- Format: CSV (zip)
+- Link: [iotc.org](https://iotc.org/node/20617)
+
+### Seychelles maritime zone deposits with the UN (baselines, EEZ, Joint Zone) {#ds-syc-maritime-zones}
+
+- Cluster: 4
+- Provider: UN DOALOS / Government of Seychelles
+- Use: Official coordinate lists deposited with the UN: EEZ and continental shelf outer limits (M.Z.N. 44 and 68), archipelagic baselines (M.Z.N. 70) and the Seychelles-Mauritius Joint Zone (M.Z.N. 91). Index page checked; coordinate files not opened.
+- Access (free): Public UN record
+- Format: PDF / HTML
+- Link: [un.org](https://www.un.org/Depts/los/LEGISLATIONANDTREATIES/STATEFILES/SYC.htm)
+
+### Mascarene Plateau joint continental shelf submission (Mauritius and Seychelles) {#ds-clcs-mascarene}
+
+- Cluster: 4
+- Provider: UN CLCS / Governments of Mauritius and Seychelles
+- Use: Joint submission on the shelf beyond 200 nm, lodged 01/12/2008. CLCS recommendations adopted 30/03/2011. Executive summary, maps and recommendations are public. The legal basis of the Joint Management Area. Submission page checked.
+- Access (free): Public UN record
+- Format: PDF
+- Link: [un.org](https://www.un.org/depts/los/clcs_new/submissions_files/submission_musc.htm)
+
+### Seychelles Northern Plateau continental shelf submission {#ds-clcs-northern-plateau}
+
+- Cluster: 4
+- Provider: UN CLCS / Government of Seychelles
+- Use: Seychelles' own submission on the shelf beyond 200 nm north of the Mascarene Plateau, lodged 07/05/2009. Summary of CLCS recommendations, approved 27/08/2018, opened. Outer-limit coordinates in it not tested.
+- Access (free): Public UN record
+- Format: PDF
+- Link: [un.org](https://www.un.org/Depts/los/clcs_new/submissions_files/syc39_09/2018_08_27_COM_SUMREC_SYC.pdf)
+
+### Nairobi Convention Clearinghouse map catalogue {#ds-nairobi-chm-maps}
+
+- Cluster: 4
+- Provider: Nairobi Convention Secretariat (UNEP)
+- Use: Regional catalogue of about 30 map layers. Most re-host global products already in this directory; WIO layers include locally managed marine areas, seagrass and undersea cables. Listing checked. Formats and download routes vary by entry [to check].
+- Access (free): Open catalogue, terms vary
+- Link: [nairobiconvention.org](https://nairobiconvention.org/clearinghouse?filter=maps)
+
+### Seychelles Marine Spatial Plan (2025) {#ds-smsp-plan}
+
+- Cluster: 5
+- Provider: Government of Seychelles / Seychelles MSP Initiative
+- Use: The national plan signed into law on 31/03/2025, with 26 full-page zoning maps and 19 tables. Plan page checked. PDF only; no zone shapefiles or coordinates listed. Reuse terms not stated [to check].
+- Access (free): Public PDF
+- Format: PDF
+- Link: [seymsp.com](https://seymsp.com/outputs/marine-spatial-plan/)
+
+### Seychelles Marine Spatial Plan Atlas map series {#ds-smsp-atlas}
+
+- Cluster: 5
+- Provider: Government of Seychelles (MACCE) / Seychelles MSP Initiative
+- Use: About 50 maps behind the plan: WIO context, maritime boundaries, bathymetry, artisanal fishing effort, archipelagos, biodiversity and zoning. Maps current to March 2020, files dated May 2025. PDF only; reuse needs written permission. Atlas page checked.
+- Access (restricted): Written permission to reuse
+- Format: PDF
+- Link: [seymsp.com](https://seymsp.com/outputs/atlas/)
+
+### WIO Symphony cumulative impact tool {#ds-wio-symphony}
+
+- Cluster: 5
+- Provider: Nairobi Convention / Swedish Agency for Marine and Water Management
+- Use: Planning tool for the ten Nairobi Convention states, Seychelles included, combining over 80 ecology and human-activity maps into cumulative impact. Web tool needs a login; layer list and code on GitHub. Licence and formats [to check].
+- Access (login): Login for web tool
+- Link: [havochvatten.se](https://www.havochvatten.se/en/eu-and-international/international-cooperation/swam-ocean---improving-lives-through-sustainable-use-of-the-ocean/wio-symphony---a-tool-for-ecosystem-based-marine-spatial-planning.html)
+
+### Status and Trend of Seychelles Coral Reefs: 2026 {#ds-syc-coral-status-2026}
+
+- Cluster: 5
+- Provider: SeyCCAT / GCRMN Western Indian Ocean node
+- Use: Harmonised national coral reef evidence base, 1994-2025: 3,778 observations at 285 sites from 11 providers across five island groups. Report public since May 2026. Underlying data not released; access route [to check].
+- Access (restricted): Data not released
+- Format: PDF report
+- Link: [gcrmn.net](https://gcrmn.net/2026/06/01/seychelles-coral-reefs-2026/)
+
+:::
+
+[Global and regional datasets]{.section-head tag="h2"}
 
 ::: {.records template="dataset"}
 

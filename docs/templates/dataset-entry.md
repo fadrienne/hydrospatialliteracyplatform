@@ -1,7 +1,7 @@
 <!--
 TEMPLATE: one data directory entry (dataset card).
 Copy the block below into docs/pages/reference/data-directory.md, inside the {.records} block, next to
-datasets of the same cluster. The counts ("35 datasets") are typed by hand today: update the hero line,
+datasets of the same cluster. The counts ("50 datasets") are typed by hand today: update the hero line,
 the counter and the home page when you add an entry.
 -->
 
