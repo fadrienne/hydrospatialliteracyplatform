@@ -6,6 +6,7 @@
 <title>Register</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/funders.css">
 <style>
 :root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--c2:#1a3a6e;--c3:#1a5a90;--c4:#1e6aaa;--c5:#1565a8;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6;--bg:#f7f9fb}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -66,6 +67,13 @@ a:hover{text-decoration:underline}
 <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
+<div class="funders">
+  <span class="funders-logos">
+    <img src="assets/logos/seyccat.png" alt="SeyCCAT, Seychelles Conservation and Climate Adaptation Trust" width="34" height="56">
+    <img src="assets/logos/etf.png" alt="Environment Trust Fund" width="75" height="56">
+  </span>
+  <p class="funders-text">The SeyCCAT_ETF Hydrospatial Literacy Platform is supported by the SeyCCAT_ETF Funding.</p>
+</div>
 <nav class="nav">
   <a class="nav-home" href="./">
     <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
@@ -84,7 +92,7 @@ a:hover{text-decoration:underline}
   <div class="section">
     <p class="section-label">Free registration</p>
     <h2>Your details</h2>
-    <p>Only your name and email are required. Your organisation, sector and country help us see who the platform reaches. See the <a href="privacy.html">privacy notice</a> for how we use them.</p>
+    <p>Only your name and email are required. Your organisation, sector, country, gender and age group help us see who the platform reaches. See the <a href="privacy.html">privacy notice</a> for how we use them.</p>
 
     <form class="form" id="register-form" novalidate>
       <div class="field">
@@ -115,6 +123,29 @@ a:hover{text-decoration:underline}
         <label for="reg-country">Country (optional)</label>
         <input id="reg-country" name="country" type="text" autocomplete="country-name" maxlength="100">
       </div>
+      <div class="field">
+        <label for="reg-gender">Gender (optional)</label>
+        <select id="reg-gender" name="gender">
+          <option value="">Choose one</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+          <option value="prefer_not_to_say">Prefer not to say</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="reg-age">Age group (optional)</label>
+        <select id="reg-age" name="age_group">
+          <option value="">Choose one</option>
+          <option value="under_18">Under 18</option>
+          <option value="18_24">18 to 24</option>
+          <option value="25_34">25 to 34</option>
+          <option value="35_44">35 to 44</option>
+          <option value="45_54">45 to 54</option>
+          <option value="55_plus">55 or over</option>
+          <option value="prefer_not_to_say">Prefer not to say</option>
+        </select>
+      </div>
       <div class="hp" aria-hidden="true">
         <label for="reg-website">Leave this empty</label>
         <input id="reg-website" name="website" type="text" tabindex="-1" autocomplete="off">
@@ -134,7 +165,7 @@ a:hover{text-decoration:underline}
 </div>
 
 <footer class="footer">
-  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Funded by SeyCCAT / ETF
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Supported by the SeyCCAT_ETF Funding
 </footer>
 
 <script>
@@ -179,6 +210,8 @@ a:hover{text-decoration:underline}
         organisation: form.elements['organisation'].value.trim() || null,
         sector: form.elements['sector'].value || null,
         country: form.elements['country'].value.trim() || null,
+        gender: form.elements['gender'].value || null,
+        age_group: form.elements['age_group'].value || null,
         consent: true
       })
     }).then(function(r){

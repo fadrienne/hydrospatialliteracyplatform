@@ -27,7 +27,7 @@ What this platform collects about you, why, and what you can ask us to do with i
 
 :::: main
 ::: section
-[Last updated 16/12/2026]{.section-label tag="p"}
+[Last updated 31/12/2026]{.section-label tag="p"}
 
 ## Who is responsible
 
@@ -61,13 +61,13 @@ Two outside services still see technical details when you visit:
 Registration is optional. If you [register](register.html), we store:
 
 - your name and email address;
-- your organisation, sector and country, if you give them;
+- your organisation, sector, country, gender and age group, if you give them;
 - the date you registered and your consent to receive updates.
 
 We use these details for two things:
 
 - to email you when new clusters and resources are published;
-- to count registrations by sector and country in reports to the project funder, the Seychelles Environment Trust Fund (ETF), administered by SeyCCAT. These reports contain totals only, never names or email addresses.
+- to count registrations by sector, country, gender and age group in reports to the project funder, the SeyCCAT_ETF Funding (Seychelles Environment Trust Fund, administered by SeyCCAT). These reports contain totals only, never names or email addresses.
 
 Your details are stored in a database run by Supabase, hosted in Frankfurt, Germany. We do not sell your details or share them with anyone else.
 

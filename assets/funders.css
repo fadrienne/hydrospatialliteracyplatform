@@ -1,0 +1,6 @@
+/* SeyCCAT_ETF funder strip, shown at the top of every page (SeyCCAT_ETF branding guidelines). */
+.funders{background:#fff;border-bottom:1px solid #d4dde6;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0.6rem 1.5rem;padding:0.6rem 1.5rem;font-family:'DM Sans',sans-serif}
+.funders-logos{display:flex;align-items:center;gap:1.25rem}
+.funders-logos img{height:56px;width:auto;display:block}
+.funders-text{font-size:0.8rem;color:#4a5a6a;line-height:1.45;max-width:30rem;margin:0}
+@media(max-width:600px){.funders{flex-direction:column;padding:0.6rem 1rem;text-align:center}.funders-logos img{height:46px}.funders-text{font-size:0.75rem}}

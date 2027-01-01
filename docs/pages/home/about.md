@@ -65,12 +65,12 @@ Content is organised into four interconnected Knowledge Clusters (KC1 to KC4) an
 
 ## Funding and development
 
-Phase 1 is funded by the Seychelles Environment Trust Fund (ETF), Cycle 1, under the NGO-led Environmental Projects category. Development began in October 2026, with public launch planned for Month 12.
+Phase 1 of the SeyCCAT_ETF Hydrospatial Literacy Platform is supported by the SeyCCAT_ETF Funding (Seychelles Environment Trust Fund, Cycle 1, administered by SeyCCAT), under the NGO-led Environmental Projects category. Development began in October 2026, with public launch planned for Month 12.
 
 :::: info-grid
 ::: {.info-block tag="dl"}
 Funder
-:   Seychelles Environment Trust Fund (ETF), Cycle 1
+:   SeyCCAT_ETF Funding, Cycle 1
 :::
 
 ::: {.info-block tag="dl"}
