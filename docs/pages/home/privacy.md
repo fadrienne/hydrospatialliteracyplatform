@@ -27,7 +27,7 @@ What this platform collects about you, why, and what you can ask us to do with i
 
 :::: main
 ::: section
-[Last updated 31/12/2026]{.section-label tag="p"}
+[Last updated 02/01/2027]{.section-label tag="p"}
 
 ## Who is responsible
 
@@ -77,6 +77,28 @@ We keep your details until you ask us to remove them.
 []{.divider tag="hr"}
 
 ::: section
+[Giving feedback]{.section-label tag="p"}
+
+## What we collect when you send feedback
+
+The [feedback form](feedback.html) is optional. If you use it, we store:
+
+- your answers to its six questions, including your role and your choice about being quoted;
+- your name, organisation and email address, only if you give them;
+- the date you sent it.
+
+We use your feedback to improve the platform. We may also quote it in funding applications and in reports about the platform, but only as you chose on the form:
+
+- if you chose to be quoted with your name and role, the quote may carry your name, role and organisation;
+- if you chose to be quoted anonymously, the quote carries no name or organisation, and nothing that would identify you;
+- if you chose not to be quoted, your answers are never quoted. They may still be counted in totals, such as the average usefulness score.
+
+If you give your email address, we use it only to write back about your feedback. Your feedback is stored in the same Supabase database, hosted in Frankfurt, Germany. We do not sell it or share it with anyone else, and we keep it until you ask us to remove it.
+:::
+
+[]{.divider tag="hr"}
+
+::: section
 [Your choices]{.section-label tag="p"}
 
 ## What you can ask us to do
@@ -85,7 +107,8 @@ Email **[connect@francescaadrienne.com](mailto:connect@francescaadrienne.com)** 
 
 - see the details we hold about you;
 - correct them;
-- stop receiving updates and have your details deleted.
+- stop receiving updates and have your details deleted;
+- change your choice about being quoted, or have your feedback deleted.
 
 If this notice changes, the date at the top of the page will change too.
 :::

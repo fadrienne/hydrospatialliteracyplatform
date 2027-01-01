@@ -11,12 +11,13 @@ This folder holds the working files behind the Hydrospatial Literacy Platform. N
 | `practitioner-drafts/` | Earlier drafts of the practitioner detail pages. The current text is in `pages/clusters/*-practitioner.md`. |
 | `templates/` | Fill-in templates for each page type, for partners and new content (see `templates/README.md`). |
 | `supabase/registrations.sql` | Table used by the Register form. |
+| `supabase/feedback.sql` | Table used by the beta Feedback form (`hlp_feedback`), with queries for quotable answers. |
 
 ## pages/: one Markdown file per page
 
 ```
 pages/
-  home/        index, about, contact, privacy, register, resources
+  home/        index, about, contact, privacy, register, feedback, resources
   clusters/    KC1-KC4 and PC main pages, each with its practitioner details page
   articles/    articles list and the three articles
   briefs/      briefs list and the two full briefs
@@ -24,7 +25,7 @@ pages/
   reference/   glossary (80 terms) and data directory (dataset cards)
   _partials/   shared HTML: <head>, SeyCCAT_ETF funder strip, top nav, footers, glossary term and dataset card templates
   _styles/     the inline <style> block of each page, one file per distinct block
-  _scripts/    page scripts that sit after the footer (glossary, data directory, register)
+  _scripts/    page scripts that sit after the footer (glossary, data directory, register, feedback)
 ```
 
 Each `.md` keeps the name of the page it produces (`clusters/cluster-2-seabed.md` becomes `cluster-2-seabed.html` at the repo root). The `output:` line in each file says which page it is. File names follow the rule in `content-style.md`: they never change.
