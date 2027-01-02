@@ -25,7 +25,7 @@ Everything below is shared by all pages and belongs in one **base layout**, not 
 | 4 | Article | 3 | `article-and-brief.css` (+1 rule on one article) | Low |
 | 5 | Brief | 2 | `article-and-brief.css` | Low |
 | 6 | Card list | articles, briefs, factsheets, practitioner guides (4) | `listing.css` family, identical except the hero symbol | Medium |
-| 7 | Info page | about, contact, privacy, register (4) | `about.css` family, small additions | Low |
+| 7 | Info page | about, contact, privacy, register, feedback (5) | `about.css` family, small additions | Low |
 | 8 | Hub page | resources, workbook (2) | similar, different hero symbol and badge | Low |
 | 9 | Search list | glossary, data directory (2) | own CSS and script each | Done in effect (records) |
 | - | One-offs | home, card deck, exercises | own CSS | Keep as single pages |
@@ -111,13 +111,13 @@ Cards, written as one `###` entry each (the same way as the glossary):
 
 One template with a list of labelled fields per card covers all four. The anchors matter: cluster pages link to `factsheets.html#fs-gebco` and `briefs.html#br-navigation`.
 
-## 7. Info page (about, contact, privacy, register)
+## 7. Info page (about, contact, privacy, register, feedback)
 
 Hero, then a column of sections, each with a small label, a `##` heading and text, separated by dividers.
 
 Settings: `title`, `summary`.
 
-Content: `##` sections, each with a `label`. Optional extras, each with a small CSS addition: info grid (about), cluster list (about), call to action strip (about), notice box (contact, privacy, register), the Register form (register, kept as HTML with its script).
+Content: `##` sections, each with a `label`. Optional extras, each with a small CSS addition: info grid (about), cluster list (about), call to action strip (about), notice box (contact, privacy, register), the Register form (register) and the Feedback form (feedback), each kept as HTML with its script.
 
 ## 8. Hub page (resources, workbook)
 

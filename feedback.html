@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feedback</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/funders.css">
+<style>
+:root{--deep:#071525;--navy:#0a1e3a;--ocean:#1e82c0;--amber:#e8921e;--white:#fff;--c1:#0a2a52;--c2:#1a3a6e;--c3:#1a5a90;--c4:#1e6aaa;--c5:#1565a8;--text:#1a2a3a;--muted:#4a5a6a;--rule:#d4dde6;--bg:#f7f9fb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;font-weight:400;color:var(--text);background:var(--white);line-height:1.6}
+a{color:var(--ocean);text-decoration:none}
+a:hover{text-decoration:underline}
+.nav{background:var(--deep);padding:0.9rem 2rem;display:flex;align-items:center;gap:1.5rem}
+.nav-home{color:rgba(255,255,255,0.55);font-family:'DM Sans',sans-serif;font-size:0.82rem;font-weight:500;letter-spacing:0.03em;text-transform:uppercase;display:flex;align-items:center;gap:0.4rem;transition:color 0.15s;text-decoration:none}
+.nav-home:hover{color:#fff}
+.nav-home svg{width:14px;height:14px;flex-shrink:0}
+.nav-title{color:#fff;font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:800;letter-spacing:0.01em}
+.hero{background:var(--navy);padding:3rem 2rem 2.5rem;position:relative;overflow:hidden}
+.hero::after{content:'◉';position:absolute;right:1.5rem;bottom:-0.5rem;font-size:7rem;color:rgba(255,255,255,0.05);line-height:1;pointer-events:none;font-family:'Syne',sans-serif}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.5rem,3.5vw,2.2rem);color:#fff;line-height:1.2}
+.hero p{margin-top:0.6rem;color:rgba(255,255,255,0.6);font-size:0.95rem;max-width:580px}
+.main{max-width:860px;margin:0 auto;padding:2.5rem 2rem 5rem}
+.section{margin-bottom:3rem}
+.section-label{font-size:0.65rem;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.section h2{font-family:'Syne',sans-serif;font-weight:800;font-size:1.15rem;color:var(--navy);margin-bottom:0.75rem}
+.section p{font-size:0.93rem;color:var(--text);line-height:1.65;margin-bottom:0.75rem}
+.section p:last-child{margin-bottom:0}
+.divider{border:none;border-top:1px solid var(--rule);margin:2.5rem 0}
+.cluster-list{display:grid;grid-template-columns:repeat(5,1fr);gap:0.75rem;margin-top:1rem}
+.cluster-item{border-left:3px solid;padding:0.75rem 1rem;background:var(--bg);border-radius:0 6px 6px 0}
+.cluster-item.c1{border-color:var(--c1)}
+.cluster-item.c2{border-color:var(--c2)}
+.cluster-item.c3{border-color:var(--c3)}
+.cluster-item.c4{border-color:var(--c4)}
+.cluster-item.c5{border-color:var(--c5)}
+.cluster-num{font-size:0.65rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:0.2rem}
+.cluster-name{font-family:'Syne',sans-serif;font-weight:700;font-size:0.88rem;color:var(--navy);line-height:1.3}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.25rem;margin-top:1rem}
+.info-block{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:1.1rem 1.25rem}
+.info-block dt{font-size:0.68rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.3rem}
+.info-block dd{font-size:0.9rem;color:var(--navy);font-weight:500;line-height:1.4}
+.cta-strip{background:var(--deep);border-radius:8px;padding:1.75rem 2rem;text-align:center;margin-top:2rem}
+.cta-strip p{color:rgba(255,255,255,0.7);font-size:0.9rem;margin-bottom:1rem}
+.btn{display:inline-block;background:var(--ocean);color:#fff;font-family:'DM Sans',sans-serif;font-size:0.88rem;font-weight:500;padding:0.6rem 1.5rem;border-radius:5px;text-decoration:none;transition:background 0.15s}
+.btn:hover{background:#1a6fa8;text-decoration:none;color:#fff}
+.footer{background:var(--deep);color:rgba(255,255,255,0.4);text-align:center;font-size:0.78rem;padding:1.4rem 2rem}
+.notify{background:rgba(30,130,192,0.07);border:1px solid rgba(30,130,192,0.2);border-radius:8px;padding:1.25rem 1.5rem;margin-top:2rem}
+.notify p{font-size:0.88rem;color:var(--navy);margin:0}
+.section ul{margin:0 0 0.75rem 1.25rem}
+.section li{font-size:0.93rem;line-height:1.65;margin-bottom:0.35rem}
+.form{display:grid;gap:1.1rem;margin-top:1.25rem}
+.field label{display:block;font-size:0.68rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.35rem}
+.field input,.field select{width:100%;font-family:'DM Sans',sans-serif;font-size:0.93rem;color:var(--text);background:var(--white);border:1px solid var(--rule);border-radius:5px;padding:0.6rem 0.75rem}
+.field input:focus,.field select:focus{outline:2px solid var(--ocean);outline-offset:1px}
+.field .hint{font-size:0.8rem;color:var(--muted);margin-top:0.3rem}
+.consent{display:flex;gap:0.6rem;align-items:flex-start;font-size:0.88rem;color:var(--text);line-height:1.5}
+.consent input{margin-top:0.3rem;flex-shrink:0}
+.hp{position:absolute;left:-9999px}
+.btn{border:none;cursor:pointer}
+.btn[disabled]{opacity:0.6;cursor:default}
+@media(max-width:600px){.main{padding:1.5rem 1rem 3rem}}
+.field textarea{width:100%;font-family:'DM Sans',sans-serif;font-size:0.93rem;color:var(--text);background:var(--white);border:1px solid var(--rule);border-radius:5px;padding:0.6rem 0.75rem;min-height:6rem;resize:vertical;line-height:1.5}
+.field textarea:focus{outline:2px solid var(--ocean);outline-offset:1px}
+.question{border:none;display:grid;gap:0.5rem}
+.question legend{font-family:'Syne',sans-serif;font-weight:700;font-size:0.98rem;color:var(--navy);line-height:1.35;margin-bottom:0.5rem}
+.question legend .q-num{color:var(--ocean);margin-right:0.35rem}
+.question .hint{font-size:0.8rem;color:var(--muted)}
+.choices{display:flex;flex-wrap:wrap;gap:0.5rem}
+.choice{display:flex;align-items:center;gap:0.45rem;font-size:0.9rem;color:var(--text);background:var(--bg);border:1px solid var(--rule);border-radius:5px;padding:0.45rem 0.8rem;cursor:pointer}
+.choice input{accent-color:var(--ocean)}
+.choice:has(input:checked){border-color:var(--ocean);background:rgba(30,130,192,0.07)}
+.choices.stack{flex-direction:column;align-items:flex-start}
+.scale-ends{display:flex;justify-content:space-between;max-width:22rem;font-size:0.78rem;color:var(--muted)}
+.form-divider{border:none;border-top:1px solid var(--rule);margin:0.5rem 0}
+</style>
+<script>if(history.scrollRestoration)history.scrollRestoration="manual";window.addEventListener("load",function(){window.scrollTo(0,0);});</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<div class="funders">
+  <span class="funders-logos">
+    <img src="assets/logos/seyccat.png" alt="SeyCCAT, Seychelles Conservation and Climate Adaptation Trust" width="34" height="56">
+    <img src="assets/logos/etf.png" alt="Environment Trust Fund" width="75" height="56">
+  </span>
+  <p class="funders-text">The SeyCCAT_ETF Hydrospatial Literacy Platform is supported by the SeyCCAT_ETF Funding.</p>
+</div>
+<nav class="nav">
+  <a class="nav-home" href="./">
+    <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8,1 2,7 8,13"/><line x1="2" y1="7" x2="13" y2="7"/></svg>
+    Home
+  </a>
+  <span class="nav-title">Hydrospatial Literacy Platform</span>
+</nav>
+
+<div class="hero">
+  <h1>Beta feedback</h1>
+  <p>You're one of the first people to see the Hydrospatial Literacy Platform. I'd value your honest feedback before it opens more widely.</p>
+</div>
+
+<div class="main">
+
+  <div class="section">
+    <p class="section-label">About three minutes</p>
+    <h2>Six questions</h2>
+    <p>Questions 1, 4, 5 and 6 need an answer. Everything else, including your name, organisation and email, is optional. See the <a href="privacy.html">privacy notice</a> for how your answers are used.</p>
+
+    <form class="form" id="feedback-form" novalidate>
+      <fieldset class="question">
+        <legend><span class="q-num">1.</span>Your role</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="role" value="hydrographer_gis" required> Hydrographer or GIS</label>
+          <label class="choice"><input type="radio" name="role" value="policy_government"> Policy or government</label>
+          <label class="choice"><input type="radio" name="role" value="researcher"> Researcher</label>
+          <label class="choice"><input type="radio" name="role" value="educator"> Educator</label>
+          <label class="choice"><input type="radio" name="role" value="student"> Student</label>
+          <label class="choice"><input type="radio" name="role" value="other"> Other</label>
+        </div>
+        <div class="field">
+          <label for="fb-role-other">If other, what is your role? (optional)</label>
+          <input id="fb-role-other" name="role_other" type="text" maxlength="200">
+        </div>
+      </fieldset>
+      <fieldset class="question">
+        <legend><span class="q-num">2.</span>What did you come looking for, and did you find it?</legend>
+        <div class="field">
+          <label for="fb-looking">Short answer</label>
+          <textarea id="fb-looking" name="looking_for" maxlength="2000" rows="3"></textarea>
+        </div>
+      </fieldset>
+      <fieldset class="question">
+        <legend><span class="q-num">3.</span>What was unclear, wrong or missing?</legend>
+        <div class="field">
+          <label for="fb-unclear">Tell us as much as you like</label>
+          <textarea id="fb-unclear" name="unclear_missing" maxlength="4000" rows="5"></textarea>
+        </div>
+      </fieldset>
+      <fieldset class="question">
+        <legend><span class="q-num">4.</span>How useful is it for your work?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="usefulness" value="1" required> 1</label>
+          <label class="choice"><input type="radio" name="usefulness" value="2"> 2</label>
+          <label class="choice"><input type="radio" name="usefulness" value="3"> 3</label>
+          <label class="choice"><input type="radio" name="usefulness" value="4"> 4</label>
+          <label class="choice"><input type="radio" name="usefulness" value="5"> 5</label>
+        </div>
+        <p class="hint">1 is not useful, 5 is very useful.</p>
+      </fieldset>
+      <fieldset class="question">
+        <legend><span class="q-num">5.</span>Would you send it to a colleague?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="would_recommend" value="yes" required> Yes</label>
+          <label class="choice"><input type="radio" name="would_recommend" value="maybe"> Maybe</label>
+          <label class="choice"><input type="radio" name="would_recommend" value="no"> No</label>
+        </div>
+        <div class="field">
+          <label for="fb-why">Why?</label>
+          <textarea id="fb-why" name="recommend_why" maxlength="2000" rows="3"></textarea>
+        </div>
+      </fieldset>
+      <fieldset class="question">
+        <legend><span class="q-num">6.</span>May I quote your answers?</legend>
+        <div class="choices stack">
+          <label class="choice"><input type="radio" name="quote_permission" value="named" required> Yes, with my name and role</label>
+          <label class="choice"><input type="radio" name="quote_permission" value="anonymous"> Yes, anonymously</label>
+          <label class="choice"><input type="radio" name="quote_permission" value="no"> No</label>
+        </div>
+        <p class="hint">Quotes may appear in funding applications and reports about the platform. If you choose your name and role, please add your name below.</p>
+      </fieldset>
+      <hr class="form-divider">
+      <div class="field">
+        <label for="fb-name">Name (optional)</label>
+        <input id="fb-name" name="name" type="text" autocomplete="name" maxlength="200">
+      </div>
+      <div class="field">
+        <label for="fb-org">Organisation (optional)</label>
+        <input id="fb-org" name="organisation" type="text" autocomplete="organization" maxlength="200">
+      </div>
+      <div class="field">
+        <label for="fb-email">Email (optional)</label>
+        <input id="fb-email" name="email" type="email" autocomplete="email" maxlength="320">
+        <p class="hint">Only if you are happy for us to write back about your feedback.</p>
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="fb-website">Leave this empty</label>
+        <input id="fb-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div>
+        <button class="btn" type="submit" id="fb-submit">Send feedback</button>
+      </div>
+    </form>
+
+    <div class="notify" id="fb-status" role="status" aria-live="polite" hidden><p></p></div>
+  </div>
+
+</div>
+
+<footer class="footer">
+  &copy; 2026&ndash;27 Francesca Adrienne &middot; Victoria, Seychelles &middot; Supported by the SeyCCAT_ETF Funding &middot; <a href="feedback.html">Give feedback</a>
+</footer>
+
+<script>
+(function(){
+  // Supabase project settings. The publishable (anon) key is safe to publish:
+  // the feedback table only allows inserts, never reads.
+  var SUPABASE_URL = 'https://zwbmupdeukbcctjxiruo.supabase.co';
+  var SUPABASE_ANON_KEY = 'sb_publishable_1mLsCH6z2VEAffwUKFj4EQ_iZnuotWQ';
+
+  var form = document.getElementById('feedback-form');
+  var btn = document.getElementById('fb-submit');
+  var status = document.getElementById('fb-status');
+
+  function say(msg){ status.hidden = false; status.querySelector('p').textContent = msg; status.scrollIntoView({block:'nearest'}); }
+  function val(n){ var el = form.elements[n]; return el ? (el.value || '').trim() : ''; }
+  function picked(n){ var el = form.querySelector('input[name="' + n + '"]:checked'); return el ? el.value : ''; }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (val('website')) { say('Thank you. Your feedback has been sent.'); form.reset(); return; }
+    var role = picked('role');
+    var usefulness = picked('usefulness');
+    var recommend = picked('would_recommend');
+    var quote = picked('quote_permission');
+    var email = val('email');
+    if (!role) { say('Please choose the role closest to yours (question 1).'); return; }
+    if (!usefulness) { say('Please rate how useful the platform is for your work (question 4).'); return; }
+    if (!recommend) { say('Please say whether you would send it to a colleague (question 5).'); return; }
+    if (!quote) { say('Please say whether your answers may be quoted (question 6).'); return; }
+    if (quote === 'named' && !val('name')) { say('You chose to be quoted with your name and role. Please add your name below, or choose to be quoted anonymously.'); return; }
+    if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Please check your email address, or leave it empty.'); return; }
+    btn.disabled = true;
+    say('Sending...');
+    fetch(SUPABASE_URL + '/rest/v1/hlp_feedback', {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_ANON_KEY,
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify({
+        role: role,
+        role_other: role === 'other' ? (val('role_other') || null) : null,
+        looking_for: val('looking_for') || null,
+        unclear_missing: val('unclear_missing') || null,
+        usefulness: parseInt(usefulness, 10),
+        would_recommend: recommend,
+        recommend_why: val('recommend_why') || null,
+        quote_permission: quote,
+        name: val('name') || null,
+        organisation: val('organisation') || null,
+        email: email ? email.toLowerCase() : null
+      })
+    }).then(function(r){
+      if (!r.ok) throw new Error(r.status);
+      form.reset();
+      say('Thank you. Your feedback has been sent, and it will shape the next version of the platform.');
+    }).catch(function(){
+      say('Something went wrong and your feedback was not saved. Please try again later, or use the contact page.');
+    }).then(function(){ btn.disabled = false; });
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -4,3 +4,7 @@
 .funders-logos img{height:56px;width:auto;display:block}
 .funders-text{font-size:0.8rem;color:#4a5a6a;line-height:1.45;max-width:30rem;margin:0}
 @media(max-width:600px){.funders{flex-direction:column;padding:0.6rem 1rem;text-align:center}.funders-logos img{height:46px}.funders-text{font-size:0.75rem}}
+
+/* Standard footer link (Give feedback), shared by every page that uses the standard footer. */
+.footer a{color:rgba(255,255,255,0.7);text-decoration:underline}
+.footer a:hover{color:#fff}
